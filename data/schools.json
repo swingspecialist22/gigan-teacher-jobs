@@ -3104,21 +3104,6 @@
     "statsEstimated": true,
     "updated": "2026-11-29"
   },
-  "서울::서울대영초등학교": {
-    "neisCode": "7041119",
-    "atptCode": "B10",
-    "schoolType": "초등학교",
-    "address": "서울특별시 영등포구 신길로23길 43",
-    "lat": 37.5026541997676,
-    "lng": 126.906524398043,
-    "classCount": 43,
-    "facilityScore": 85,
-    "transitScore": 33,
-    "classStudentRatio": 20,
-    "teacherStudentRatio": 14,
-    "statsEstimated": true,
-    "updated": "2026-11-29"
-  },
   "서울::서울반포초등학교": {
     "neisCode": "7091386",
     "atptCode": "B10",
