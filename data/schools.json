@@ -1304,21 +1304,6 @@
     "statsEstimated": true,
     "updated": "2026-12-05"
   },
-  "충남::부여여자중학교": {
-    "neisCode": "8231005",
-    "atptCode": "N10",
-    "schoolType": "중학교",
-    "address": "충청남도 부여군 부여읍 월함로 34",
-    "lat": 36.2874606483916,
-    "lng": 126.924486845751,
-    "classCount": 10,
-    "facilityScore": 52,
-    "transitScore": 0,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-05"
-  },
   "충남::배방고등학교": {
     "neisCode": "8140256",
     "atptCode": "N10",
@@ -2486,6 +2471,51 @@
     "transitScore": 67,
     "classStudentRatio": 22,
     "teacherStudentRatio": 15,
+    "statsEstimated": true,
+    "updated": "2026-12-05"
+  },
+  "서울::등촌중학교": {
+    "neisCode": "7081517",
+    "atptCode": "B10",
+    "schoolType": "중학교",
+    "address": "서울특별시 강서구 공항대로 484-12",
+    "lat": 37.5524822120704,
+    "lng": 126.859214787423,
+    "classCount": 16,
+    "facilityScore": 87,
+    "transitScore": 67,
+    "classStudentRatio": 27,
+    "teacherStudentRatio": 11,
+    "statsEstimated": true,
+    "updated": "2026-12-05"
+  },
+  "서울::성신여자중학교": {
+    "neisCode": "7121363",
+    "atptCode": "B10",
+    "schoolType": "중학교",
+    "address": "서울특별시 성북구 북악산로 918",
+    "lat": 37.5946226781717,
+    "lng": 127.023128563512,
+    "classCount": 24,
+    "facilityScore": 78,
+    "transitScore": 100,
+    "classStudentRatio": 23,
+    "teacherStudentRatio": 11,
+    "statsEstimated": true,
+    "updated": "2026-12-05"
+  },
+  "서울::서울삼성학교": {
+    "neisCode": "7010464",
+    "atptCode": "B10",
+    "schoolType": "특수학교",
+    "address": "서울특별시 동작구 양녕로30길 19-4",
+    "lat": 37.4991980199515,
+    "lng": 126.946672369754,
+    "classCount": 20,
+    "facilityScore": 83,
+    "transitScore": 100,
+    "classStudentRatio": 27,
+    "teacherStudentRatio": 11,
     "statsEstimated": true,
     "updated": "2026-12-05"
   }
