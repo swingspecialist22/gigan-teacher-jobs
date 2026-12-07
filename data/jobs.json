@@ -1,55 +1,7 @@
 {
-  "updated_at": "2026-12-06T22:40:32.934Z",
-  "total": 306,
+  "updated_at": "2026-12-07T03:05:35.128Z",
+  "total": 305,
   "jobs": [
-    {
-      "id": "gbe_kr_1670021",
-      "sido": "경북",
-      "school": "운남중학교",
-      "subject": "정보.컴퓨터",
-      "level": "중등",
-      "title": "운남중학교 계약제교원 채용 공고 2차(정보.컴퓨터)",
-      "deadline": "2026-12-06",
-      "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670021",
-      "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:21.771Z"
-    },
-    {
-      "id": "gbe_kr_1670014",
-      "sido": "경북",
-      "school": "포항용산초",
-      "subject": "4학년 담임 교사",
-      "level": "초등",
-      "title": "[포항용산초] 계약제교원(4학년 담임 교사) 채용 공고 - 1차",
-      "deadline": "2026-12-06",
-      "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670014",
-      "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:21.771Z"
-    },
-    {
-      "id": "gbe_kr_1669701",
-      "sido": "경북",
-      "school": "청도초등학교",
-      "subject": "전일제강사-영양교사",
-      "level": "초등",
-      "title": "청도초등학교 계약제교원(전일제강사-영양교사) 채용 공고",
-      "deadline": "2026-12-06",
-      "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669701",
-      "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:23.469Z"
-    },
-    {
-      "id": "gbe_kr_1669374",
-      "sido": "경북",
-      "school": "영화초등학교",
-      "subject": "특수학급 전일제강사",
-      "level": "초등",
-      "title": "2026학년도 영화초등학교 계약제교원(특수학급 전일제강사)채용 공고(1차)",
-      "deadline": "2026-12-06",
-      "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669374",
-      "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:25.031Z"
-    },
     {
       "id": "busan_1185375",
       "sido": "부산",
@@ -60,7 +12,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185375",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.311Z"
+      "crawled_at": "2026-12-07T03:03:22.474Z"
     },
     {
       "id": "busan_1185248",
@@ -72,7 +24,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185248",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.916Z"
+      "crawled_at": "2026-12-07T03:03:23.291Z"
     },
     {
       "id": "busan_1185247",
@@ -84,7 +36,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185247",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.497Z"
+      "crawled_at": "2026-12-07T03:03:23.942Z"
     },
     {
       "id": "busan_1185159",
@@ -96,7 +48,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185159",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.499Z"
+      "crawled_at": "2026-12-07T03:03:23.945Z"
     },
     {
       "id": "busan_1185068",
@@ -108,7 +60,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185068",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.001Z"
+      "crawled_at": "2026-12-07T03:03:24.692Z"
     },
     {
       "id": "busan_1185022",
@@ -120,7 +72,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185022",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.511Z"
+      "crawled_at": "2026-12-07T03:03:25.386Z"
     },
     {
       "id": "busan_1185012",
@@ -132,7 +84,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185012",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.512Z"
+      "crawled_at": "2026-12-07T03:03:25.387Z"
     },
     {
       "id": "gyeongnam_1816275",
@@ -145,7 +97,7 @@
       "region": "김해",
       "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816275",
       "source": "gne.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.381Z"
+      "crawled_at": "2026-12-07T03:03:20.178Z"
     },
     {
       "id": "gyeongnam_1816273",
@@ -158,7 +110,7 @@
       "region": "김해",
       "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816273",
       "source": "gne.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.381Z"
+      "crawled_at": "2026-12-07T03:03:20.179Z"
     },
     {
       "id": "gyeongnam_1816170",
@@ -171,7 +123,7 @@
       "region": "거창",
       "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816170",
       "source": "gne.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.957Z"
+      "crawled_at": "2026-12-07T03:03:23.324Z"
     },
     {
       "id": "gangwon_4669",
@@ -183,7 +135,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.453Z"
+      "crawled_at": "2026-12-07T03:03:20.791Z"
     },
     {
       "id": "gangwon_4665",
@@ -195,7 +147,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.917Z"
+      "crawled_at": "2026-12-07T03:03:22.244Z"
     },
     {
       "id": "gangwon_4663",
@@ -207,163 +159,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.917Z"
-    },
-    {
-      "id": "seoul_115916",
-      "sido": "서울",
-      "school": "전동중학교",
-      "subject": "2차",
-      "level": "중등",
-      "title": "전동중학교 | 02-6464-8007 | 등록일 : 2026-12-04 조회수 : 140 [전동중] 진로 시간강사 채용(2차) 과목(담당업무) 진로진학 채용인원 1 보수/임금 시급 25000 모집정보 동대문구 접수기간 2026.12.04 15:13 ~ 2026.12.07 14:00 채용기간 2026.12.16 ~ 2026.12.22 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115916",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.362Z"
-    },
-    {
-      "id": "seoul_115521",
-      "sido": "서울",
-      "school": "대경중학교",
-      "subject": "대경중",
-      "level": "중등",
-      "title": "대경중학교 | 02-6325-4943 | 등록일 : 2026-11-30 조회수 : 412 2027학년도 영어회화전문강사 신규채용 공고(대경중) 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 중구 접수기간 2026.11.30 10:38 ~ 2026.12.07 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115521",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.077Z"
-    },
-    {
-      "id": "seoul_115866",
-      "sido": "서울",
-      "school": "예일여자고등학교",
-      "subject": "담당업무",
-      "level": "고등",
-      "title": "예일여자고등학교 | 02-380-0971 | 등록일 : 2026-12-04 조회수 : 269 2027학년도 학교법인 예일학원 기간제교사 채용 재공고 과목(담당업무) 일본어 채용인원 1 보수/임금 모집정보 은평구 접수기간 2026.12.04 10:02 ~ 2026.12.07 08:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115866",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.077Z"
-    },
-    {
-      "id": "seoul_115733",
-      "sido": "서울",
-      "school": "숭실고등학교",
-      "subject": "담당업무",
-      "level": "고등",
-      "title": "숭실고등학교 | 070-4802-8393 | 등록일 : 2026-12-02 조회수 : 842 2027학년도 숭실고등학교 계약제교원 채용 공고 게시 과목(담당업무) 수학, 역사, 지리, 물리, 지구과학 채용인원 5 보수/임금 모집정보 은평구 접수기간 2026.12.02 09:00 ~ 2026.12.07 12:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115733",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.078Z"
-    },
-    {
-      "id": "seoul_115843",
-      "sido": "서울",
-      "school": "창덕여자중학교",
-      "subject": "담당업무",
-      "level": "중등",
-      "title": "창덕여자중학교 | 02-2125-8013 | 등록일 : 2026-12-04 조회수 : 125 [창덕여중] 2026학년도 기술·가정 시간강사 채용 공고 과목(담당업무) 기술·가정(시간강사) 채용인원 1 보수/임금 모집정보 중구 접수기간 2026.12.04 08:58 ~ 2026.12.07 09:00 채용기간 2026.12.17 ~ 2026.12.18 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115843",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.078Z"
-    },
-    {
-      "id": "seoul_115837",
-      "sido": "서울",
-      "school": "상암중학교",
-      "subject": "마포, 상암중",
-      "level": "중등",
-      "title": "상암중학교 | 010-8642-1202 | 등록일 : 2026-12-04 조회수 : 196 (마포, 상암중)2026학년도 시간강사 채용 공고(미술, 12.28.-12.30.) 과목(담당업무) 미술 채용인원 1 보수/임금 모집정보 마포구 접수기간 2026.12.04 04:24 ~ 2026.12.07 16:30 채용기간 2026.12.28 ~ 2026.12.30 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115837",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.341Z"
-    },
-    {
-      "id": "seoul_115856",
-      "sido": "서울",
-      "school": "예일초등학교",
-      "subject": "예일초",
-      "level": "초등",
-      "title": "예일초등학교 | 02-380-0781 | 등록일 : 2026-12-03 조회수 : 322 2027학년도 학교법인 예일학원(예일초) 기간제교사 채용 재공고 과목(담당업무) 담임 채용인원 6 보수/임금 모집정보 은평구 접수기간 2026.12.03 16:59 ~ 2026.12.07 08:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 초등교원",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115856",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.341Z"
-    },
-    {
-      "id": "seoul_115835",
-      "sido": "서울",
-      "school": "예일디자인고등학교",
-      "subject": "예일디자인고",
-      "level": "고등",
-      "title": "예일디자인고등학교 | 02-380-0975 | 등록일 : 2026-12-03 조회수 : 310 2027학년도 학교법인 예일학원(예일디자인고) 기간제교사 채용 재공고 과목(담당업무) 영어 1명, 디자인(시각)2명, 디자인(웹툰·애니메이션)2명 채용인원 5 보수/임금 모집정보 은평구 접수기간 2026.12.03 00:00 ~ 2026.12.07 08:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115835",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.342Z"
-    },
-    {
-      "id": "seoul_115853",
-      "sido": "서울",
-      "school": "예일여자고등학교",
-      "subject": "담당업무",
-      "level": "고등",
-      "title": "예일여자고등학교 | 02-380-0971 | 등록일 : 2026-12-03 조회수 : 313 2027학년도 학교법인 예일학원 기간제교사 채용 재공고 과목(담당업무) 일반사회 채용인원 2 보수/임금 모집정보 은평구 접수기간 2026.12.03 16:46 ~ 2026.12.07 08:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115853",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.342Z"
-    },
-    {
-      "id": "seoul_115827",
-      "sido": "서울",
-      "school": "염창중학교",
-      "subject": "국어",
-      "level": "중등",
-      "title": "염창중학교 | 02-3665-5429 | 등록일 : 2026-12-03 조회수 : 149 염창중학교 시간강사 공고(국어) 과목(담당업무) 시간강사(국어) 채용인원 1 보수/임금 시급 25,000원 모집정보 강서구 접수기간 2026.12.03 15:01 ~ 2026.12.07 15:00 채용기간 2026.12.22 ~ 2026.12.24 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115827",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.342Z"
-    },
-    {
-      "id": "seoul_115814",
-      "sido": "서울",
-      "school": "서울신구유치원",
-      "subject": "서울신구유",
-      "level": "유치",
-      "title": "서울신구유치원 | 02-3446-7480 | 등록일 : 2026-12-03 조회수 : 160 (서울신구유)2026년 유치원 특수학급 시간강사 채용 공고 과목(담당업무) 유치원 특수학급 담당 채용인원 1 보수/임금 시급 25,000 모집정보 강남구 접수기간 2026.12.03 13:00 ~ 2026.12.07 20:00 채용기간 2026.12.07 ~ 2026.12.11 직무분야 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115814",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.800Z"
-    },
-    {
-      "id": "seoul_115791",
-      "sido": "서울",
-      "school": "경희중학교",
-      "subject": "기술",
-      "level": "중등",
-      "title": "경희중학교 | 02-957-9051 | 등록일 : 2026-12-03 조회수 : 82 2026학년도 2학기 경희중학교 시간강사(기술) 채용 공고 과목(담당업무) 시간강사(기술) 채용인원 1 보수/임금 모집정보 동대문구 접수기간 2026.12.03 10:13 ~ 2026.12.07 15:00 채용기간 2026.12.21 ~ 2026.12.23 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115791",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.800Z"
-    },
-    {
-      "id": "seoul_115787",
-      "sido": "서울",
-      "school": "정신여자고등학교",
-      "subject": "정보컴퓨터,윤리,음악",
-      "level": "고등",
-      "title": "정신여자고등학교 | 02-423-2775 | 등록일 : 2026-12-03 조회수 : 1081 2027학년도 기간제교사 채용공고(정보컴퓨터,윤리,음악) 과목(담당업무) 정보.컴퓨터1명, 윤리1명, 음악1명 채용인원 3 보수/임금 모집정보 송파구 접수기간 2026.12.03 08:41 ~ 2026.12.07 12:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115787",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.801Z"
+      "crawled_at": "2026-12-07T03:03:22.244Z"
     },
     {
       "id": "seoul_115759",
@@ -371,11 +167,95 @@
       "school": "방산고등학교",
       "subject": "역사",
       "level": "고등",
-      "title": "방산고등학교 | 02-418-2602 | 등록일 : 2026-12-02 조회수 : 150 방산고등학교 시간강사(역사) 채용공고 과목(담당업무) 역사(1학년) 채용인원 1 보수/임금 모집정보 송파구 접수기간 2026.12.02 08:00 ~ 2026.12.07 16:00 채용기간 2026.12.18 ~ 2027.01.06 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "방산고등학교 | 02-418-2602 | 등록일 : 2026-12-02 조회수 : 168 방산고등학교 시간강사(역사) 채용공고 과목(담당업무) 역사(1학년) 채용인원 1 보수/임금 모집정보 송파구 접수기간 2026.12.02 08:00 ~ 2026.12.07 16:00 채용기간 2026.12.18 ~ 2027.01.06 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-07",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115759",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.801Z"
+      "crawled_at": "2026-12-07T03:03:20.295Z"
+    },
+    {
+      "id": "seoul_115980",
+      "sido": "서울",
+      "school": "서울특별시남부교육지원청",
+      "subject": "긴급",
+      "level": "초등",
+      "title": "서울특별시남부교육지원청 | 02-2165-2154 | 등록일 : 2026-12-07 조회수 : 21 (긴급) 12/8~12/9 여의도초 특수학급 담임 시간강사 채용 과목(담당업무) 특수학급 담임 채용인원 1 보수/임금 시급 모집정보 영등포구 접수기간 2026.12.07 09:40 ~ 2026.12.07 23:59 채용기간 2026.12.08 ~ 2026.12.09 직무분야 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
+      "deadline": "2026-12-07",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115980",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:20.296Z"
+    },
+    {
+      "id": "seoul_115916",
+      "sido": "서울",
+      "school": "전동중학교",
+      "subject": "2차",
+      "level": "중등",
+      "title": "전동중학교 | 02-6464-8007 | 등록일 : 2026-12-04 조회수 : 157 [전동중] 진로 시간강사 채용(2차) 과목(담당업무) 진로진학 채용인원 1 보수/임금 시급 25000 모집정보 동대문구 접수기간 2026.12.04 15:13 ~ 2026.12.07 14:00 채용기간 2026.12.16 ~ 2026.12.22 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "deadline": "2026-12-07",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115916",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:24.533Z"
+    },
+    {
+      "id": "seoul_115521",
+      "sido": "서울",
+      "school": "대경중학교",
+      "subject": "대경중",
+      "level": "중등",
+      "title": "대경중학교 | 02-6325-4943 | 등록일 : 2026-11-30 조회수 : 420 2027학년도 영어회화전문강사 신규채용 공고(대경중) 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 중구 접수기간 2026.11.30 10:38 ~ 2026.12.07 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "deadline": "2026-12-07",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115521",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:27.481Z"
+    },
+    {
+      "id": "seoul_115837",
+      "sido": "서울",
+      "school": "상암중학교",
+      "subject": "마포, 상암중",
+      "level": "중등",
+      "title": "상암중학교 | 010-8642-1202 | 등록일 : 2026-12-04 조회수 : 206 (마포, 상암중)2026학년도 시간강사 채용 공고(미술, 12.28.-12.30.) 과목(담당업무) 미술 채용인원 1 보수/임금 모집정보 마포구 접수기간 2026.12.04 04:24 ~ 2026.12.07 16:30 채용기간 2026.12.28 ~ 2026.12.30 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "deadline": "2026-12-07",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115837",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:28.768Z"
+    },
+    {
+      "id": "seoul_115827",
+      "sido": "서울",
+      "school": "염창중학교",
+      "subject": "국어",
+      "level": "중등",
+      "title": "염창중학교 | 02-3665-5429 | 등록일 : 2026-12-03 조회수 : 161 염창중학교 시간강사 공고(국어) 과목(담당업무) 시간강사(국어) 채용인원 1 보수/임금 시급 25,000원 모집정보 강서구 접수기간 2026.12.03 15:01 ~ 2026.12.07 15:00 채용기간 2026.12.22 ~ 2026.12.24 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "deadline": "2026-12-07",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115827",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:30.230Z"
+    },
+    {
+      "id": "seoul_115814",
+      "sido": "서울",
+      "school": "서울신구유치원",
+      "subject": "서울신구유",
+      "level": "유치",
+      "title": "서울신구유치원 | 02-3446-7480 | 등록일 : 2026-12-03 조회수 : 169 (서울신구유)2026년 유치원 특수학급 시간강사 채용 공고 과목(담당업무) 유치원 특수학급 담당 채용인원 1 보수/임금 시급 25,000 모집정보 강남구 접수기간 2026.12.03 13:00 ~ 2026.12.07 20:00 채용기간 2026.12.07 ~ 2026.12.11 직무분야 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
+      "deadline": "2026-12-07",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115814",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:31.862Z"
+    },
+    {
+      "id": "seoul_115791",
+      "sido": "서울",
+      "school": "경희중학교",
+      "subject": "기술",
+      "level": "중등",
+      "title": "경희중학교 | 02-957-9051 | 등록일 : 2026-12-03 조회수 : 86 2026학년도 2학기 경희중학교 시간강사(기술) 채용 공고 과목(담당업무) 시간강사(기술) 채용인원 1 보수/임금 모집정보 동대문구 접수기간 2026.12.03 10:13 ~ 2026.12.07 15:00 채용기간 2026.12.21 ~ 2026.12.23 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "deadline": "2026-12-07",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115791",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:31.862Z"
     },
     {
       "id": "seoul_115736",
@@ -383,11 +263,11 @@
       "school": "서울특별시성동광진교육지원청",
       "subject": "Wee",
       "level": "",
-      "title": "서울특별시성동광진교육지원청 | 02-2286-3782 | 등록일 : 2026-12-02 조회수 : 580 성동마음이랑 위(Wee)센터 전문상담교사(기간제교원) 채용 과목(담당업무) 전문상담교사 채용인원 1 보수/임금 월급 모집정보 성동구 접수기간 2026.12.02 10:00 ~ 2026.12.07 17:00 채용기간 2026.12.14 ~ 2027.01.22 직무분야 계약제교원 > 기간제교원 > 전문상담교사",
+      "title": "서울특별시성동광진교육지원청 | 02-2286-3782 | 등록일 : 2026-12-02 조회수 : 609 성동마음이랑 위(Wee)센터 전문상담교사(기간제교원) 채용 과목(담당업무) 전문상담교사 채용인원 1 보수/임금 월급 모집정보 성동구 접수기간 2026.12.02 10:00 ~ 2026.12.07 17:00 채용기간 2026.12.14 ~ 2027.01.22 직무분야 계약제교원 > 기간제교원 > 전문상담교사",
       "deadline": "2026-12-07",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115736",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:31.788Z"
+      "crawled_at": "2026-12-07T03:03:34.758Z"
     },
     {
       "id": "seoul_115670",
@@ -395,11 +275,11 @@
       "school": "경희여자중학교",
       "subject": "담당업무",
       "level": "중등",
-      "title": "경희여자중학교 | 02-6072-1877 | 등록일 : 2026-12-01 조회수 : 522 경희여자중학교 학습지원 코디 채용 공고 과목(담당업무) - 채용인원 1 보수/임금 모집정보 동대문구 접수기간 2026.12.01 14:08 ~ 2026.12.07 15:00 채용기간 2026.12.14 ~ 2027.01.22 직무분야 계약제교원 > 시간강사 > 기타강사",
+      "title": "경희여자중학교 | 02-6072-1877 | 등록일 : 2026-12-01 조회수 : 535 경희여자중학교 학습지원 코디 채용 공고 과목(담당업무) - 채용인원 1 보수/임금 모집정보 동대문구 접수기간 2026.12.01 14:08 ~ 2026.12.07 15:00 채용기간 2026.12.14 ~ 2027.01.22 직무분야 계약제교원 > 시간강사 > 기타강사",
       "deadline": "2026-12-07",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115670",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:33.520Z"
+      "crawled_at": "2026-12-07T03:03:36.079Z"
     },
     {
       "id": "seoul_115668",
@@ -407,11 +287,11 @@
       "school": "서울토성초등학교",
       "subject": "서울토성초",
       "level": "초등",
-      "title": "서울토성초등학교 | 02-475-5036 | 등록일 : 2026-12-01 조회수 : 266 (서울토성초) 방과후교실 방학 특강 강사 채용(사물놀이) 과목(담당업무) 방과후교실 강사(사물놀이) 채용인원 1 보수/임금 모집정보 송파구 접수기간 2026.12.01 12:00 ~ 2026.12.07 16:00 채용기간 2026.12.01 ~ 2026.12.07 직무분야 계약제교원 > 시간강사 > 초등강사",
+      "title": "서울토성초등학교 | 02-475-5036 | 등록일 : 2026-12-01 조회수 : 278 (서울토성초) 방과후교실 방학 특강 강사 채용(사물놀이) 과목(담당업무) 방과후교실 강사(사물놀이) 채용인원 1 보수/임금 모집정보 송파구 접수기간 2026.12.01 12:00 ~ 2026.12.07 16:00 채용기간 2026.12.01 ~ 2026.12.07 직무분야 계약제교원 > 시간강사 > 초등강사",
       "deadline": "2026-12-07",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115668",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:33.520Z"
+      "crawled_at": "2026-12-07T03:03:36.080Z"
     },
     {
       "id": "seoul_115665",
@@ -419,11 +299,11 @@
       "school": "개웅중학교",
       "subject": "개웅중",
       "level": "중등",
-      "title": "개웅중학교 | 02-2616-7617 | 등록일 : 2026-12-01 조회수 : 316 (개웅중) 시간강사(영어) 채용 공고 과목(담당업무) 영어 채용인원 1 보수/임금 모집정보 구로구 접수기간 2026.12.01 12:24 ~ 2026.12.07 15:00 채용기간 2026.12.29 ~ 2026.12.31 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "개웅중학교 | 02-2616-7617 | 등록일 : 2026-12-01 조회수 : 330 (개웅중) 시간강사(영어) 채용 공고 과목(담당업무) 영어 채용인원 1 보수/임금 모집정보 구로구 접수기간 2026.12.01 12:24 ~ 2026.12.07 15:00 채용기간 2026.12.29 ~ 2026.12.31 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-07",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115665",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:33.520Z"
+      "crawled_at": "2026-12-07T03:03:36.081Z"
     },
     {
       "id": "seoul_115638",
@@ -431,11 +311,11 @@
       "school": "윤중중학교",
       "subject": "담당업무",
       "level": "중등",
-      "title": "윤중중학교 | 02-783-4478 | 등록일 : 2026-12-01 조회수 : 318 2027학년도 윤중중 영어회화 전문강사 신규채용 공고 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 월급 채용 공고문 참조 모집정보 영등포구 접수기간 2026.12.01 09:50 ~ 2026.12.07 15:00 채용기간 2027.04.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "윤중중학교 | 02-783-4478 | 등록일 : 2026-12-01 조회수 : 324 2027학년도 윤중중 영어회화 전문강사 신규채용 공고 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 월급 채용 공고문 참조 모집정보 영등포구 접수기간 2026.12.01 09:50 ~ 2026.12.07 15:00 채용기간 2027.04.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-07",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115638",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:36.601Z"
+      "crawled_at": "2026-12-07T03:03:37.387Z"
     },
     {
       "id": "seoul_115504",
@@ -443,23 +323,11 @@
       "school": "개웅중학교",
       "subject": "개웅중",
       "level": "중등",
-      "title": "개웅중학교 | 02-2616-7617 | 등록일 : 2026-11-30 조회수 : 313 (개웅중) 시간강사(사회/역사) 채용 공고 과목(담당업무) 사회, 역사 채용인원 1 보수/임금 모집정보 구로구 접수기간 2026.12.01 00:00 ~ 2026.12.07 15:00 채용기간 2026.12.21 ~ 2026.12.28 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "개웅중학교 | 02-2616-7617 | 등록일 : 2026-11-30 조회수 : 323 (개웅중) 시간강사(사회/역사) 채용 공고 과목(담당업무) 사회, 역사 채용인원 1 보수/임금 모집정보 구로구 접수기간 2026.12.01 00:00 ~ 2026.12.07 15:00 채용기간 2026.12.21 ~ 2026.12.28 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-07",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115504",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:38.447Z"
-    },
-    {
-      "id": "seoul_115525",
-      "sido": "서울",
-      "school": "성신유치원",
-      "subject": "재공고",
-      "level": "유치",
-      "title": "성신유치원 | 02-920-7384 | 등록일 : 2026-11-30 조회수 : 273 2027학년도 성신여자대학교 성신유치원 정교사 채용 계획 (재공고) 과목(담당업무) 정교사 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.11.30 10:49 ~ 2026.12.07 12:00 채용기간 2026.11.30 ~ 2026.12.07 직무분야 정규교원 > 기타교과 > 유치원",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115525",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:39.993Z"
+      "crawled_at": "2026-12-07T03:03:38.639Z"
     },
     {
       "id": "seoul_115518",
@@ -467,23 +335,11 @@
       "school": "길음중학교",
       "subject": "길음중",
       "level": "중등",
-      "title": "길음중학교 | 02-910-8770 | 등록일 : 2026-11-30 조회수 : 252 (길음중) 시간강사(국어) 채용 공고 과목(담당업무) 국어 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.11.30 10:12 ~ 2026.12.07 23:59 채용기간 2026.12.28 ~ 2027.01.04 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "길음중학교 | 02-910-8770 | 등록일 : 2026-11-30 조회수 : 257 (길음중) 시간강사(국어) 채용 공고 과목(담당업무) 국어 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.11.30 10:12 ~ 2026.12.07 23:59 채용기간 2026.12.28 ~ 2027.01.04 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-07",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115518",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:39.993Z"
-    },
-    {
-      "id": "seoul_115468",
-      "sido": "서울",
-      "school": "삼육대학교부속유치원",
-      "subject": "인턴교사",
-      "level": "유치",
-      "title": "삼육대학교부속유치원 | 02-3399-1173 | 등록일 : 2026-11-27 조회수 : 609 2026학년도 유치원 방과후과정(인턴교사) 기간제 교사 채용 과목(담당업무) 방과후과정 기간제 교사 채용인원 0 보수/임금 월급 추후협의 모집정보 노원구 접수기간 2026.11.30 09:00 ~ 2026.12.07 12:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 유치원교원 계약제교원 > 기간제교원 > 기타기간제교원",
-      "deadline": "2026-12-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115468",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:39.994Z"
+      "crawled_at": "2026-12-07T03:03:38.640Z"
     },
     {
       "id": "chungnam_12603",
@@ -495,43 +351,7 @@
       "deadline": "2026-12-07",
       "url": "http://www.cne.go.kr/apply/list.do?s=cne&m=032101",
       "source": "cne.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.177Z"
-    },
-    {
-      "id": "chungnam_12601",
-      "sido": "충남",
-      "school": "온양여자고등학교",
-      "subject": "물리",
-      "level": "고등",
-      "title": "온양여자고등학교 시간제 강사(물리) 기간제교사 채용",
-      "deadline": "2026-12-07",
-      "url": "http://www.cne.go.kr/apply/list.do?s=cne&m=032101",
-      "source": "cne.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.177Z"
-    },
-    {
-      "id": "chungnam_12599",
-      "sido": "충남",
-      "school": "공주신관유치원",
-      "subject": "졸업[수료] 이후 방과후 과정 돌봄 강사",
-      "level": "유치",
-      "title": "공주신관유치원 졸업[수료] 이후 방과후 과정 돌봄 강사 기간제교사 채용",
-      "deadline": "2026-12-07",
-      "url": "http://www.cne.go.kr/apply/list.do?s=cne&m=032101",
-      "source": "cne.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.177Z"
-    },
-    {
-      "id": "daejeon_3368242",
-      "sido": "대전",
-      "school": "대전지족초등학교병설유치원",
-      "subject": "",
-      "level": "초등",
-      "title": "대전지족초등학교병설유치원 방과후과정 전담사 기간제 채용 공고",
-      "deadline": "2026-12-07",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368242&lev=0&searchType=null&statusYN=W&page=4&s=dje&m=030202&opType=N",
-      "source": "dje.go.kr",
-      "crawled_at": "2026-12-06T22:38:24.356Z"
+      "crawled_at": "2026-12-07T03:03:24.368Z"
     },
     {
       "id": "gbe_kr_1670331",
@@ -543,7 +363,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670331",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:20.173Z"
+      "crawled_at": "2026-12-07T03:03:23.190Z"
     },
     {
       "id": "gbe_kr_1670324",
@@ -555,7 +375,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670324",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:20.173Z"
+      "crawled_at": "2026-12-07T03:03:23.190Z"
     },
     {
       "id": "gbe_kr_1670283",
@@ -567,7 +387,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670283",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:20.173Z"
+      "crawled_at": "2026-12-07T03:03:23.191Z"
     },
     {
       "id": "gbe_kr_1670275",
@@ -579,7 +399,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670275",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:20.173Z"
+      "crawled_at": "2026-12-07T03:03:24.711Z"
     },
     {
       "id": "gbe_kr_1670230",
@@ -591,7 +411,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670230",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:20.174Z"
+      "crawled_at": "2026-12-07T03:03:24.711Z"
     },
     {
       "id": "gbe_kr_1670117",
@@ -603,7 +423,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670117",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:21.771Z"
+      "crawled_at": "2026-12-07T03:03:24.711Z"
     },
     {
       "id": "gbe_kr_1670049",
@@ -615,7 +435,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670049",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:21.771Z"
+      "crawled_at": "2026-12-07T03:03:24.711Z"
     },
     {
       "id": "gbe_kr_1669912",
@@ -627,7 +447,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669912",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:21.771Z"
+      "crawled_at": "2026-12-07T03:03:26.085Z"
     },
     {
       "id": "gbe_kr_1669757",
@@ -639,7 +459,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669757",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:21.772Z"
+      "crawled_at": "2026-12-07T03:03:26.085Z"
     },
     {
       "id": "gbe_kr_1669752",
@@ -651,7 +471,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669752",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:21.772Z"
+      "crawled_at": "2026-12-07T03:03:26.085Z"
     },
     {
       "id": "gbe_kr_1669733",
@@ -663,7 +483,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669733",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:23.469Z"
+      "crawled_at": "2026-12-07T03:03:26.085Z"
     },
     {
       "id": "gbe_kr_1669645",
@@ -675,7 +495,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669645",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:23.469Z"
+      "crawled_at": "2026-12-07T03:03:26.085Z"
     },
     {
       "id": "gbe_kr_1669643",
@@ -687,7 +507,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669643",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:23.469Z"
+      "crawled_at": "2026-12-07T03:03:27.387Z"
     },
     {
       "id": "gbe_kr_1669626",
@@ -699,7 +519,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669626",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:23.469Z"
+      "crawled_at": "2026-12-07T03:03:27.388Z"
     },
     {
       "id": "gbe_kr_1669387",
@@ -711,7 +531,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669387",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:25.031Z"
+      "crawled_at": "2026-12-07T03:03:27.388Z"
     },
     {
       "id": "gbe_kr_1668945",
@@ -723,7 +543,7 @@
       "deadline": "2026-12-07",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1668945",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:27.120Z"
+      "crawled_at": "2026-12-07T03:03:31.086Z"
     },
     {
       "id": "busan_1185602",
@@ -735,7 +555,7 @@
       "deadline": "2026-12-08",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185602",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:16.530Z"
+      "crawled_at": "2026-12-07T03:03:20.115Z"
     },
     {
       "id": "busan_1185475",
@@ -747,7 +567,7 @@
       "deadline": "2026-12-08",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185475",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.815Z"
+      "crawled_at": "2026-12-07T03:03:21.784Z"
     },
     {
       "id": "busan_1185314",
@@ -759,7 +579,7 @@
       "deadline": "2026-12-08",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185314",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.312Z"
+      "crawled_at": "2026-12-07T03:03:22.476Z"
     },
     {
       "id": "busan_1185182",
@@ -771,7 +591,7 @@
       "deadline": "2026-12-08",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185182",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.499Z"
+      "crawled_at": "2026-12-07T03:03:23.945Z"
     },
     {
       "id": "busan_1185136",
@@ -783,7 +603,7 @@
       "deadline": "2026-12-08",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185136",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.000Z"
+      "crawled_at": "2026-12-07T03:03:24.690Z"
     },
     {
       "id": "busan_1184981",
@@ -795,7 +615,7 @@
       "deadline": "2026-12-08",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1184981",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.029Z"
+      "crawled_at": "2026-12-07T03:03:26.145Z"
     },
     {
       "id": "gyeongnam_1816266",
@@ -808,7 +628,7 @@
       "region": "창원",
       "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816266",
       "source": "gne.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.382Z"
+      "crawled_at": "2026-12-07T03:03:20.181Z"
     },
     {
       "id": "gyeongnam_1816217",
@@ -821,7 +641,7 @@
       "region": "창원",
       "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816217",
       "source": "gne.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.663Z"
+      "crawled_at": "2026-12-07T03:03:21.156Z"
     },
     {
       "id": "gyeongnam_1816180",
@@ -834,7 +654,7 @@
       "region": "창원",
       "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816180",
       "source": "gne.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.956Z"
+      "crawled_at": "2026-12-07T03:03:23.317Z"
     },
     {
       "id": "gyeongnam_1816173",
@@ -847,7 +667,7 @@
       "region": "창원",
       "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816173",
       "source": "gne.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.957Z"
+      "crawled_at": "2026-12-07T03:03:23.324Z"
     },
     {
       "id": "gangwon_4664",
@@ -859,7 +679,7 @@
       "deadline": "2026-12-08",
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.917Z"
+      "crawled_at": "2026-12-07T03:03:22.244Z"
     },
     {
       "id": "gangwon_4662",
@@ -871,19 +691,7 @@
       "deadline": "2026-12-08",
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.917Z"
-    },
-    {
-      "id": "seoul_115929",
-      "sido": "서울",
-      "school": "서울신정초등학교",
-      "subject": "신정초",
-      "level": "초등",
-      "title": "서울신정초등학교 | 010-3863-5251 | 등록일 : 2026-12-06 조회수 : 134 (신정초)특수반 시간강사 모십니다.(12.7/12.8) 과목(담당업무) 특수반 담임 대체 채용인원 1 보수/임금 모집정보 강서구 접수기간 2026.12.06 12:15 ~ 2026.12.08 08:32 채용기간 2026.12.07 ~ 2026.12.08 직무분야 계약제교원 > 시간강사 > 초등강사",
-      "deadline": "2026-12-08",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115929",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.088Z"
+      "crawled_at": "2026-12-07T03:03:22.244Z"
     },
     {
       "id": "seoul_115925",
@@ -891,11 +699,23 @@
       "school": "서운중학교",
       "subject": "서운중학교",
       "level": "중등",
-      "title": "서운중학교 | 02-3473-2701 | 등록일 : 2026-12-05 조회수 : 167 (서운중학교) 국어과 시간강사 채용 공고(12.7~12.8.) 과목(담당업무) 국어 채용인원 1 보수/임금 모집정보 서초구 접수기간 2026.12.05 10:39 ~ 2026.12.08 00:00 채용기간 2026.12.07 ~ 2026.12.08 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "서운중학교 | 02-3473-2701 | 등록일 : 2026-12-05 조회수 : 193 (서운중학교) 국어과 시간강사 채용 공고(12.8~12.9.)(기간 수정. 재공고) 과목(담당업무) 국어 채용인원 1 보수/임금 모집정보 서초구 접수기간 2026.12.05 10:39 ~ 2026.12.08 00:00 채용기간 2026.12.08 ~ 2026.12.09 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115925",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.088Z"
+      "crawled_at": "2026-12-07T03:03:21.749Z"
+    },
+    {
+      "id": "seoul_115929",
+      "sido": "서울",
+      "school": "서울신정초등학교",
+      "subject": "신정초",
+      "level": "초등",
+      "title": "서울신정초등학교 | 010-3863-5251 | 등록일 : 2026-12-06 조회수 : 157 (신정초)특수반 시간강사 모십니다.(12.7/12.8) 과목(담당업무) 특수반 담임 대체 채용인원 1 보수/임금 모집정보 강서구 접수기간 2026.12.06 12:15 ~ 2026.12.08 08:32 채용기간 2026.12.07 ~ 2026.12.08 직무분야 계약제교원 > 시간강사 > 초등강사",
+      "deadline": "2026-12-08",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115929",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:23.261Z"
     },
     {
       "id": "seoul_115934",
@@ -903,11 +723,11 @@
       "school": "서울경기상업고등학교",
       "subject": "상업 1명",
       "level": "고등",
-      "title": "서울경기상업고등학교 | 02-6362-1291 | 등록일 : 2026-12-04 조회수 : 158 경기상업고등학교 시간강사 채용 공고(상업 1명) 과목(담당업무) 상업 채용인원 1 보수/임금 모집정보 종로구 접수기간 2026.12.04 16:21 ~ 2026.12.08 12:00 채용기간 2026.12.18 ~ 2027.01.08 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
+      "title": "서울경기상업고등학교 | 02-6362-1291 | 등록일 : 2026-12-04 조회수 : 174 경기상업고등학교 시간강사 채용 공고(상업 1명) 과목(담당업무) 상업 채용인원 1 보수/임금 모집정보 종로구 접수기간 2026.12.04 16:21 ~ 2026.12.08 12:00 채용기간 2026.12.18 ~ 2027.01.08 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115934",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.089Z"
+      "crawled_at": "2026-12-07T03:03:24.531Z"
     },
     {
       "id": "seoul_115933",
@@ -915,11 +735,11 @@
       "school": "서울경기상업고등학교",
       "subject": "수학 1명",
       "level": "고등",
-      "title": "서울경기상업고등학교 | 02-6362-1291 | 등록일 : 2026-12-04 조회수 : 183 경기상업고등학교 기간제교원 채용 공고 안내(수학 1명) 과목(담당업무) 수학 채용인원 1 보수/임금 모집정보 종로구 접수기간 2026.12.05 16:14 ~ 2026.12.08 12:00 채용기간 2026.12.22 ~ 2027.01.12 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
+      "title": "서울경기상업고등학교 | 02-6362-1291 | 등록일 : 2026-12-04 조회수 : 215 경기상업고등학교 기간제교원 채용 공고 안내(수학 1명) 과목(담당업무) 수학 채용인원 1 보수/임금 모집정보 종로구 접수기간 2026.12.05 16:14 ~ 2026.12.08 12:00 채용기간 2026.12.22 ~ 2027.01.12 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115933",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.090Z"
+      "crawled_at": "2026-12-07T03:03:24.531Z"
     },
     {
       "id": "seoul_115932",
@@ -927,11 +747,11 @@
       "school": "서울상현초등학교",
       "subject": "YBM 김혜리",
       "level": "초등",
-      "title": "서울상현초등학교 | 02-826-9740 | 등록일 : 2026-12-04 조회수 : 250 | 즉시지원 1 5학년 영어 12.9.~12.10 총 10시간(YBM 김혜리) 12단원 1~2차시 과목(담당업무) 5학년 영어 수업 채용인원 1 보수/임금 시급 모집정보 동작구 접수기간 2026.12.04 16:14 ~ 2026.12.08 16:00 채용기간 2026.12.09 ~ 2026.12.10 직무분야 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "서울상현초등학교 | 02-826-9740 | 등록일 : 2026-12-04 조회수 : 276 | 즉시지원 1 5학년 영어 12.9.~12.10 총 10시간(YBM 김혜리) 12단원 1~2차시 과목(담당업무) 5학년 영어 수업 채용인원 1 보수/임금 시급 모집정보 동작구 접수기간 2026.12.04 16:14 ~ 2026.12.08 16:00 채용기간 2026.12.09 ~ 2026.12.10 직무분야 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115932",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.090Z"
+      "crawled_at": "2026-12-07T03:03:24.531Z"
     },
     {
       "id": "seoul_115911",
@@ -939,11 +759,11 @@
       "school": "서울명신초등학교",
       "subject": "12.9/12.14",
       "level": "초등",
-      "title": "서울명신초등학교 | 02-766-1415 | 등록일 : 2026-12-04 조회수 : 253 (12.9/12.14)초등 시간강사 구인 과목(담당업무) 5학년 시간강사 채용인원 1 보수/임금 시급 모집정보 종로구 접수기간 2026.12.04 15:55 ~ 2026.12.08 00:00 채용기간 2026.12.09 ~ 2026.12.14 직무분야 계약제교원 > 시간강사 > 초등강사",
+      "title": "서울명신초등학교 | 02-766-1415 | 등록일 : 2026-12-04 조회수 : 283 (12.9/12.14)초등 시간강사 구인 과목(담당업무) 5학년 시간강사 채용인원 1 보수/임금 시급 모집정보 종로구 접수기간 2026.12.04 15:55 ~ 2026.12.08 00:00 채용기간 2026.12.09 ~ 2026.12.14 직무분야 계약제교원 > 시간강사 > 초등강사",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115911",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.090Z"
+      "crawled_at": "2026-12-07T03:03:24.532Z"
     },
     {
       "id": "seoul_115908",
@@ -951,11 +771,11 @@
       "school": "이수중학교",
       "subject": "기술가정, 음악",
       "level": "중등",
-      "title": "이수중학교 | 02-521-4651 | 등록일 : 2026-12-04 조회수 : 352 이수중학교 시간강사 채용(기술가정, 음악) 과목(담당업무) 시간강사(기술가정, 기술, 가정, 음악) 채용인원 2 보수/임금 시급 25000 모집정보 서초구 접수기간 2026.12.04 15:28 ~ 2026.12.08 16:00 채용기간 2026.12.17 ~ 2027.01.07 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "이수중학교 | 02-521-4651 | 등록일 : 2026-12-04 조회수 : 394 이수중학교 시간강사 채용(기술가정, 음악) 과목(담당업무) 시간강사(기술가정, 기술, 가정, 음악) 채용인원 2 보수/임금 시급 25000 모집정보 서초구 접수기간 2026.12.04 15:28 ~ 2026.12.08 16:00 채용기간 2026.12.17 ~ 2027.01.07 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115908",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.362Z"
+      "crawled_at": "2026-12-07T03:03:24.533Z"
     },
     {
       "id": "seoul_115867",
@@ -963,11 +783,11 @@
       "school": "서울창동초등학교",
       "subject": "창동초",
       "level": "초등",
-      "title": "서울창동초등학교 | 02-900-9575 | 등록일 : 2026-12-04 조회수 : 243 (창동초) 기간제 보건교사 채용공고 과목(담당업무) 보건 채용인원 1 보수/임금 모집정보 도봉구 접수기간 2026.12.04 10:00 ~ 2026.12.08 14:00 채용기간 2027.01.20 ~ 2027.04.19 직무분야 계약제교원 > 기간제교원 > 보건교사",
+      "title": "서울창동초등학교 | 02-900-9575 | 등록일 : 2026-12-04 조회수 : 273 (창동초) 기간제 보건교사 채용공고 과목(담당업무) 보건 채용인원 1 보수/임금 모집정보 도봉구 접수기간 2026.12.04 10:00 ~ 2026.12.08 14:00 채용기간 2027.01.20 ~ 2027.04.19 직무분야 계약제교원 > 기간제교원 > 보건교사",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115867",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.077Z"
+      "crawled_at": "2026-12-07T03:03:27.481Z"
     },
     {
       "id": "seoul_115842",
@@ -975,11 +795,11 @@
       "school": "하계중학교",
       "subject": "미술과",
       "level": "중등",
-      "title": "하계중학교 | 02-3399-0242 | 등록일 : 2026-12-04 조회수 : 221 2026학년도 2학기 하계중학교 시간강사(미술과) 채용 공고 과목(담당업무) 미술 채용인원 1 보수/임금 시급 25000 모집정보 노원구 접수기간 2026.12.04 08:51 ~ 2026.12.08 00:00 채용기간 2026.12.21 ~ 2026.12.30 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고) 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "하계중학교 | 02-3399-0242 | 등록일 : 2026-12-04 조회수 : 240 2026학년도 2학기 하계중학교 시간강사(미술과) 채용 공고 과목(담당업무) 미술 채용인원 1 보수/임금 시급 25000 모집정보 노원구 접수기간 2026.12.04 08:51 ~ 2026.12.08 00:00 채용기간 2026.12.21 ~ 2026.12.30 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고) 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115842",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.340Z"
+      "crawled_at": "2026-12-07T03:03:28.768Z"
     },
     {
       "id": "seoul_115766",
@@ -987,11 +807,11 @@
       "school": "세륜중학교",
       "subject": "담당업무",
       "level": "중등",
-      "title": "세륜중학교 | 02-411-1000 | 등록일 : 2026-12-02 조회수 : 298 2027학년도 세륜중학교 영어회화전문강사 채용 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 송파구 접수기간 2026.12.02 16:06 ~ 2026.12.08 15:00 채용기간 2027.03.01 ~ 2027.08.31 직무분야 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "세륜중학교 | 02-411-1000 | 등록일 : 2026-12-02 조회수 : 305 2027학년도 세륜중학교 영어회화전문강사 채용 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 송파구 접수기간 2026.12.02 16:06 ~ 2026.12.08 15:00 채용기간 2027.03.01 ~ 2027.08.31 직무분야 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115766",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.801Z"
+      "crawled_at": "2026-12-07T03:03:31.863Z"
     },
     {
       "id": "seoul_115705",
@@ -999,11 +819,11 @@
       "school": "서울창동초등학교",
       "subject": "창동초",
       "level": "초등",
-      "title": "서울창동초등학교 | 02-996-0998 | 등록일 : 2026-12-02 조회수 : 654 (창동초)2026학년도 맞춤형 프로그램 강사 채용 공고(놀이체육) 과목(담당업무) 맞춤형교실 프로그램 강사(놀이체육) 채용인원 1 보수/임금 모집정보 도봉구 접수기간 2026.12.02 15:00 ~ 2026.12.08 10:00 채용기간 2027.01.04 ~ 2027.02.26 직무분야 계약제교원 > 시간강사 > 기타강사",
+      "title": "서울창동초등학교 | 02-996-0998 | 등록일 : 2026-12-02 조회수 : 687 (창동초)2026학년도 맞춤형 프로그램 강사 채용 공고(놀이체육) 과목(담당업무) 맞춤형교실 프로그램 강사(놀이체육) 채용인원 1 보수/임금 모집정보 도봉구 접수기간 2026.12.02 15:00 ~ 2026.12.08 10:00 채용기간 2027.01.04 ~ 2027.02.26 직무분야 계약제교원 > 시간강사 > 기타강사",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115705",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:31.788Z"
+      "crawled_at": "2026-12-07T03:03:33.303Z"
     },
     {
       "id": "seoul_115750",
@@ -1011,11 +831,11 @@
       "school": "태강삼육초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "태강삼육초등학교 | 02-972-3671 | 등록일 : 2026-12-02 조회수 : 220 2027학년도 태강삼육초등학교 체육강사 채용 공고 과목(담당업무) 체육 채용인원 1 보수/임금 모집정보 노원구 접수기간 2026.12.04 00:00 ~ 2026.12.08 23:59 채용기간 2027.03.02 ~ 2028.02.09 직무분야 계약제교원 > 시간강사 > 초등강사",
+      "title": "태강삼육초등학교 | 02-972-3671 | 등록일 : 2026-12-02 조회수 : 257 2027학년도 태강삼육초등학교 체육강사 채용 공고 과목(담당업무) 체육 채용인원 1 보수/임금 모집정보 노원구 접수기간 2026.12.04 00:00 ~ 2026.12.08 23:59 채용기간 2027.03.02 ~ 2028.02.09 직무분야 계약제교원 > 시간강사 > 초등강사",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115750",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:31.788Z"
+      "crawled_at": "2026-12-07T03:03:34.758Z"
     },
     {
       "id": "seoul_115642",
@@ -1023,11 +843,11 @@
       "school": "경기초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "경기초등학교 | 02-3146-9501 | 등록일 : 2026-12-01 조회수 : 559 2027학년도 경기초등학교 기간제 교사 채용 공고 과목(담당업무) 초등학교 담임 교사 채용인원 3 보수/임금 모집정보 서대문구 접수기간 2026.12.01 10:09 ~ 2026.12.08 15:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 초등교원",
+      "title": "경기초등학교 | 02-3146-9501 | 등록일 : 2026-12-01 조회수 : 596 2027학년도 경기초등학교 기간제 교사 채용 공고 과목(담당업무) 초등학교 담임 교사 채용인원 3 보수/임금 모집정보 서대문구 접수기간 2026.12.01 10:09 ~ 2026.12.08 15:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 초등교원",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115642",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:31.789Z"
+      "crawled_at": "2026-12-07T03:03:34.759Z"
     },
     {
       "id": "seoul_115732",
@@ -1035,59 +855,11 @@
       "school": "경기초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "경기초등학교 | 02-3146-9527 | 등록일 : 2026-12-02 조회수 : 421 2027학년도 경기초등학교 원어민 영어 보조교사 채용 공고 과목(담당업무) 초등 영어 원어민 강 채용인원 1 보수/임금 모집정보 서대문구 접수기간 2026.12.02 07:00 ~ 2026.12.08 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 초등강사",
+      "title": "경기초등학교 | 02-3146-9527 | 등록일 : 2026-12-02 조회수 : 429 2027학년도 경기초등학교 원어민 영어 보조교사 채용 공고 과목(담당업무) 초등 영어 원어민 강 채용인원 1 보수/임금 모집정보 서대문구 접수기간 2026.12.02 07:00 ~ 2026.12.08 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 초등강사",
       "deadline": "2026-12-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115732",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:31.789Z"
-    },
-    {
-      "id": "chungnam_12594",
-      "sido": "충남",
-      "school": "배방고등학교",
-      "subject": "시간강사",
-      "level": "고등",
-      "title": "배방고등학교 영어(시간강사) 기간제교사 채용",
-      "deadline": "2026-12-08",
-      "url": "http://www.cne.go.kr/apply/list.do?s=cne&m=032101",
-      "source": "cne.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.177Z"
-    },
-    {
-      "id": "daejeon_3368651",
-      "sido": "대전",
-      "school": "오정중학교",
-      "subject": "전문상담사",
-      "level": "중등",
-      "title": "오정중학교 기간제 교육공무직원(전문상담사) 채용 공고",
-      "deadline": "2026-12-08",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368651&lev=0&searchType=null&statusYN=W&page=2&s=dje&m=030202&opType=N",
-      "source": "dje.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.333Z"
-    },
-    {
-      "id": "daejeon_3368512",
-      "sido": "대전",
-      "school": "대전선유초등학교",
-      "subject": "교무행정늘봄실무사",
-      "level": "초등",
-      "title": "2026학년도 대전선유초등학교 기간제 교육공무직(교무행정늘봄실무사) 채용 공고",
-      "deadline": "2026-12-08",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368512&lev=0&searchType=null&statusYN=W&page=3&s=dje&m=030202&opType=N",
-      "source": "dje.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.412Z"
-    },
-    {
-      "id": "daejeon_3368492",
-      "sido": "대전",
-      "school": "동명초등학교",
-      "subject": "행정실무사",
-      "level": "초등",
-      "title": "동명초등학교 기간제 교육공무직원(행정실무사) 채용 공고",
-      "deadline": "2026-12-08",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368492&lev=0&searchType=null&statusYN=W&page=3&s=dje&m=030202&opType=N",
-      "source": "dje.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.412Z"
+      "crawled_at": "2026-12-07T03:03:34.759Z"
     },
     {
       "id": "ulsan_job_2853",
@@ -1099,7 +871,7 @@
       "deadline": "2026-12-08",
       "url": "https://use.go.kr/job/user/jobpost/BD_selectJobPost.do?q_jobPostSn=2853",
       "source": "use.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.359Z"
+      "crawled_at": "2026-12-07T03:03:21.117Z"
     },
     {
       "id": "ulsan_job_2852",
@@ -1111,7 +883,7 @@
       "deadline": "2026-12-08",
       "url": "https://use.go.kr/job/user/jobpost/BD_selectJobPost.do?q_jobPostSn=2852",
       "source": "use.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.359Z"
+      "crawled_at": "2026-12-07T03:03:21.117Z"
     },
     {
       "id": "gbe_kr_1670304",
@@ -1123,7 +895,7 @@
       "deadline": "2026-12-08",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670304",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:20.173Z"
+      "crawled_at": "2026-12-07T03:03:23.191Z"
     },
     {
       "id": "gbe_kr_1670237",
@@ -1135,7 +907,7 @@
       "deadline": "2026-12-08",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670237",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:20.174Z"
+      "crawled_at": "2026-12-07T03:03:24.711Z"
     },
     {
       "id": "gbe_kr_1670219",
@@ -1147,7 +919,7 @@
       "deadline": "2026-12-08",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670219",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:20.174Z"
+      "crawled_at": "2026-12-07T03:03:24.711Z"
     },
     {
       "id": "gbe_kr_1669829",
@@ -1159,7 +931,7 @@
       "deadline": "2026-12-08",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669829",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:21.772Z"
+      "crawled_at": "2026-12-07T03:03:26.085Z"
     },
     {
       "id": "busan_1185479",
@@ -1171,7 +943,7 @@
       "deadline": "2026-12-09",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185479",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.815Z"
+      "crawled_at": "2026-12-07T03:03:21.783Z"
     },
     {
       "id": "busan_1185372",
@@ -1183,7 +955,7 @@
       "deadline": "2026-12-09",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185372",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.311Z"
+      "crawled_at": "2026-12-07T03:03:22.475Z"
     },
     {
       "id": "gyeongnam_1816242",
@@ -1196,7 +968,31 @@
       "region": "창원",
       "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816242",
       "source": "gne.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.515Z"
+      "crawled_at": "2026-12-07T03:03:21.154Z"
+    },
+    {
+      "id": "seoul_115144",
+      "sido": "서울",
+      "school": "서울삼양초등학교",
+      "subject": "2학년 학급담임",
+      "level": "초등",
+      "title": "서울삼양초등학교 | 02-6222-9501 | 등록일 : 2026-11-23 조회수 : 139 [삼양초]시간강사(2학년 학급담임) 과목(담당업무) 2학년 학급 담임 채용인원 1 보수/임금 시급 25000 모집정보 강북구 접수기간 2026.12.07 14:00 ~ 2026.12.09 00:00 채용기간 2026.12.08 ~ 2026.12.09 직무분야 계약제교원 > 시간강사 > 초등강사",
+      "deadline": "2026-12-09",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115144",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:20.292Z"
+    },
+    {
+      "id": "seoul_115953",
+      "sido": "서울",
+      "school": "서울반포초등학교",
+      "subject": "반포초",
+      "level": "초등",
+      "title": "서울반포초등학교 | 010-9246-9281 | 등록일 : 2026-12-07 조회수 : 45 (반포초) 특수학급 시간강사 채용( 12/7~12/11, 총 5일 *하루나 이틀도 가능합니다) 과목(담당업무) 특수 채용인원 1 보수/임금 시급 모집정보 서초구 접수기간 2026.12.07 08:25 ~ 2026.12.09 00:00 채용기간 2026.12.07 ~ 2026.12.11 직무분야 계약제교원 > 기간제교원 > 특수교원(유,초,중등)",
+      "deadline": "2026-12-09",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115953",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:23.259Z"
     },
     {
       "id": "seoul_115909",
@@ -1204,11 +1000,11 @@
       "school": "보성중학교",
       "subject": "수학",
       "level": "중등",
-      "title": "보성중학교 | 02-2152-2501 | 등록일 : 2026-12-04 조회수 : 178 보성중학교 시간강사 채용 공고 (수학) 과목(담당업무) 수학 채용인원 1 보수/임금 시급 모집정보 송파구 접수기간 2026.12.04 15:31 ~ 2026.12.09 00:00 채용기간 2026.12.18 ~ 2026.12.24 직무분야 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "보성중학교 | 02-2152-2501 | 등록일 : 2026-12-04 조회수 : 202 보성중학교 시간강사 채용 공고 (수학) 과목(담당업무) 수학 채용인원 1 보수/임금 시급 모집정보 송파구 접수기간 2026.12.04 15:31 ~ 2026.12.09 00:00 채용기간 2026.12.18 ~ 2026.12.24 직무분야 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-09",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115909",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.089Z"
+      "crawled_at": "2026-12-07T03:03:23.263Z"
     },
     {
       "id": "seoul_115901",
@@ -1216,11 +1012,11 @@
       "school": "가락중학교",
       "subject": "국어",
       "level": "중등",
-      "title": "가락중학교 | 02-2143-3141 | 등록일 : 2026-12-04 조회수 : 103 [가락중] 시간강사(국어)채용공고(1명, 12.14.~12.31.) 과목(담당업무) 국어 채용인원 1 보수/임금 시급 25000 모집정보 송파구 접수기간 2026.12.05 09:00 ~ 2026.12.09 09:00 채용기간 2026.12.14 ~ 2026.12.31 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "가락중학교 | 02-2143-3141 | 등록일 : 2026-12-04 조회수 : 124 [가락중] 시간강사(국어)채용공고(1명, 12.14.~12.31.) 과목(담당업무) 국어 채용인원 1 보수/임금 시급 25000 모집정보 송파구 접수기간 2026.12.05 09:00 ~ 2026.12.09 09:00 채용기간 2026.12.14 ~ 2026.12.31 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-09",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115901",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.363Z"
+      "crawled_at": "2026-12-07T03:03:25.957Z"
     },
     {
       "id": "seoul_115701",
@@ -1228,11 +1024,11 @@
       "school": "서울컨벤션고등학교",
       "subject": "담당업무",
       "level": "고등",
-      "title": "서울컨벤션고등학교 | 02-3427-7200 | 등록일 : 2026-12-02 조회수 : 192 2027학년도 서울컨벤션고등학교 영어회화전문강사 신규채용 공고 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 강동구 접수기간 2026.12.03 09:00 ~ 2026.12.09 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "서울컨벤션고등학교 | 02-3427-7200 | 등록일 : 2026-12-02 조회수 : 204 2027학년도 서울컨벤션고등학교 영어회화전문강사 신규채용 공고 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 강동구 접수기간 2026.12.03 09:00 ~ 2026.12.09 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-09",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115701",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.818Z"
+      "crawled_at": "2026-12-07T03:03:25.959Z"
     },
     {
       "id": "seoul_115881",
@@ -1240,11 +1036,11 @@
       "school": "동구여자중학교",
       "subject": "기술가정",
       "level": "중등",
-      "title": "동구여자중학교 | 02-2170-8712 | 등록일 : 2026-12-04 조회수 : 72 2026 동구여중 시간강사 채용 공고(기술가정) 과목(담당업무) 기술가정 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.12.05 00:00 ~ 2026.12.09 12:00 채용기간 2026.12.17 ~ 2026.12.31 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "동구여자중학교 | 02-2170-8712 | 등록일 : 2026-12-04 조회수 : 82 2026 동구여중 시간강사 채용 공고(기술가정) 과목(담당업무) 기술가정 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.12.05 00:00 ~ 2026.12.09 12:00 채용기간 2026.12.17 ~ 2026.12.31 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-09",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115881",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.818Z"
+      "crawled_at": "2026-12-07T03:03:27.479Z"
     },
     {
       "id": "seoul_115878",
@@ -1252,11 +1048,23 @@
       "school": "서울특별시서부교육지원청",
       "subject": "초등 보건",
       "level": "초등",
-      "title": "서울특별시서부교육지원청 | 02-390-2273 | 등록일 : 2026-12-04 조회수 : 318 서울은평초등학교 2027학년도 기간제교원(초등 보건) 채용 공고 과목(담당업무) 보건교사(한시적 정원외 1명, 휴가휴직 대체 1명) 채용인원 2 보수/임금 월급 모집정보 은평구 접수기간 2026.12.04 14:26 ~ 2026.12.09 09:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 보건교사",
+      "title": "서울특별시서부교육지원청 | 02-390-2273 | 등록일 : 2026-12-04 조회수 : 360 서울은평초등학교 2027학년도 기간제교원(초등 보건) 채용 공고 과목(담당업무) 보건교사(한시적 정원외 1명, 휴가휴직 대체 1명) 채용인원 2 보수/임금 월급 모집정보 은평구 접수기간 2026.12.04 14:26 ~ 2026.12.09 09:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 보건교사",
       "deadline": "2026-12-09",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115878",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.819Z"
+      "crawled_at": "2026-12-07T03:03:27.480Z"
+    },
+    {
+      "id": "seoul_115839",
+      "sido": "서울",
+      "school": "강신중학교",
+      "subject": "담당업무",
+      "level": "중등",
+      "title": "강신중학교 | 070-5130-8052 | 등록일 : 2026-12-04 조회수 : 28 2027학년도 강신중학교 교육과정 내 스포츠클럽 강사 체용 과목(담당업무) 스포츠클럽(탁구) 채용인원 1 보수/임금 시급 모집정보 양천구 접수기간 2026.12.07 09:00 ~ 2026.12.09 15:00 채용기간 2027.03.04 ~ 2028.01.04 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "deadline": "2026-12-09",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115839",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:28.768Z"
     },
     {
       "id": "seoul_115820",
@@ -1264,11 +1072,11 @@
       "school": "대원국제중학교",
       "subject": "Mathematics",
       "level": "중등",
-      "title": "대원국제중학교 | 02-2204-1584 | 등록일 : 2026-12-03 조회수 : 312 Foreign Assistant Teacher (Mathematics) and Instructor (Music) 과목(담당업무) Math, Music, Native Teacher, Foreign Teacher 채용인원 2 보수/임금 월급 모집정보 광진구 접수기간 2026.12.03 12:57 ~ 2026.12.09 23:59 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
+      "title": "대원국제중학교 | 02-2204-1584 | 등록일 : 2026-12-03 조회수 : 324 Foreign Assistant Teacher (Mathematics) and Instructor (Music) 과목(담당업무) Math, Music, Native Teacher, Foreign Teacher 채용인원 2 보수/임금 월급 모집정보 광진구 접수기간 2026.12.03 12:57 ~ 2026.12.09 23:59 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
       "deadline": "2026-12-09",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115820",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:25.135Z"
+      "crawled_at": "2026-12-07T03:03:30.231Z"
     },
     {
       "id": "seoul_115817",
@@ -1276,11 +1084,11 @@
       "school": "서울영림초등학교병설유치원",
       "subject": "담당업무",
       "level": "초등",
-      "title": "서울영림초등학교병설유치원 | 02-834-3041 | 등록일 : 2026-12-03 조회수 : 347 2027학년도 서울영림초등학교병설유치원 방과후과정 특성화 프로그램 위탁업체 및 위탁자 선정 공고 과목(담당업무) 선정 프로그램: 음악, 미술 채용인원 2 보수/임금 모집정보 영등포구 접수기간 2026.12.03 11:00 ~ 2026.12.09 23:59 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 기타강사",
+      "title": "서울영림초등학교병설유치원 | 02-834-3041 | 등록일 : 2026-12-03 조회수 : 366 2027학년도 서울영림초등학교병설유치원 방과후과정 특성화 프로그램 위탁업체 및 위탁자 선정 공고 과목(담당업무) 선정 프로그램: 음악, 미술 채용인원 2 보수/임금 모집정보 영등포구 접수기간 2026.12.03 11:00 ~ 2026.12.09 23:59 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 기타강사",
       "deadline": "2026-12-09",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115817",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:25.141Z"
+      "crawled_at": "2026-12-07T03:03:31.862Z"
     },
     {
       "id": "seoul_115803",
@@ -1288,11 +1096,11 @@
       "school": "동원중학교",
       "subject": "과학",
       "level": "중등",
-      "title": "동원중학교 | 02-493-8129 | 등록일 : 2026-12-03 조회수 : 180 2026학년도 동원중학교 시간강사 채용 공고 (과학) 과목(담당업무) 과학 채용인원 - 보수/임금 모집정보 중랑구 접수기간 2026.12.03 09:42 ~ 2026.12.09 10:00 채용기간 2026.12.18 ~ 2026.12.24 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "동원중학교 | 02-493-8129 | 등록일 : 2026-12-03 조회수 : 186 2026학년도 동원중학교 시간강사 채용 공고 (과학) 과목(담당업무) 과학 채용인원 - 보수/임금 모집정보 중랑구 접수기간 2026.12.03 09:42 ~ 2026.12.09 10:00 채용기간 2026.12.18 ~ 2026.12.24 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-09",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115803",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.801Z"
+      "crawled_at": "2026-12-07T03:03:31.863Z"
     },
     {
       "id": "seoul_115801",
@@ -1300,11 +1108,11 @@
       "school": "양진중학교",
       "subject": "양진중_도덕",
       "level": "중등",
-      "title": "양진중학교 | 02-2049-1249 | 등록일 : 2026-12-03 조회수 : 133 (양진중_도덕)2026학년도 결원대체 시간강사( 2026. 12. 23.(수) ~ 2027. 1. 7.(목))채용 공고_1차 과목(담당업무) 도덕 채용인원 1 보수/임금 모집정보 광진구 접수기간 2026.12.03 08:26 ~ 2026.12.09 11:00 채용기간 2026.12.23 ~ 2027.01.07 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "양진중학교 | 02-2049-1249 | 등록일 : 2026-12-03 조회수 : 139 (양진중_도덕)2026학년도 결원대체 시간강사( 2026. 12. 23.(수) ~ 2027. 1. 7.(목))채용 공고_1차 과목(담당업무) 도덕 채용인원 1 보수/임금 모집정보 광진구 접수기간 2026.12.03 08:26 ~ 2026.12.09 11:00 채용기간 2026.12.23 ~ 2027.01.07 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-09",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115801",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.801Z"
+      "crawled_at": "2026-12-07T03:03:31.864Z"
     },
     {
       "id": "seoul_115719",
@@ -1312,11 +1120,11 @@
       "school": "태강삼육초등학교",
       "subject": "담임",
       "level": "초등",
-      "title": "태강삼육초등학교 | 02-972-3671 | 등록일 : 2026-12-01 조회수 : 300 2027학년도 태강삼육초등학교 기간제교원(담임) 채용 공고 과목(담당업무) 담임 채용인원 2 보수/임금 모집정보 노원구 접수기간 2026.12.01 16:38 ~ 2026.12.09 12:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 초등교원",
+      "title": "태강삼육초등학교 | 02-972-3671 | 등록일 : 2026-12-01 조회수 : 315 2027학년도 태강삼육초등학교 기간제교원(담임) 채용 공고 과목(담당업무) 담임 채용인원 2 보수/임금 모집정보 노원구 접수기간 2026.12.01 16:38 ~ 2026.12.09 12:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 초등교원",
       "deadline": "2026-12-09",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115719",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:31.789Z"
+      "crawled_at": "2026-12-07T03:03:34.759Z"
     },
     {
       "id": "seoul_105690",
@@ -1324,11 +1132,11 @@
       "school": "경기여고",
       "subject": "특수,국어,체육,물리",
       "level": "고등",
-      "title": "경기여고 | 02-6202-6811 | 등록일 : 2026-07-15 조회수 : 2496 2026 경기여고 단기 시간강사(특수,국어,체육,물리) 채용공고 과목(담당업무) 특수, 국어, 체육, 물리 채용인원 6 보수/임금 시급 모집정보 강남구 접수기간 2026.07.15 16:34 ~ 2026.12.09 00:00 채용기간 2026.08.31 ~ 2026.12.24 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "경기여고 | 02-6202-6811 | 등록일 : 2026-07-15 조회수 : 2503 2026 경기여고 단기 시간강사(특수,국어,체육,물리) 채용공고 과목(담당업무) 특수, 국어, 체육, 물리 채용인원 6 보수/임금 시급 모집정보 강남구 접수기간 2026.07.15 16:34 ~ 2026.12.09 00:00 채용기간 2026.08.31 ~ 2026.12.24 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-09",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=105690",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.282Z"
+      "crawled_at": "2026-12-07T03:03:46.336Z"
     },
     {
       "id": "chungnam_12598",
@@ -1340,7 +1148,31 @@
       "deadline": "2026-12-09",
       "url": "http://www.cne.go.kr/apply/list.do?s=cne&m=032101",
       "source": "cne.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.177Z"
+      "crawled_at": "2026-12-07T03:03:24.368Z"
+    },
+    {
+      "id": "gbe_kr_1670546",
+      "sido": "경북",
+      "school": "초곡초등학교",
+      "subject": "",
+      "level": "초등",
+      "title": "2026학년도 초곡초등학교 계약제교원 채용 공고",
+      "deadline": "2026-12-09",
+      "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670546",
+      "source": "gbe.kr",
+      "crawled_at": "2026-12-07T03:03:23.189Z"
+    },
+    {
+      "id": "gbe_kr_1670480",
+      "sido": "경북",
+      "school": "영양교육지원청",
+      "subject": "초등교사-과학, 체육전담",
+      "level": "초등",
+      "title": "2026학년도 수비초등학교 전일제강사(초등교사-과학, 체육전담) 채용 공고 (3차)",
+      "deadline": "2026-12-09",
+      "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670480",
+      "source": "gbe.kr",
+      "crawled_at": "2026-12-07T03:03:23.190Z"
     },
     {
       "id": "gbe_kr_1670148",
@@ -1352,7 +1184,7 @@
       "deadline": "2026-12-09",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670148",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:21.771Z"
+      "crawled_at": "2026-12-07T03:03:24.711Z"
     },
     {
       "id": "gbe_kr_1669185",
@@ -1364,7 +1196,19 @@
       "deadline": "2026-12-09",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669185",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:25.031Z"
+      "crawled_at": "2026-12-07T03:03:29.183Z"
+    },
+    {
+      "id": "busan_1185650",
+      "sido": "부산",
+      "school": "김가람",
+      "subject": "영어,생물,보건,진로진학상담",
+      "level": "고등",
+      "title": "2027학년도 덕문여자고등학교 기간제교사 채용 공고(영어,생물,보건,진로진학상담) 새글",
+      "deadline": "2026-12-10",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185650",
+      "source": "pen.go.kr",
+      "crawled_at": "2026-12-07T03:03:18.578Z"
     },
     {
       "id": "busan_1185505",
@@ -1376,7 +1220,7 @@
       "deadline": "2026-12-10",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185505",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.105Z"
+      "crawled_at": "2026-12-07T03:03:21.108Z"
     },
     {
       "id": "gyeongnam_1816253",
@@ -1389,7 +1233,7 @@
       "region": "김해",
       "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816253",
       "source": "gne.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.514Z"
+      "crawled_at": "2026-12-07T03:03:20.182Z"
     },
     {
       "id": "gyeongnam_1816129",
@@ -1402,7 +1246,31 @@
       "region": "양산",
       "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816129",
       "source": "gne.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.086Z"
+      "crawled_at": "2026-12-07T03:03:24.323Z"
+    },
+    {
+      "id": "seoul_115989",
+      "sido": "서울",
+      "school": "인수중학교",
+      "subject": "인수중",
+      "level": "중등",
+      "title": "인수중학교 | 02-6222-9622 | 등록일 : 2026-12-07 조회수 : 2 2027학년도 영어회화 전문강사 신규채용 공고(인수중) 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 강북구 접수기간 2026.12.07 12:00 ~ 2026.12.10 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "deadline": "2026-12-10",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115989",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:20.291Z"
+    },
+    {
+      "id": "seoul_115969",
+      "sido": "서울",
+      "school": "서울휘경초등학교",
+      "subject": "휘경초",
+      "level": "초등",
+      "title": "서울휘경초등학교 | 02-2244-4941 | 등록일 : 2026-12-07 조회수 : 29 (휘경초)2027 초등특수 기간제교원 채용 안내 과목(담당업무) 특수학급 담임교사 채용인원 1 보수/임금 월급 모집정보 동대문구 접수기간 2026.12.07 11:13 ~ 2026.12.10 23:59 채용기간 2027.03.01 ~ 2027.08.31 직무분야 계약제교원 > 기간제교원 > 특수교원(유,초,중등)",
+      "deadline": "2026-12-10",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115969",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:20.293Z"
     },
     {
       "id": "seoul_115913",
@@ -1410,11 +1278,11 @@
       "school": "서울신학초등학교",
       "subject": "신학초",
       "level": "초등",
-      "title": "서울신학초등학교 | 02-6011-8184 | 등록일 : 2026-12-04 조회수 : 337 (신학초)2026학년도 맞춤형교실 프로그램 강사(어린이체육) 과목(담당업무) 맞춤형교실 프로그램 강사(어린이체육) 채용인원 1 보수/임금 모집정보 도봉구 접수기간 2026.12.04 13:27 ~ 2026.12.10 12:00 채용기간 2027.01.05 ~ 2027.02.26 직무분야 계약제교원 > 시간강사 > 기타강사",
+      "title": "서울신학초등학교 | 02-6011-8184 | 등록일 : 2026-12-04 조회수 : 389 (신학초)2026학년도 맞춤형교실 프로그램 강사(어린이체육) 과목(담당업무) 맞춤형교실 프로그램 강사(어린이체육) 채용인원 1 보수/임금 모집정보 도봉구 접수기간 2026.12.04 13:27 ~ 2026.12.10 12:00 채용기간 2027.01.05 ~ 2027.02.26 직무분야 계약제교원 > 시간강사 > 기타강사",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115913",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.363Z"
+      "crawled_at": "2026-12-07T03:03:21.749Z"
     },
     {
       "id": "seoul_115912",
@@ -1422,11 +1290,11 @@
       "school": "서울상지초등학교병설유치원",
       "subject": "상지병유",
       "level": "초등",
-      "title": "서울상지초등학교병설유치원 | 02-303-8434 | 등록일 : 2026-12-04 조회수 : 331 (상지병유) 2027학년도 유치원 기간제교사 채용 공고 (휴직대체) 과목(담당업무) 유치원 담임교사 채용인원 1 보수/임금 월급 모집정보 마포구 접수기간 2026.12.04 12:46 ~ 2026.12.10 15:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 유치원교원",
+      "title": "서울상지초등학교병설유치원 | 02-303-8434 | 등록일 : 2026-12-04 조회수 : 352 (상지병유) 2027학년도 유치원 기간제교사 채용 공고 (휴직대체) 과목(담당업무) 유치원 담임교사 채용인원 1 보수/임금 월급 모집정보 마포구 접수기간 2026.12.04 12:46 ~ 2026.12.10 15:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 유치원교원",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115912",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.363Z"
+      "crawled_at": "2026-12-07T03:03:25.957Z"
     },
     {
       "id": "seoul_115891",
@@ -1434,11 +1302,11 @@
       "school": "서울상지초등학교병설유치원",
       "subject": "상지병유",
       "level": "초등",
-      "title": "서울상지초등학교병설유치원 | 02-303-8434 | 등록일 : 2026-12-04 조회수 : 153 (상지병유) 2027학년도 유치원 기간제교사 채용 공고 (출산휴가대체) 과목(담당업무) 유치원 담임교사 채용인원 1 보수/임금 월급 모집정보 마포구 접수기간 2026.12.04 14:14 ~ 2026.12.10 15:00 채용기간 2027.03.01 ~ 2027.05.01 직무분야 계약제교원 > 기간제교원 > 유치원교원",
+      "title": "서울상지초등학교병설유치원 | 02-303-8434 | 등록일 : 2026-12-04 조회수 : 162 (상지병유) 2027학년도 유치원 기간제교사 채용 공고 (출산휴가대체) 과목(담당업무) 유치원 담임교사 채용인원 1 보수/임금 월급 모집정보 마포구 접수기간 2026.12.04 14:14 ~ 2026.12.10 15:00 채용기간 2027.03.01 ~ 2027.05.01 직무분야 계약제교원 > 기간제교원 > 유치원교원",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115891",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.364Z"
+      "crawled_at": "2026-12-07T03:03:25.958Z"
     },
     {
       "id": "seoul_115887",
@@ -1446,11 +1314,11 @@
       "school": "이화여자대학교사범대학부속초등학교",
       "subject": "미술",
       "level": "초등",
-      "title": "이화여자대학교사범대학부속초등학교 | 02-362-6179 | 등록일 : 2026-12-04 조회수 : 272 2027학년도 이대부속초등학교 교과전담강사(미술) 채용공고 과목(담당업무) 미술 교과전담 채용인원 0 보수/임금 모집정보 서대문구 접수기간 2026.12.04 14:30 ~ 2026.12.10 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 초등강사",
+      "title": "이화여자대학교사범대학부속초등학교 | 02-362-6179 | 등록일 : 2026-12-04 조회수 : 307 2027학년도 이대부속초등학교 교과전담강사(미술) 채용공고 과목(담당업무) 미술 교과전담 채용인원 0 보수/임금 모집정보 서대문구 접수기간 2026.12.04 14:30 ~ 2026.12.10 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 초등강사",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115887",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.818Z"
+      "crawled_at": "2026-12-07T03:03:25.958Z"
     },
     {
       "id": "seoul_115885",
@@ -1458,11 +1326,11 @@
       "school": "이화여자대학교사범대학부속초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "이화여자대학교사범대학부속초등학교 | 02-362-6179 | 등록일 : 2026-12-04 조회수 : 188 2027 이대부속초등학교 원어민 영어 보조교사 채용공고(2027 Teaching Position: Native English Teachers) 과목(담당업무) 원어민 영어 보조교사 채용인원 0 보수/임금 모집정보 서대문구 접수기간 2026.12.04 14:30 ~ 2026.12.10 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 초등강사",
+      "title": "이화여자대학교사범대학부속초등학교 | 02-362-6179 | 등록일 : 2026-12-04 조회수 : 204 2027 이대부속초등학교 원어민 영어 보조교사 채용공고(2027 Teaching Position: Native English Teachers) 과목(담당업무) 원어민 영어 보조교사 채용인원 0 보수/임금 모집정보 서대문구 접수기간 2026.12.04 14:30 ~ 2026.12.10 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 초등강사",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115885",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.818Z"
+      "crawled_at": "2026-12-07T03:03:25.958Z"
     },
     {
       "id": "seoul_115884",
@@ -1470,11 +1338,11 @@
       "school": "대동세무고등학교",
       "subject": "담당업무",
       "level": "고등",
-      "title": "대동세무고등학교 | 070-8685-5772 | 등록일 : 2026-12-04 조회수 : 225 2026학년도 대동세무고등학교 방과후학교 강사 채용 공고 과목(담당업무) 수학 1명, 한국사 1명 채용인원 2 보수/임금 모집정보 종로구 접수기간 2026.12.04 14:00 ~ 2026.12.10 16:00 채용기간 2027.01.04 ~ 2027.01.15 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "대동세무고등학교 | 070-8685-5772 | 등록일 : 2026-12-04 조회수 : 250 2026학년도 대동세무고등학교 방과후학교 강사 채용 공고 과목(담당업무) 수학 1명, 한국사 1명 채용인원 2 보수/임금 모집정보 종로구 접수기간 2026.12.04 14:00 ~ 2026.12.10 16:00 채용기간 2027.01.04 ~ 2027.01.15 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115884",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.818Z"
+      "crawled_at": "2026-12-07T03:03:25.958Z"
     },
     {
       "id": "seoul_115876",
@@ -1482,11 +1350,11 @@
       "school": "양진중학교",
       "subject": "담당업무",
       "level": "중등",
-      "title": "양진중학교 | 02-2049-1230 | 등록일 : 2026-12-04 조회수 : 156 양진중학교 2027 영어회화전문강사 선발 계획 공고 과목(담당업무) - 채용인원 1 보수/임금 월급 모집정보 광진구 접수기간 2026.12.04 08:20 ~ 2026.12.10 16:20 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "양진중학교 | 02-2049-1230 | 등록일 : 2026-12-04 조회수 : 163 양진중학교 2027 영어회화전문강사 선발 계획 공고 과목(담당업무) - 채용인원 1 보수/임금 월급 모집정보 광진구 접수기간 2026.12.04 08:20 ~ 2026.12.10 16:20 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115876",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.076Z"
+      "crawled_at": "2026-12-07T03:03:27.481Z"
     },
     {
       "id": "seoul_115850",
@@ -1494,11 +1362,11 @@
       "school": "광양중학교",
       "subject": "담당업무",
       "level": "중등",
-      "title": "광양중학교 | 02-2289-4124 | 등록일 : 2026-12-04 조회수 : 122 영어회화전문강사 신규 채용 공고 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 광진구 접수기간 2026.12.04 10:00 ~ 2026.12.10 23:59 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "광양중학교 | 02-2289-4124 | 등록일 : 2026-12-04 조회수 : 126 영어회화전문강사 신규 채용 공고 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 광진구 접수기간 2026.12.04 10:00 ~ 2026.12.10 23:59 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115850",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.077Z"
+      "crawled_at": "2026-12-07T03:03:27.481Z"
     },
     {
       "id": "seoul_115846",
@@ -1506,11 +1374,11 @@
       "school": "서울디지털콘텐츠고등학교",
       "subject": "담당업무",
       "level": "고등",
-      "title": "서울디지털콘텐츠고등학교 | 02-2064-4771 | 등록일 : 2026-12-04 조회수 : 161 2027학년도 상반기 영어회화전문강사 신규채용 공고 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 강서구 접수기간 2026.12.07 08:00 ~ 2026.12.10 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "서울디지털콘텐츠고등학교 | 02-2064-4771 | 등록일 : 2026-12-04 조회수 : 169 2027학년도 상반기 영어회화전문강사 신규채용 공고 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 강서구 접수기간 2026.12.07 08:00 ~ 2026.12.10 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115846",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.078Z"
+      "crawled_at": "2026-12-07T03:03:28.767Z"
     },
     {
       "id": "seoul_115855",
@@ -1518,11 +1386,11 @@
       "school": "서울대동초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "서울대동초등학교 | 02-6379-6253 | 등록일 : 2026-12-03 조회수 : 535 서울대동초 다문화 미술교육 협력강사 공모 과목(담당업무) 문화 다양성을 존중하는 미술 교육 (5학년 대상 4차시) 채용인원 1 보수/임금 시급 35,000원 모집정보 영등포구 접수기간 2026.12.03 16:50 ~ 2026.12.10 15:00 채용기간 2027.01.28 ~ 2027.02.02 직무분야 계약제교원 > 시간강사 > 초등강사",
+      "title": "서울대동초등학교 | 02-6379-6253 | 등록일 : 2026-12-03 조회수 : 570 서울대동초 다문화 미술교육 협력강사 공모 과목(담당업무) 문화 다양성을 존중하는 미술 교육 (5학년 대상 4차시) 채용인원 1 보수/임금 시급 35,000원 모집정보 영등포구 접수기간 2026.12.03 16:50 ~ 2026.12.10 15:00 채용기간 2027.01.28 ~ 2027.02.02 직무분야 계약제교원 > 시간강사 > 초등강사",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115855",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.341Z"
+      "crawled_at": "2026-12-07T03:03:28.769Z"
     },
     {
       "id": "seoul_115790",
@@ -1530,11 +1398,11 @@
       "school": "서울신도림초등학교",
       "subject": "신도림초",
       "level": "초등",
-      "title": "서울신도림초등학교 | 02-2677-2645 | 등록일 : 2026-12-03 조회수 : 1006 (신도림초) 겨울방학 맞춤형프로그램 강사 모집 공고 과목(담당업무) 맞춤형프로그램 강사 채용인원 5 보수/임금 모집정보 구로구 접수기간 2026.12.03 10:09 ~ 2026.12.10 13:00 채용기간 2027.01.18 ~ 2027.02.26 직무분야 계약제교원 > 시간강사 > 기타강사",
+      "title": "서울신도림초등학교 | 02-2677-2645 | 등록일 : 2026-12-03 조회수 : 1057 (신도림초) 겨울방학 맞춤형프로그램 강사 모집 공고 과목(담당업무) 맞춤형프로그램 강사 채용인원 5 보수/임금 모집정보 구로구 접수기간 2026.12.03 10:09 ~ 2026.12.10 13:00 채용기간 2027.01.18 ~ 2027.02.26 직무분야 계약제교원 > 시간강사 > 기타강사",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115790",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.801Z"
+      "crawled_at": "2026-12-07T03:03:31.863Z"
     },
     {
       "id": "seoul_115760",
@@ -1542,11 +1410,11 @@
       "school": "마곡하늬중학교",
       "subject": "기간제-영양교사",
       "level": "중등",
-      "title": "마곡하늬중학교 | 02-6985-5900 | 등록일 : 2026-12-02 조회수 : 193 (기간제-영양교사) 마곡하늬중학교 영양교사 기간제 교사 모집 과목(담당업무) 영양교사 채용인원 1 보수/임금 월급 모집정보 강서구 접수기간 2026.12.03 10:00 ~ 2026.12.10 12:00 채용기간 2027.01.01 ~ 2027.12.31 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
+      "title": "마곡하늬중학교 | 02-6985-5900 | 등록일 : 2026-12-02 조회수 : 218 (기간제-영양교사) 마곡하늬중학교 영양교사 기간제 교사 모집 과목(담당업무) 영양교사 채용인원 1 보수/임금 월급 모집정보 강서구 접수기간 2026.12.03 10:00 ~ 2026.12.10 12:00 채용기간 2027.01.01 ~ 2027.12.31 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115760",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:29.557Z"
+      "crawled_at": "2026-12-07T03:03:33.302Z"
     },
     {
       "id": "seoul_115685",
@@ -1554,11 +1422,11 @@
       "school": "난우중학교",
       "subject": "담당업무",
       "level": "중등",
-      "title": "난우중학교 | 070-4817-9731 | 등록일 : 2026-12-01 조회수 : 60 2027학년도 영어회화전문강사 채용 공고 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 관악구 접수기간 2026.12.04 10:00 ~ 2026.12.10 07:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "난우중학교 | 070-4817-9731 | 등록일 : 2026-12-01 조회수 : 67 2027학년도 영어회화전문강사 채용 공고 과목(담당업무) 영어회화전문강사 채용인원 1 보수/임금 모집정보 관악구 접수기간 2026.12.04 10:00 ~ 2026.12.10 07:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115685",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:33.519Z"
+      "crawled_at": "2026-12-07T03:03:36.079Z"
     },
     {
       "id": "seoul_115465",
@@ -1566,11 +1434,11 @@
       "school": "진관고등학교",
       "subject": "특수",
       "level": "고등",
-      "title": "진관고등학교 | 070-7610-3209 | 등록일 : 2026-11-27 조회수 : 241 진관고 등학교 시간강사(특수) 채용 공고 과목(담당업무) 특수 채용인원 1 보수/임금 시급 30000 모집정보 은평구 접수기간 2026.11.27 16:41 ~ 2026.12.10 23:59 채용기간 2026.11.30 ~ 2026.12.11 직무분야 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
+      "title": "진관고등학교 | 070-7610-3209 | 등록일 : 2026-11-27 조회수 : 246 진관고 등학교 시간강사(특수) 채용 공고 과목(담당업무) 특수 채용인원 1 보수/임금 시급 30000 모집정보 은평구 접수기간 2026.11.27 16:41 ~ 2026.12.10 23:59 채용기간 2026.11.30 ~ 2026.12.11 직무분야 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115465",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:39.994Z"
+      "crawled_at": "2026-12-07T03:03:38.641Z"
     },
     {
       "id": "seoul_114064",
@@ -1578,23 +1446,83 @@
       "school": "성동초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "성동초등학교 | 02-447-2642 | 등록일 : 2026-11-11 조회수 : 1020 2027학년도 학교법인 주몽재단 성동초등학교 신규교원 공개채용 과목(담당업무) 정교사 채용인원 1 보수/임금 월급 모집정보 광진구 접수기간 2026.12.07 09:00 ~ 2026.12.10 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등",
+      "title": "성동초등학교 | 02-447-2642 | 등록일 : 2026-11-11 조회수 : 1047 2027학년도 학교법인 주몽재단 성동초등학교 신규교원 공개채용 과목(담당업무) 정교사 채용인원 1 보수/임금 월급 모집정보 광진구 접수기간 2026.12.07 09:00 ~ 2026.12.10 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등",
       "deadline": "2026-12-10",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=114064",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:47.202Z"
+      "crawled_at": "2026-12-07T03:03:43.741Z"
     },
     {
-      "id": "seoul_105295",
-      "sido": "서울",
-      "school": "방산중학교",
-      "subject": "담당업무",
-      "level": "중등",
-      "title": "방산중학교 | 02-2046-2626 | 등록일 : 2026-07-13 조회수 : 5 방산중학교 진로 시간강사 공고 과목(담당업무) 1학년 진로 수업 채용인원 1 보수/임금 시급 모집정보 송파구 접수기간 2026.12.07 00:00 ~ 2026.12.10 23:59 채용기간 2026.12.16 ~ 2026.12.18 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "id": "gbe_kr_1670415",
+      "sido": "경북",
+      "school": "동국대학교부속유치원교",
+      "subject": "재공고",
+      "level": "유치",
+      "title": "2027학년도 동국대학교부속유치원 기간제교사 채용공고(재공고)",
       "deadline": "2026-12-10",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=105295",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:51.722Z"
+      "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670415",
+      "source": "gbe.kr",
+      "crawled_at": "2026-12-07T03:03:23.190Z"
+    },
+    {
+      "id": "busan_1185660",
+      "sido": "부산",
+      "school": "김은성",
+      "subject": "",
+      "level": "",
+      "title": "2026학년도 부산혜남학교 겨울방학 돌봄 개인위탁 외부강사 모집 공고 새글",
+      "deadline": "2026-12-11",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185660",
+      "source": "pen.go.kr",
+      "crawled_at": "2026-12-07T03:03:18.574Z"
+    },
+    {
+      "id": "busan_1185657",
+      "sido": "부산",
+      "school": "김은성",
+      "subject": "",
+      "level": "",
+      "title": "2026학년도 부산혜남학교 겨울방학 방과후 개인위탁 외부강사 모집 공고 새글",
+      "deadline": "2026-12-11",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185657",
+      "source": "pen.go.kr",
+      "crawled_at": "2026-12-07T03:03:18.575Z"
+    },
+    {
+      "id": "busan_1185640",
+      "sido": "부산",
+      "school": "박은애",
+      "subject": "",
+      "level": "",
+      "title": "2026학년도 부산혜성학교 겨울방학 중 방과후학교 외부 보조강사 모집 공고 새글",
+      "deadline": "2026-12-11",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185640",
+      "source": "pen.go.kr",
+      "crawled_at": "2026-12-07T03:03:19.372Z"
+    },
+    {
+      "id": "busan_1185631",
+      "sido": "부산",
+      "school": "천준영",
+      "subject": "",
+      "level": "초등",
+      "title": "2027학년도 주학초 사물놀이동아리 강사 모집 공고 새글",
+      "deadline": "2026-12-11",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185631",
+      "source": "pen.go.kr",
+      "crawled_at": "2026-12-07T03:03:19.374Z"
+    },
+    {
+      "id": "busan_1185629",
+      "sido": "부산",
+      "school": "천준영",
+      "subject": "",
+      "level": "초등",
+      "title": "2027학년도 주학초 1인 1악기 강사 모집 공고 새글",
+      "deadline": "2026-12-11",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185629",
+      "source": "pen.go.kr",
+      "crawled_at": "2026-12-07T03:03:19.375Z"
     },
     {
       "id": "busan_1185506",
@@ -1602,11 +1530,11 @@
       "school": "박서연",
       "subject": "공무원 결원 대체, 기간제",
       "level": "초등",
-      "title": "해동초등학교 시설관리실무사 채용(공무원 결원 대체, 기간제)",
+      "title": "해동초등학교 시설관리실무사 채용 공고(공무원 결원 대체, 기간제)",
       "deadline": "2026-12-11",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185506",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.104Z"
+      "crawled_at": "2026-12-07T03:03:21.108Z"
     },
     {
       "id": "busan_1185504",
@@ -1618,7 +1546,7 @@
       "deadline": "2026-12-11",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185504",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.105Z"
+      "crawled_at": "2026-12-07T03:03:21.108Z"
     },
     {
       "id": "busan_1185491",
@@ -1630,7 +1558,7 @@
       "deadline": "2026-12-11",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185491",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.107Z"
+      "crawled_at": "2026-12-07T03:03:21.110Z"
     },
     {
       "id": "busan_1185486",
@@ -1642,7 +1570,7 @@
       "deadline": "2026-12-11",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185486",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.108Z"
+      "crawled_at": "2026-12-07T03:03:21.110Z"
     },
     {
       "id": "busan_1185387",
@@ -1654,7 +1582,7 @@
       "deadline": "2026-12-11",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185387",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.310Z"
+      "crawled_at": "2026-12-07T03:03:22.474Z"
     },
     {
       "id": "busan_1185284",
@@ -1666,7 +1594,20 @@
       "deadline": "2026-12-11",
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185284",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.914Z"
+      "crawled_at": "2026-12-07T03:03:23.287Z"
+    },
+    {
+      "id": "gyeongnam_1816296",
+      "sido": "경남",
+      "school": "마산제일여자중",
+      "subject": "",
+      "level": "중등",
+      "title": "2026학년도 마산제일여자중학교 2학기 사회과 시간강사 채용 공고",
+      "deadline": "2026-12-11",
+      "region": "창원",
+      "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816296",
+      "source": "gne.go.kr",
+      "crawled_at": "2026-12-07T03:03:19.177Z"
     },
     {
       "id": "gangwon_4674",
@@ -1678,7 +1619,7 @@
       "deadline": "2026-12-11",
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.453Z"
+      "crawled_at": "2026-12-07T03:03:20.791Z"
     },
     {
       "id": "gangwon_4667",
@@ -1690,7 +1631,43 @@
       "deadline": "2026-12-11",
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.453Z"
+      "crawled_at": "2026-12-07T03:03:22.244Z"
+    },
+    {
+      "id": "seoul_115987",
+      "sido": "서울",
+      "school": "영동중학교",
+      "subject": "급구",
+      "level": "중등",
+      "title": "영동중학교 | 02-6964-7530 | 등록일 : 2026-12-07 조회수 : 3 (급구)영동중학교 시간강사 구인 (중국어) 과목(담당업무) 3학년 중국어 채용인원 1 보수/임금 시급 모집정보 서초구 접수기간 2026.12.07 11:45 ~ 2026.12.11 15:00 채용기간 2026.12.08 ~ 2026.12.11 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "deadline": "2026-12-11",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115987",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:20.292Z"
+    },
+    {
+      "id": "seoul_115964",
+      "sido": "서울",
+      "school": "삼선중학교",
+      "subject": "특수",
+      "level": "중등",
+      "title": "삼선중학교 | 02-742-1147 | 등록일 : 2026-12-07 조회수 : 17 2026학년도 삼선중학교 시간강사 채용(특수) 과목(담당업무) 특수 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.12.07 10:16 ~ 2026.12.11 00:00 채용기간 2026.12.07 ~ 2026.12.11 직무분야 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
+      "deadline": "2026-12-11",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115964",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:21.747Z"
+    },
+    {
+      "id": "seoul_115961",
+      "sido": "서울",
+      "school": "서울한강초등학교",
+      "subject": "담당업무",
+      "level": "초등",
+      "title": "서울한강초등학교 | 02-795-0584 | 등록일 : 2026-12-07 조회수 : 34 서울한강초등학교 5학년 담임 대체 시간강사 구인 과목(담당업무) - 채용인원 - 보수/임금 모집정보 용산구 접수기간 2026.12.07 09:53 ~ 2026.12.11 16:00 채용기간 2026.12.14 ~ 2026.12.18 직무분야 계약제교원 > 기간제교원 > 초등교원",
+      "deadline": "2026-12-11",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115961",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:21.748Z"
     },
     {
       "id": "seoul_115918",
@@ -1698,11 +1675,23 @@
       "school": "동명생활경영고등학교",
       "subject": "겨울방학",
       "level": "고등",
-      "title": "동명생활경영고등학교 | 02-383-2628 | 등록일 : 2026-12-04 조회수 : 138 2026년 4기(겨울방학) 방과후학교 퍼스널컬러 컨설턴트 강사모집 과목(담당업무) 퍼스널컬러컨설턴트 자격증 대비반 각 1명 채용인원 1 보수/임금 40000원 모집정보 은평구 접수기간 2026.12.05 00:01 ~ 2026.12.11 00:00 채용기간 2027.01.18 ~ 2027.01.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "동명생활경영고등학교 | 02-383-2628 | 등록일 : 2026-12-04 조회수 : 161 2026년 4기(겨울방학) 방과후학교 퍼스널컬러 컨설턴트 강사모집 과목(담당업무) 퍼스널컬러컨설턴트 자격증 대비반 각 1명 채용인원 1 보수/임금 40000원 모집정보 은평구 접수기간 2026.12.05 00:01 ~ 2026.12.11 00:00 채용기간 2027.01.18 ~ 2027.01.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-11",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115918",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.362Z"
+      "crawled_at": "2026-12-07T03:03:24.532Z"
+    },
+    {
+      "id": "seoul_115906",
+      "sido": "서울",
+      "school": "서울우면초등학교면병설유치원",
+      "subject": "담당업무",
+      "level": "초등",
+      "title": "서울우면초등학교면병설유치원 | 02-2057-1676 | 등록일 : 2026-12-04 조회수 : 25 | 즉시지원 0 특수기간제교원 채용 공고[2차] 과목(담당업무) 유치원 특수학급 담임교사 채용인원 1 보수/임금 월급 모집정보 서초구 접수기간 2026.12.07 09:00 ~ 2026.12.11 15:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 특수교원(유,초,중등) 계약제교원 > 기간제교원 > 유치원교원 계약제교원 > 기간제교원 > 기타기간제교원",
+      "deadline": "2026-12-11",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115906",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:24.533Z"
     },
     {
       "id": "seoul_115886",
@@ -1710,11 +1699,23 @@
       "school": "목동중학교",
       "subject": "일반코치",
       "level": "중등",
-      "title": "목동중학교 | 070-4468-8124 | 등록일 : 2026-12-04 조회수 : 129 목동중학교 학교운동부지도자(일반코치) 과목(담당업무) 축구 일반코치(1명) 채용인원 1 보수/임금 월급 모집정보 양천구 접수기간 2026.12.07 01:00 ~ 2026.12.11 15:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 기타기간제교원",
+      "title": "목동중학교 | 070-4468-8124 | 등록일 : 2026-12-04 조회수 : 142 목동중학교 학교운동부지도자(일반코치) 과목(담당업무) 축구 일반코치(1명) 채용인원 1 보수/임금 월급 모집정보 양천구 접수기간 2026.12.07 01:00 ~ 2026.12.11 15:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 기타기간제교원",
       "deadline": "2026-12-11",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115886",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.364Z"
+      "crawled_at": "2026-12-07T03:03:25.958Z"
+    },
+    {
+      "id": "seoul_115879",
+      "sido": "서울",
+      "school": "서울면목초등학교",
+      "subject": "담당업무",
+      "level": "초등",
+      "title": "서울면목초등학교 | 070-5082-2261 | 등록일 : 2026-12-04 조회수 : 18 면목초등학교 초등돌봄교실 겨울. 학년말 프로그램 강사 모집 과목(담당업무) 돌봄교실 노래부르기 채용인원 1 보수/임금 시급 40,000 모집정보 중랑구 접수기간 2026.12.07 11:00 ~ 2026.12.11 13:00 채용기간 2027.01.08 ~ 2027.02.26 직무분야 계약제교원 > 시간강사 > 기타강사",
+      "deadline": "2026-12-11",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115879",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:27.480Z"
     },
     {
       "id": "seoul_115838",
@@ -1722,11 +1723,11 @@
       "school": "역삼중학교",
       "subject": "담당업무",
       "level": "중등",
-      "title": "역삼중학교 | 070-7492-1523 | 등록일 : 2026-12-04 조회수 : 198 2027학년도 역삼중학교 원어민 영어보조교사 채용 공고 과목(담당업무) 원어민 영어보조교사 채용인원 2 보수/임금 모집정보 강남구 접수기간 2026.12.07 00:00 ~ 2026.12.11 15:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "역삼중학교 | 070-7492-1523 | 등록일 : 2026-12-04 조회수 : 211 2027학년도 역삼중학교 원어민 영어보조교사 채용 공고 과목(담당업무) 원어민 영어보조교사 채용인원 2 보수/임금 모집정보 강남구 접수기간 2026.12.07 00:00 ~ 2026.12.11 15:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-11",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115838",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.340Z"
+      "crawled_at": "2026-12-07T03:03:28.768Z"
     },
     {
       "id": "seoul_115805",
@@ -1734,11 +1735,11 @@
       "school": "서울공업고등학교",
       "subject": "담당업무",
       "level": "고등",
-      "title": "서울공업고등학교 | 02-2082-1842 | 등록일 : 2026-12-03 조회수 : 133 2026학년도 서울공업고등학교 상업 시간강사 채용 과목(담당업무) 기업과 경영(상업 정보/ 상업) 채용인원 1 보수/임금 모집정보 동작구 접수기간 2026.12.03 11:35 ~ 2026.12.11 23:59 채용기간 2026.12.28 ~ 2026.12.30 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "서울공업고등학교 | 02-2082-1842 | 등록일 : 2026-12-03 조회수 : 140 2026학년도 서울공업고등학교 상업 시간강사 채용 과목(담당업무) 기업과 경영(상업 정보/ 상업) 채용인원 1 보수/임금 모집정보 동작구 접수기간 2026.12.03 11:35 ~ 2026.12.11 23:59 채용기간 2026.12.28 ~ 2026.12.30 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-11",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115805",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:25.140Z"
+      "crawled_at": "2026-12-07T03:03:31.861Z"
     },
     {
       "id": "seoul_115707",
@@ -1746,11 +1747,23 @@
       "school": "숭의여자대학교부설유치원",
       "subject": "시간제",
       "level": "유치",
-      "title": "숭의여자대학교부설유치원 | 02-3708-9078 | 등록일 : 2026-12-02 조회수 : 256 숭의여대부설유치원 방과후교사(시간제) 채용 과목(담당업무) 방과후과정 채용인원 1 보수/임금 월급 협의 모집정보 중구 접수기간 2026.12.02 16:27 ~ 2026.12.11 23:59 채용기간 2027.02.22 ~ 2028.02.18 직무분야 계약제교원 > 시간강사 > 유치원강사",
+      "title": "숭의여자대학교부설유치원 | 02-3708-9078 | 등록일 : 2026-12-02 조회수 : 263 숭의여대부설유치원 방과후교사(시간제) 채용 과목(담당업무) 방과후과정 채용인원 1 보수/임금 월급 협의 모집정보 중구 접수기간 2026.12.02 16:27 ~ 2026.12.11 23:59 채용기간 2027.02.22 ~ 2028.02.18 직무분야 계약제교원 > 시간강사 > 유치원강사",
       "deadline": "2026-12-11",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115707",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:29.557Z"
+      "crawled_at": "2026-12-07T03:03:33.302Z"
+    },
+    {
+      "id": "seoul_115758",
+      "sido": "서울",
+      "school": "동명여자중학교",
+      "subject": "담당업무",
+      "level": "중등",
+      "title": "동명여자중학교 | 02-365-8635 | 등록일 : 2026-12-02 조회수 : 94 2027학년도 기간제 교사 과학, 도덕, 기술.가정, [기술.가정,정보]채용 과목(담당업무) 과학, 도덕, 기술.가정, [기술.가정,정보] 채용인원 4 보수/임금 월급 모집정보 서대문구 접수기간 2026.12.07 09:00 ~ 2026.12.11 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
+      "deadline": "2026-12-11",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115758",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:33.302Z"
     },
     {
       "id": "seoul_115694",
@@ -1758,11 +1771,23 @@
       "school": "한빛맹학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "한빛맹학교 | 02-987-2023 | 등록일 : 2026-12-01 조회수 : 562 2027학년도 한빛맹학교 기간제교원 채용 공고 과목(담당업무) 특수초등5,특수중등(과학 1, 사회 1, 음악-피아노 1, 음악- 바이올린 1) 채용인원 9 보수/임금 모집정보 강북구 접수기간 2026.12.01 15:34 ~ 2026.12.11 12:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 특수교원(유,초,중등)",
+      "title": "한빛맹학교 | 02-987-2023 | 등록일 : 2026-12-01 조회수 : 579 2027학년도 한빛맹학교 기간제교원 채용 공고 과목(담당업무) 특수초등5,특수중등(과학 1, 사회 1, 음악-피아노 1, 음악- 바이올린 1) 채용인원 9 보수/임금 모집정보 강북구 접수기간 2026.12.01 15:34 ~ 2026.12.11 12:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 특수교원(유,초,중등)",
       "deadline": "2026-12-11",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115694",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:33.519Z"
+      "crawled_at": "2026-12-07T03:03:36.079Z"
+    },
+    {
+      "id": "chungnam_12604",
+      "sido": "충남",
+      "school": "보령창미유치원",
+      "subject": "유아교육",
+      "level": "유치",
+      "title": "보령창미유치원 유아교육 기간제교사 채용",
+      "deadline": "2026-12-11",
+      "url": "http://www.cne.go.kr/apply/list.do?s=cne&m=032101",
+      "source": "cne.go.kr",
+      "crawled_at": "2026-12-07T03:03:24.368Z"
     },
     {
       "id": "chungnam_12602",
@@ -1774,55 +1799,55 @@
       "deadline": "2026-12-11",
       "url": "http://www.cne.go.kr/apply/list.do?s=cne&m=032101",
       "source": "cne.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.177Z"
+      "crawled_at": "2026-12-07T03:03:24.368Z"
     },
     {
-      "id": "daejeon_3368909",
-      "sido": "대전",
-      "school": "대전삼육초등학교",
-      "subject": "전일제강사",
-      "level": "초등",
-      "title": "2027 대전삼육초등학교 영어 계약제교원(전일제강사) 채용 공고",
-      "deadline": "2026-12-11",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368909&lev=0&searchType=null&statusYN=W&page=1&s=dje&m=030202&opType=N",
-      "source": "dje.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.256Z"
-    },
-    {
-      "id": "daejeon_3368905",
-      "sido": "대전",
-      "school": "대전삼육초등학교",
+      "id": "ulsan_bbs_20261207113034251",
+      "sido": "울산",
+      "school": "상진초등학교병설유치원",
       "subject": "시간강사",
       "level": "초등",
-      "title": "2027 대전삼육초등학교 컴퓨터 및 코딩 계약제교원(시간강사) 채용 공고",
+      "title": "2026학년도 유치원 겨울방학 중 특수방과후과정 계약제교원(시간강사) 채용 4차 공고",
       "deadline": "2026-12-11",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368905&lev=0&searchType=null&statusYN=W&page=1&s=dje&m=030202&opType=N",
-      "source": "dje.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.256Z"
+      "url": "https://use.go.kr/job/user/bbs/BD_selectBbs.do?q_bbsSn=2249&q_bbsDocNo=20261207113034251",
+      "source": "use.go.kr",
+      "crawled_at": "2026-12-07T03:03:21.446Z"
     },
     {
-      "id": "daejeon_3368798",
-      "sido": "대전",
-      "school": "",
+      "id": "gbe_kr_1670502",
+      "sido": "경북",
+      "school": "흥해초등학교",
       "subject": "",
-      "level": "",
-      "title": "한밭교육박물관 기간제 당직실무사 채용 공고",
+      "level": "초등",
+      "title": "흥해초등학교 계약제교원[전일제강사] 채용 공고",
       "deadline": "2026-12-11",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368798&lev=0&searchType=null&statusYN=W&page=2&s=dje&m=030202&opType=N",
-      "source": "dje.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.333Z"
+      "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670502",
+      "source": "gbe.kr",
+      "crawled_at": "2026-12-07T03:03:23.190Z"
     },
     {
-      "id": "daejeon_3368667",
-      "sido": "대전",
-      "school": "",
-      "subject": "주말개관업무보조원",
-      "level": "",
-      "title": "2027년 한밭교육박물관 단시간 기간제근로자(주말개관업무보조원) 채용 공고",
+      "id": "gbe_kr_1670483",
+      "sido": "경북",
+      "school": "포항송곡초등학교",
+      "subject": "전일제강사-전문상담교사",
+      "level": "초등",
+      "title": "2026학년도 포항송곡초등학교 계약제교원(전일제강사-전문상담교사) 채용 공고(1차)",
       "deadline": "2026-12-11",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368667&lev=0&searchType=null&statusYN=W&page=2&s=dje&m=030202&opType=N",
-      "source": "dje.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.333Z"
+      "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670483",
+      "source": "gbe.kr",
+      "crawled_at": "2026-12-07T03:03:23.190Z"
+    },
+    {
+      "id": "gbe_kr_1670420",
+      "sido": "경북",
+      "school": "김천교육지원청Wee센터",
+      "subject": "기간제교원",
+      "level": "",
+      "title": "2027년 김천교육지원청Wee센터 전문상담교사(기간제교원) 채용 공고",
+      "deadline": "2026-12-11",
+      "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670420",
+      "source": "gbe.kr",
+      "crawled_at": "2026-12-07T03:03:23.190Z"
     },
     {
       "id": "gbe_kr_1670246",
@@ -1834,7 +1859,7 @@
       "deadline": "2026-12-11",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1670246",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:20.174Z"
+      "crawled_at": "2026-12-07T03:03:24.711Z"
     },
     {
       "id": "gbe_kr_1669906",
@@ -1846,7 +1871,7 @@
       "deadline": "2026-12-11",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669906",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:21.771Z"
+      "crawled_at": "2026-12-07T03:03:26.085Z"
     },
     {
       "id": "gbe_kr_1668832",
@@ -1858,7 +1883,7 @@
       "deadline": "2026-12-11",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1668832",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:28.814Z"
+      "crawled_at": "2026-12-07T03:03:31.086Z"
     },
     {
       "id": "seoul_115907",
@@ -1866,11 +1891,11 @@
       "school": "보성중학교",
       "subject": "담당업무",
       "level": "고등",
-      "title": "보성중학교 | 02-2152-2501 | 등록일 : 2026-12-04 조회수 : 647 2027학년도 보성고등학교 기간제교사 채용 공고 (통합사회,통합과학,물리,화학,생물,지구과학,수학) 과목(담당업무) 통합사회,통합과학,물리,화학,생물,지구과학,수학 채용인원 1 보수/임금 모집정보 송파구 접수기간 2026.12.07 00:00 ~ 2026.12.13 23:59 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고) 계약제교원 > 기간제교원 > 중등교원(중,고) 계약제교원 > 기간제교원 > 중등교원(중,고) 계약제교원 > 기간제교원 > 중등교원(중,고)",
+      "title": "보성중학교 | 02-2152-2501 | 등록일 : 2026-12-04 조회수 : 749 2027학년도 보성고등학교 기간제교사 채용 공고 (통합사회,통합과학,물리,화학,생물,지구과학,수학) 과목(담당업무) 통합사회,통합과학,물리,화학,생물,지구과학,수학 채용인원 1 보수/임금 모집정보 송파구 접수기간 2026.12.07 00:00 ~ 2026.12.13 23:59 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고) 계약제교원 > 기간제교원 > 중등교원(중,고) 계약제교원 > 기간제교원 > 중등교원(중,고) 계약제교원 > 기간제교원 > 중등교원(중,고)",
       "deadline": "2026-12-13",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115907",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.362Z"
+      "crawled_at": "2026-12-07T03:03:24.533Z"
     },
     {
       "id": "seoul_115804",
@@ -1878,11 +1903,11 @@
       "school": "우신고등학교",
       "subject": "출산휴가 대체",
       "level": "고등",
-      "title": "우신고등학교 | 02-2610-1506 | 등록일 : 2026-12-03 조회수 : 197 우신고등학교 특수학급 기간제교원(출산휴가 대체) 채용 과목(담당업무) 특수학급교사 채용인원 1 보수/임금 모집정보 구로구 접수기간 2026.12.03 09:45 ~ 2026.12.13 23:59 채용기간 2026.12.21 ~ 2027.02.06 직무분야 계약제교원 > 기간제교원 > 특수교원(유,초,중등)",
+      "title": "우신고등학교 | 02-2610-1506 | 등록일 : 2026-12-03 조회수 : 208 우신고등학교 특수학급 기간제교원(출산휴가 대체) 채용 과목(담당업무) 특수학급교사 채용인원 1 보수/임금 모집정보 구로구 접수기간 2026.12.03 09:45 ~ 2026.12.13 23:59 채용기간 2026.12.21 ~ 2027.02.06 직무분야 계약제교원 > 기간제교원 > 특수교원(유,초,중등)",
       "deadline": "2026-12-13",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115804",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.801Z"
+      "crawled_at": "2026-12-07T03:03:31.863Z"
     },
     {
       "id": "seoul_114486",
@@ -1890,11 +1915,11 @@
       "school": "탑주유치원",
       "subject": "담당업무",
       "level": "유치",
-      "title": "탑주유치원 | 02-913-5548 | 등록일 : 2026-11-13 조회수 : 420 | 즉시지원 1 유치원에서 함께 일할 영양교사를 모집합니다. 과목(담당업무) 영양교사 채용인원 1 보수/임금 월급 모집정보 성북구 접수기간 2026.11.16 09:00 ~ 2026.12.13 17:00 채용기간 2027.01.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 영양 정규교원 > 기타교과 > 영양 정규교원 > 기타교과 > 영양",
+      "title": "탑주유치원 | 02-913-5548 | 등록일 : 2026-11-13 조회수 : 428 | 즉시지원 1 유치원에서 함께 일할 영양교사를 모집합니다. 과목(담당업무) 영양교사 채용인원 1 보수/임금 월급 모집정보 성북구 접수기간 2026.11.16 09:00 ~ 2026.12.13 17:00 채용기간 2027.01.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 영양 정규교원 > 기타교과 > 영양 정규교원 > 기타교과 > 영양",
       "deadline": "2026-12-13",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=114486",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:43.840Z"
+      "crawled_at": "2026-12-07T03:03:41.170Z"
     },
     {
       "id": "seoul_114900",
@@ -1902,11 +1927,11 @@
       "school": "서울여자대학교부속유치원",
       "subject": "담당업무",
       "level": "유치",
-      "title": "서울여자대학교부속유치원 | 02-970-5353 | 등록일 : 2026-11-19 조회수 : 712 2027학년도 서울여자대학교부속유치원 기간제 교사 채용 공고 과목(담당업무) 교육과정반 부교사 + 방과후과정반 담임 교사 채용인원 0 보수/임금 첨부문서 참고 모집정보 노원구 접수기간 2026.12.01 08:45 ~ 2026.12.13 00:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 유치원교원 계약제교원 > 기간제교원 > 기타기간제교원",
+      "title": "서울여자대학교부속유치원 | 02-970-5353 | 등록일 : 2026-11-19 조회수 : 719 2027학년도 서울여자대학교부속유치원 기간제 교사 채용 공고 과목(담당업무) 교육과정반 부교사 + 방과후과정반 담임 교사 채용인원 0 보수/임금 첨부문서 참고 모집정보 노원구 접수기간 2026.12.01 08:45 ~ 2026.12.13 00:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 유치원교원 계약제교원 > 기간제교원 > 기타기간제교원",
       "deadline": "2026-12-13",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=114900",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:45.610Z"
+      "crawled_at": "2026-12-07T03:03:42.433Z"
     },
     {
       "id": "gyeongnam_1816252",
@@ -1919,7 +1944,19 @@
       "region": "하동",
       "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1816252",
       "source": "gne.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.514Z"
+      "crawled_at": "2026-12-07T03:03:20.183Z"
+    },
+    {
+      "id": "seoul_115975",
+      "sido": "서울",
+      "school": "보인고등학교",
+      "subject": "담당업무",
+      "level": "고등",
+      "title": "보인고등학교 | 02-2043-6024 | 등록일 : 2026-12-07 조회수 : 104 2026학년도 보인고등학교 기간제교사 채용 공고 과목(담당업무) 수학 2명, 물리 1명, 화학 1명, 통합과학 2명 채용인원 6 보수/임금 모집정보 송파구 접수기간 2026.12.07 10:00 ~ 2026.12.14 10:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
+      "deadline": "2026-12-14",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115975",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:21.748Z"
     },
     {
       "id": "seoul_115765",
@@ -1927,11 +1964,11 @@
       "school": "대경생활과학고등학교",
       "subject": "미용",
       "level": "고등",
-      "title": "대경생활과학고등학교 | 02-6325-4603 | 등록일 : 2026-12-02 조회수 : 155 2027학년도 기간제교원 (미용) 채용 공고-대경생활과학고등학교 과목(담당업무) 미용 채용인원 1 보수/임금 모집정보 중구 접수기간 2026.12.03 16:04 ~ 2026.12.14 00:01 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
+      "title": "대경생활과학고등학교 | 02-6325-4603 | 등록일 : 2026-12-02 조회수 : 168 2027학년도 기간제교원 (미용) 채용 공고-대경생활과학고등학교 과목(담당업무) 미용 채용인원 1 보수/임금 모집정보 중구 접수기간 2026.12.03 16:04 ~ 2026.12.14 00:01 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
       "deadline": "2026-12-14",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115765",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:29.557Z"
+      "crawled_at": "2026-12-07T03:03:33.302Z"
     },
     {
       "id": "seoul_115687",
@@ -1939,23 +1976,23 @@
       "school": "[성북강북]학교통합지원과",
       "subject": "담당업무",
       "level": "유치",
-      "title": "[성북강북]학교통합지원과 | 02-944-9479 | 등록일 : 2026-12-01 조회수 : 382 | 즉시지원 4 2026년 12월 성북강북교육지원청 관내 학교 교원결원 대체 시간강사 인력풀 모집공고 과목(담당업무) 교원결원 대체 시간강사 채용인원 0 보수/임금 시급 모집정보 강북구 접수기간 2026.12.01 11:00 ~ 2026.12.14 23:59 채용기간 2027.01.01 ~ 2027.12.31 직무분야 계약제교원 > 시간강사 > 유치원강사 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
+      "title": "[성북강북]학교통합지원과 | 02-944-9479 | 등록일 : 2026-12-01 조회수 : 388 | 즉시지원 4 2026년 12월 성북강북교육지원청 관내 학교 교원결원 대체 시간강사 인력풀 모집공고 과목(담당업무) 교원결원 대체 시간강사 채용인원 0 보수/임금 시급 모집정보 강북구 접수기간 2026.12.01 11:00 ~ 2026.12.14 23:59 채용기간 2027.01.01 ~ 2027.12.31 직무분야 계약제교원 > 시간강사 > 유치원강사 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
       "deadline": "2026-12-14",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115687",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:33.519Z"
+      "crawled_at": "2026-12-07T03:03:36.078Z"
     },
     {
-      "id": "daejeon_3368911",
-      "sido": "대전",
-      "school": "",
-      "subject": "교무행정늘봄실무사",
-      "level": "초등",
-      "title": "2026학년도 서대전초 기간제 교육공무직원(교무행정늘봄실무사) 채용 공고",
+      "id": "seoul_115639",
+      "sido": "서울",
+      "school": "금천고등학교",
+      "subject": "담당업무",
+      "level": "고등",
+      "title": "금천고등학교 | 02-6274-5713 | 등록일 : 2026-12-01 조회수 : 6 금천고 일반사회과 시간강사 1명 채용공고 과목(담당업무) 일반사회 채용인원 1 보수/임금 시급 25,000원 모집정보 금천구 접수기간 2026.12.07 08:00 ~ 2026.12.14 16:00 채용기간 2026.12.28 ~ 2027.01.04 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-14",
-      "url": "https://www.dje.go.kr/boardCnts/view.do?boardID=54&boardSeq=3368911&lev=0&searchType=null&statusYN=W&page=1&s=dje&m=030202&opType=N",
-      "source": "dje.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.255Z"
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115639",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:37.387Z"
     },
     {
       "id": "seoul_115926",
@@ -1963,23 +2000,23 @@
       "school": "금성초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "금성초등학교 | 02-3421-0500 | 등록일 : 2026-12-05 조회수 : 707 2027 금성초 방과후교육 강사 모집 공고(음악줄넘기, 컴퓨터, 보드게임, 기초과학 등) 과목(담당업무) 음악줄넘기, 컴퓨터, 보드게임, 기초과학 등 채용인원 - 보수/임금 모집정보 중랑구 접수기간 2026.12.05 11:47 ~ 2026.12.15 23:59 채용기간 2027.03.08 ~ 2028.02.10 직무분야 계약제교원 > 시간강사 > 초등강사",
+      "title": "금성초등학교 | 02-3421-0500 | 등록일 : 2026-12-05 조회수 : 848 2027 금성초 방과후교육 강사 모집 공고(음악줄넘기, 컴퓨터, 보드게임, 기초과학 등) 과목(담당업무) 음악줄넘기, 컴퓨터, 보드게임, 기초과학 등 채용인원 - 보수/임금 모집정보 중랑구 접수기간 2026.12.05 11:47 ~ 2026.12.15 23:59 채용기간 2027.03.08 ~ 2028.02.10 직무분야 계약제교원 > 시간강사 > 초등강사",
       "deadline": "2026-12-15",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115926",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.088Z"
+      "crawled_at": "2026-12-07T03:03:23.259Z"
     },
     {
-      "id": "seoul_110116",
+      "id": "seoul_115948",
       "sido": "서울",
-      "school": "한신혜원유치원",
+      "school": "강현중학교",
       "subject": "담당업무",
-      "level": "유치",
-      "title": "한신혜원유치원 | 02-2634-9167 | 등록일 : 2026-09-10 조회수 : 836 출산대체교사 과목(담당업무) 만3세반 방과후과정반 채용인원 1 보수/임금 시급 1시간당12570원 모집정보 영등포구 접수기간 2026.09.14 10:00 ~ 2026.12.15 17:00 채용기간 2027.01.04 ~ 2027.02.24 직무분야 계약제교원 > 기간제교원 > 유치원교원 계약제교원 > 기간제교원 > 유치원교원",
-      "deadline": "2026-12-15",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110116",
+      "level": "중등",
+      "title": "강현중학교 | 02-815-3939 | 등록일 : 2026-12-07 조회수 : 87 2027학년도 강현중학교 스포츠강사 채용 공고 과목(담당업무) 학교스포츠클럽 강사 총 5명(축구, 농구, 배드민턴, 탁구, 방송댄스 각 1명) 채용인원 5 보수/임금 시급 모집정보 동작구 접수기간 2026.12.07 09:00 ~ 2026.12.16 23:59 채용기간 2027.03.03 ~ 2028.01.06 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "deadline": "2026-12-16",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115948",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.283Z"
+      "crawled_at": "2026-12-07T03:03:21.749Z"
     },
     {
       "id": "seoul_115776",
@@ -1987,11 +2024,11 @@
       "school": "동안유치원",
       "subject": "동안유",
       "level": "유치",
-      "title": "동안유치원 | 010-3326-5232 | 등록일 : 2026-12-02 조회수 : 161 (동안유)2027학년도 방과후과정 담임 교사 채용 공고 과목(담당업무) 방과후과정 담임 업무 및 유치원 업무 채용인원 3 보수/임금 월급 (호봉제) 모집정보 동대문구 접수기간 2026.12.03 00:00 ~ 2026.12.16 23:59 채용기간 2026.12.03 ~ 2026.12.16 직무분야 정규교원 > 기타교과 > 유치원 정규교원 > 기타교과 > 유치원",
+      "title": "동안유치원 | 010-3326-5232 | 등록일 : 2026-12-02 조회수 : 170 (동안유)2027학년도 방과후과정 담임 교사 채용 공고 과목(담당업무) 방과후과정 담임 업무 및 유치원 업무 채용인원 3 보수/임금 월급 (호봉제) 모집정보 동대문구 접수기간 2026.12.03 00:00 ~ 2026.12.16 23:59 채용기간 2026.12.03 ~ 2026.12.16 직무분야 정규교원 > 기타교과 > 유치원 정규교원 > 기타교과 > 유치원",
       "deadline": "2026-12-16",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115776",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:29.556Z"
+      "crawled_at": "2026-12-07T03:03:33.301Z"
     },
     {
       "id": "seoul_115658",
@@ -1999,11 +2036,11 @@
       "school": "대광초등학교",
       "subject": "대광초",
       "level": "초등",
-      "title": "대광초등학교 | 02-6237-6601 | 등록일 : 2026-12-01 조회수 : 520 (대광초) 2027학년도 기간제 보건교사 채용공고 과목(담당업무) 보건교사 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.12.01 09:55 ~ 2026.12.16 00:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 보건교사",
+      "title": "대광초등학교 | 02-6237-6601 | 등록일 : 2026-12-01 조회수 : 542 (대광초) 2027학년도 기간제 보건교사 채용공고 과목(담당업무) 보건교사 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.12.01 09:55 ~ 2026.12.16 00:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 보건교사",
       "deadline": "2026-12-16",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115658",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:36.600Z"
+      "crawled_at": "2026-12-07T03:03:37.386Z"
     },
     {
       "id": "seoul_115364",
@@ -2011,11 +2048,11 @@
       "school": "선경유치원",
       "subject": "담당업무",
       "level": "유치",
-      "title": "선경유치원 | 02-447-0852 | 등록일 : 2026-11-26 조회수 : 328 2027학년도 학교법인주몽재단 선경유치원 정교사 채용 공고 과목(담당업무) 교육과정반 담임 채용인원 1 보수/임금 모집정보 광진구 접수기간 2026.12.01 00:00 ~ 2026.12.16 23:59 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 유치원",
+      "title": "선경유치원 | 02-447-0852 | 등록일 : 2026-11-26 조회수 : 335 2027학년도 학교법인주몽재단 선경유치원 정교사 채용 공고 과목(담당업무) 교육과정반 담임 채용인원 1 보수/임금 모집정보 광진구 접수기간 2026.12.01 00:00 ~ 2026.12.16 23:59 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 유치원",
       "deadline": "2026-12-16",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115364",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:41.853Z"
+      "crawled_at": "2026-12-07T03:03:39.872Z"
     },
     {
       "id": "seoul_110859",
@@ -2023,11 +2060,11 @@
       "school": "유석초등학교",
       "subject": "확정",
       "level": "초등",
-      "title": "유석초등학교 | 02-3661-6718 | 등록일 : 2026-09-22 조회수 : 1067 2027학년도 유석초등학교 신규 교원 채용 공고(확정) 과목(담당업무) 초등 담임교사 채용인원 2 보수/임금 모집정보 강서구 접수기간 2026.12.10 09:00 ~ 2026.12.16 15:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등",
+      "title": "유석초등학교 | 02-3661-6718 | 등록일 : 2026-09-22 조회수 : 1071 2027학년도 유석초등학교 신규 교원 채용 공고(확정) 과목(담당업무) 초등 담임교사 채용인원 2 보수/임금 모집정보 강서구 접수기간 2026.12.10 09:00 ~ 2026.12.16 15:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등",
       "deadline": "2026-12-16",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110859",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.282Z"
+      "crawled_at": "2026-12-07T03:03:46.336Z"
     },
     {
       "id": "seoul_115847",
@@ -2035,11 +2072,11 @@
       "school": "서울효정학교",
       "subject": "특수유치",
       "level": "중등",
-      "title": "서울효정학교 | 02-981-1022 | 등록일 : 2026-12-04 조회수 : 182 2027학년도 서울효정학교 기간제교원(특수유치) 채용 공고 과목(담당업무) 특수(유치) 채용인원 1 보수/임금 월급 모집정보 강북구 접수기간 2026.12.07 09:00 ~ 2026.12.17 17:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 특수교원(유,초,중등)",
+      "title": "서울효정학교 | 02-981-1022 | 등록일 : 2026-12-04 조회수 : 201 2027학년도 서울효정학교 기간제교원(특수유치) 채용 공고 과목(담당업무) 특수(유치) 채용인원 1 보수/임금 월급 모집정보 강북구 접수기간 2026.12.07 09:00 ~ 2026.12.17 17:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 특수교원(유,초,중등)",
       "deadline": "2026-12-17",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115847",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.078Z"
+      "crawled_at": "2026-12-07T03:03:28.767Z"
     },
     {
       "id": "seoul_115832",
@@ -2047,11 +2084,11 @@
       "school": "상명초등학교",
       "subject": "사립 상명초",
       "level": "초등",
-      "title": "상명초등학교 | 02-3788-3311 | 등록일 : 2026-12-03 조회수 : 425 (사립 상명초) 2027학년도 1학년 학급 보조사 채용 공고 과목(담당업무) 1학년 학급 보조사 채용인원 8 보수/임금 시급 12760 모집정보 노원구 접수기간 2026.12.11 00:00 ~ 2026.12.17 16:00 채용기간 2027.02.26 ~ 2027.07.22 직무분야 계약제교원 > 시간강사 > 초등강사",
+      "title": "상명초등학교 | 02-3788-3311 | 등록일 : 2026-12-03 조회수 : 447 (사립 상명초) 2027학년도 1학년 학급 보조사 채용 공고 과목(담당업무) 1학년 학급 보조사 채용인원 8 보수/임금 시급 12760 모집정보 노원구 접수기간 2026.12.11 00:00 ~ 2026.12.17 16:00 채용기간 2027.02.26 ~ 2027.07.22 직무분야 계약제교원 > 시간강사 > 초등강사",
       "deadline": "2026-12-17",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115832",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.342Z"
+      "crawled_at": "2026-12-07T03:03:30.229Z"
     },
     {
       "id": "seoul_115280",
@@ -2059,11 +2096,11 @@
       "school": "경기여고",
       "subject": "가정",
       "level": "고등",
-      "title": "경기여고 | 02-6202-6811 | 등록일 : 2026-11-25 조회수 : 291 2026 경기여고 (가정)시간강사 채용 공고 과목(담당업무) 가정(2학년 아동발달과 부모과목) 주당 4시간 채용인원 1 보수/임금 시급 30000 모집정보 강남구 접수기간 2026.11.25 12:40 ~ 2026.12.17 12:00 채용기간 2026.12.21 ~ 2026.12.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "경기여고 | 02-6202-6811 | 등록일 : 2026-11-25 조회수 : 293 2026 경기여고 (가정)시간강사 채용 공고 과목(담당업무) 가정(2학년 아동발달과 부모과목) 주당 4시간 채용인원 1 보수/임금 시급 30000 모집정보 강남구 접수기간 2026.11.25 12:40 ~ 2026.12.17 12:00 채용기간 2026.12.21 ~ 2026.12.29 직무분야 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-17",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115280",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:41.854Z"
+      "crawled_at": "2026-12-07T03:03:39.872Z"
     },
     {
       "id": "seoul_114436",
@@ -2071,11 +2108,11 @@
       "school": "명지초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "명지초등학교 | 02-372-2872 | 등록일 : 2026-11-13 조회수 : 845 2027학년도 명지초등학교 신규교사 채용 공고 과목(담당업무) 학급 담임교사 채용인원 1 보수/임금 모집정보 서대문구 접수기간 2026.11.13 08:30 ~ 2026.12.17 12:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등 정규교원 > 기타교과 > 초등 정규교원 > 기타교과 > 초등",
+      "title": "명지초등학교 | 02-372-2872 | 등록일 : 2026-11-13 조회수 : 855 2027학년도 명지초등학교 신규교사 채용 공고 과목(담당업무) 학급 담임교사 채용인원 1 보수/임금 모집정보 서대문구 접수기간 2026.11.13 08:30 ~ 2026.12.17 12:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등 정규교원 > 기타교과 > 초등 정규교원 > 기타교과 > 초등",
       "deadline": "2026-12-17",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=114436",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:47.202Z"
+      "crawled_at": "2026-12-07T03:03:43.741Z"
     },
     {
       "id": "seoul_110678",
@@ -2083,23 +2120,23 @@
       "school": "성신초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "성신초등학교 | 02-921-1811 | 등록일 : 2026-09-18 조회수 : 835 2027학년도 학교법인 성신초등학교 신규교사 위탁선발 채용 공고 과목(담당업무) 담임 교사 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.12.14 00:00 ~ 2026.12.17 16:30 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등 정규교원 > 기타교과 > 초등 정규교원 > 기타교과 > 초등 정규교원 > 기타교과 > 초등",
+      "title": "성신초등학교 | 02-921-1811 | 등록일 : 2026-09-18 조회수 : 838 2027학년도 학교법인 성신초등학교 신규교사 위탁선발 채용 공고 과목(담당업무) 담임 교사 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.12.14 00:00 ~ 2026.12.17 16:30 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등 정규교원 > 기타교과 > 초등 정규교원 > 기타교과 > 초등 정규교원 > 기타교과 > 초등",
       "deadline": "2026-12-17",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110678",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.282Z"
+      "crawled_at": "2026-12-07T03:03:46.337Z"
     },
     {
-      "id": "seoul_109447",
-      "sido": "서울",
-      "school": "한국구화학교",
-      "subject": "담당업무",
-      "level": "초등",
-      "title": "한국구화학교 | 02-428-0873 | 등록일 : 2026-09-01 조회수 : 269 2027학년도 사회복지법인 우성재단 한국구화학교 신규교사 임용후보자 선정경쟁시험 시행 계획 공고 과목(담당업무) 특수교사(초등) 채용인원 2 보수/임금 월급 모집정보 강동구 접수기간 2026.12.10 09:00 ~ 2026.12.17 17:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등특수",
-      "deadline": "2026-12-17",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=109447",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:51.721Z"
+      "id": "busan_1185630",
+      "sido": "부산",
+      "school": "여희정",
+      "subject": "",
+      "level": "",
+      "title": "2027학년도 1학기 부산예빛학교 실기강사 채용 공고 새글",
+      "deadline": "2026-12-18",
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185630",
+      "source": "pen.go.kr",
+      "crawled_at": "2026-12-07T03:03:19.374Z"
     },
     {
       "id": "gangwon_4660",
@@ -2111,7 +2148,19 @@
       "deadline": "2026-12-18",
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.917Z"
+      "crawled_at": "2026-12-07T03:03:22.244Z"
+    },
+    {
+      "id": "seoul_115947",
+      "sido": "서울",
+      "school": "운현유치원",
+      "subject": "방과후과정 담임",
+      "level": "유치",
+      "title": "운현유치원 | 02-742-7790 | 등록일 : 2026-12-07 조회수 : 47 종로구 운현유치원 기간제교사(방과후과정 담임) 채용 과목(담당업무) 유치원 방과후과정 담임교사 채용인원 1 보수/임금 월급 유치원 문의 모집정보 종로구 접수기간 2026.12.07 09:00 ~ 2026.12.18 14:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 유치원교원",
+      "deadline": "2026-12-18",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115947",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:23.259Z"
     },
     {
       "id": "seoul_114453",
@@ -2119,11 +2168,11 @@
       "school": "중앙대학교사범대학부속초등학교",
       "subject": "중대부속초등학교",
       "level": "초등",
-      "title": "중앙대학교사범대학부속초등학교 | 02-815-0145 | 등록일 : 2026-11-13 조회수 : 1407 2027학년도 학교법인 중앙대학교(중대부속초등학교) 신규교사 임용후보자 선정경쟁시험 시행계획 공고 과목(담당업무) 초등학교 교사 채용인원 2 보수/임금 월급 모집정보 동작구 접수기간 2026.12.07 10:00 ~ 2026.12.18 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등",
+      "title": "중앙대학교사범대학부속초등학교 | 02-815-0145 | 등록일 : 2026-11-13 조회수 : 1435 2027학년도 학교법인 중앙대학교(중대부속초등학교) 신규교사 임용후보자 선정경쟁시험 시행계획 공고 과목(담당업무) 초등학교 교사 채용인원 2 보수/임금 월급 모집정보 동작구 접수기간 2026.12.07 10:00 ~ 2026.12.18 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등",
       "deadline": "2026-12-18",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=114453",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.819Z"
+      "crawled_at": "2026-12-07T03:03:27.479Z"
     },
     {
       "id": "seoul_115821",
@@ -2131,11 +2180,11 @@
       "school": "서울남현유치원",
       "subject": "남현유",
       "level": "유치",
-      "title": "서울남현유치원 | 02-585-2031 | 등록일 : 2026-12-03 조회수 : 152 (남현유)유치원 수업지원사업 「순회시간강사」 채용공고 과목(담당업무) 서울남현유치원 및 권역별 유치원 교사 결원시 보결수업지원 채용인원 1 보수/임금 12,570 모집정보 관악구 접수기간 2026.12.03 13:22 ~ 2026.12.18 12:00 채용기간 2026.12.21 ~ 2027.02.19 직무분야 계약제교원 > 시간강사 > 유치원강사",
+      "title": "서울남현유치원 | 02-585-2031 | 등록일 : 2026-12-03 조회수 : 154 (남현유)유치원 수업지원사업 「순회시간강사」 채용공고 과목(담당업무) 서울남현유치원 및 권역별 유치원 교사 결원시 보결수업지원 채용인원 1 보수/임금 12,570 모집정보 관악구 접수기간 2026.12.03 13:22 ~ 2026.12.18 12:00 채용기간 2026.12.21 ~ 2027.02.19 직무분야 계약제교원 > 시간강사 > 유치원강사",
       "deadline": "2026-12-18",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115821",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:25.135Z"
+      "crawled_at": "2026-12-07T03:03:30.231Z"
     },
     {
       "id": "seoul_115043",
@@ -2143,11 +2192,11 @@
       "school": "성신유치원",
       "subject": "담당업무",
       "level": "유치",
-      "title": "성신유치원 | 02-920-7384 | 등록일 : 2026-11-21 조회수 : 511 성신유치원 방과후 과정 방학 대체강사 공고 과목(담당업무) 방과후 과정 학급 방학 중 대체강사 채용인원 2 보수/임금 일급 105000 모집정보 성북구 접수기간 2026.11.21 14:54 ~ 2026.12.18 00:00 채용기간 2026.11.21 ~ 2026.12.18 직무분야 계약제교원 > 기간제교원 > 유치원교원",
+      "title": "성신유치원 | 02-920-7384 | 등록일 : 2026-11-21 조회수 : 515 성신유치원 방과후 과정 방학 대체강사 공고 과목(담당업무) 방과후 과정 학급 방학 중 대체강사 채용인원 2 보수/임금 일급 105000 모집정보 성북구 접수기간 2026.11.21 14:54 ~ 2026.12.18 00:00 채용기간 2026.11.21 ~ 2026.12.18 직무분야 계약제교원 > 기간제교원 > 유치원교원",
       "deadline": "2026-12-18",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115043",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:43.839Z"
+      "crawled_at": "2026-12-07T03:03:41.169Z"
     },
     {
       "id": "seoul_115785",
@@ -2155,11 +2204,11 @@
       "school": "진명여자고등학교",
       "subject": "담당업무",
       "level": "고등",
-      "title": "진명여자고등학교 | 02-2643-1711 | 등록일 : 2026-12-03 조회수 : 1227 2027학년도 진명여자고등학교 기간제교사 채용 공고 과목(담당업무) 국어3, 수학3, 윤리1, 역사2, 물리1, 화학1, 미술1, 일어1 채용인원 13 보수/임금 모집정보 양천구 접수기간 2026.12.04 00:00 ~ 2026.12.21 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
+      "title": "진명여자고등학교 | 02-2643-1711 | 등록일 : 2026-12-03 조회수 : 1301 2027학년도 진명여자고등학교 기간제교사 채용 공고 과목(담당업무) 국어3, 수학3, 윤리1, 역사2, 물리1, 화학1, 미술1, 일어1 채용인원 13 보수/임금 모집정보 양천구 접수기간 2026.12.04 00:00 ~ 2026.12.21 16:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
       "deadline": "2026-12-21",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115785",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.341Z"
+      "crawled_at": "2026-12-07T03:03:28.768Z"
     },
     {
       "id": "seoul_115016",
@@ -2167,11 +2216,11 @@
       "school": "서울예술고등학교",
       "subject": "음악,미술",
       "level": "고등",
-      "title": "서울예술고등학교 | 02-2287-0473 | 등록일 : 2026-11-20 조회수 : 948 2027학년도 서울예술고등학교 전임교원 초빙 공고(음악,미술) 과목(담당업무) 음악(바이올린), 미술(서양화) 채용인원 1 보수/임금 모집정보 종로구 접수기간 2026.12.01 13:24 ~ 2026.12.21 00:00 채용기간 2027.03.01 ~ 9999.12.31 직무분야 정규교원 > 보통교과 > 체육과음악과미술과",
+      "title": "서울예술고등학교 | 02-2287-0473 | 등록일 : 2026-11-20 조회수 : 963 2027학년도 서울예술고등학교 전임교원 초빙 공고(음악,미술) 과목(담당업무) 음악(바이올린), 미술(서양화) 채용인원 1 보수/임금 모집정보 종로구 접수기간 2026.12.01 13:24 ~ 2026.12.21 00:00 채용기간 2027.03.01 ~ 9999.12.31 직무분야 정규교원 > 보통교과 > 체육과음악과미술과",
       "deadline": "2026-12-21",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115016",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:43.840Z"
+      "crawled_at": "2026-12-07T03:03:41.170Z"
     },
     {
       "id": "seoul_114630",
@@ -2179,11 +2228,11 @@
       "school": "정의유치원",
       "subject": "담당업무",
       "level": "유치",
-      "title": "정의유치원 | 02-992-5108 | 등록일 : 2026-11-16 조회수 : 334 정의유치원 2026 동계 1정 자격연수 단기대체강사 모집 공고 과목(담당업무) 유치원 교육활동 및 관련 업무 채용인원 1 보수/임금 일급 100,560 모집정보 도봉구 접수기간 2026.11.16 10:09 ~ 2026.12.21 00:00 채용기간 2027.01.05 ~ 2027.01.20 직무분야 계약제교원 > 기간제교원 > 유치원교원",
+      "title": "정의유치원 | 02-992-5108 | 등록일 : 2026-11-16 조회수 : 336 정의유치원 2026 동계 1정 자격연수 단기대체강사 모집 공고 과목(담당업무) 유치원 교육활동 및 관련 업무 채용인원 1 보수/임금 일급 100,560 모집정보 도봉구 접수기간 2026.11.16 10:09 ~ 2026.12.21 00:00 채용기간 2027.01.05 ~ 2027.01.20 직무분야 계약제교원 > 기간제교원 > 유치원교원",
       "deadline": "2026-12-21",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=114630",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:45.612Z"
+      "crawled_at": "2026-12-07T03:03:43.740Z"
     },
     {
       "id": "seoul_113934",
@@ -2191,11 +2240,23 @@
       "school": "영훈초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "영훈초등학교 | 02-944-3705 | 등록일 : 2026-11-09 조회수 : 1095 2027학년도 학교법인 꿈이있는미래 영훈초등학교 신규교원 공개채용 공고 과목(담당업무) 정교사 채용인원 1 보수/임금 월급 모집정보 강북구 접수기간 2026.12.11 09:00 ~ 2026.12.21 15:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등",
+      "title": "영훈초등학교 | 02-944-3705 | 등록일 : 2026-11-09 조회수 : 1110 2027학년도 학교법인 꿈이있는미래 영훈초등학교 신규교원 공개채용 공고 과목(담당업무) 정교사 채용인원 1 보수/임금 월급 모집정보 강북구 접수기간 2026.12.11 09:00 ~ 2026.12.21 15:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등",
       "deadline": "2026-12-21",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=113934",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:47.203Z"
+      "crawled_at": "2026-12-07T03:03:45.062Z"
+    },
+    {
+      "id": "seoul_115988",
+      "sido": "서울",
+      "school": "대광초등학교",
+      "subject": "대광초",
+      "level": "초등",
+      "title": "대광초등학교 | 02-6237-6601 | 등록일 : 2026-12-07 조회수 : 8 (대광초) 2027학년도 기간제 담임교사 채용공고 과목(담당업무) 담임교사 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.12.07 11:43 ~ 2026.12.22 00:00 채용기간 2026.12.07 ~ 2026.12.21 직무분야 계약제교원 > 기간제교원 > 초등교원",
+      "deadline": "2026-12-22",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115988",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:20.291Z"
     },
     {
       "id": "seoul_115830",
@@ -2203,11 +2264,11 @@
       "school": "목운중학교",
       "subject": "체육 1명",
       "level": "중등",
-      "title": "목운중학교 | 02-6733-9614 | 등록일 : 2026-12-03 조회수 : 295 2026학년도 목운중학교 시간강사 채용 공고(체육 1명) 과목(담당업무) 체육 채용인원 1 보수/임금 시급 모집정보 양천구 접수기간 2026.12.03 15:26 ~ 2026.12.22 23:59 채용기간 2026.12.28 ~ 2027.01.04 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "목운중학교 | 02-6733-9614 | 등록일 : 2026-12-03 조회수 : 315 2026학년도 목운중학교 시간강사 채용 공고(체육 1명) 과목(담당업무) 체육 채용인원 1 보수/임금 시급 모집정보 양천구 접수기간 2026.12.03 15:26 ~ 2026.12.22 23:59 채용기간 2026.12.28 ~ 2027.01.04 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-22",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115830",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.342Z"
+      "crawled_at": "2026-12-07T03:03:30.230Z"
     },
     {
       "id": "seoul_115704",
@@ -2215,11 +2276,11 @@
       "school": "명지초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "명지초등학교 | 02-372-2871 | 등록일 : 2026-12-02 조회수 : 427 2027 명지초 방과후학교 영어강사 채용 공고 과목(담당업무) 영어 방과후 학교 강사 채용인원 1 보수/임금 모집정보 서대문구 접수기간 2026.12.09 09:00 ~ 2026.12.22 12:00 채용기간 2027.03.02 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 초등강사",
+      "title": "명지초등학교 | 02-372-2871 | 등록일 : 2026-12-02 조회수 : 434 2027 명지초 방과후학교 영어강사 채용 공고 과목(담당업무) 영어 방과후 학교 강사 채용인원 1 보수/임금 모집정보 서대문구 접수기간 2026.12.09 09:00 ~ 2026.12.22 12:00 채용기간 2027.03.02 ~ 2028.02.29 직무분야 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 초등강사",
       "deadline": "2026-12-22",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115704",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:29.557Z"
+      "crawled_at": "2026-12-07T03:03:33.302Z"
     },
     {
       "id": "seoul_114561",
@@ -2227,23 +2288,11 @@
       "school": "우촌초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "우촌초등학교 | 02-929-1671 | 등록일 : 2026-11-16 조회수 : 689 2027학년도 우촌초등학교 정규 교원 채용 공고 과목(담당업무) 학급 담임 채용인원 2 보수/임금 월급 모집정보 성북구 접수기간 2026.12.16 09:00 ~ 2026.12.22 15:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등",
+      "title": "우촌초등학교 | 02-929-1671 | 등록일 : 2026-11-16 조회수 : 698 2027학년도 우촌초등학교 정규 교원 채용 공고 과목(담당업무) 학급 담임 채용인원 2 보수/임금 월급 모집정보 성북구 접수기간 2026.12.16 09:00 ~ 2026.12.22 15:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등",
       "deadline": "2026-12-22",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=114561",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:45.612Z"
-    },
-    {
-      "id": "seoul_115574",
-      "sido": "서울",
-      "school": "화원중학교",
-      "subject": "화원중",
-      "level": "중등",
-      "title": "화원중학교 | 02-811-2020 | 등록일 : 2026-11-30 조회수 : 369 (화원중) 영어과 시간강사 채용(채용시까지) 과목(담당업무) 영어과 채용인원 1 보수/임금 모집정보 강서구 접수기간 2026.11.30 13:34 ~ 2026.12.23 00:00 채용기간 2026.12.24 ~ 2026.12.31 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
-      "deadline": "2026-12-23",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115574",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:38.447Z"
+      "crawled_at": "2026-12-07T03:03:43.740Z"
     },
     {
       "id": "gbe_kr_1669579",
@@ -2255,7 +2304,7 @@
       "deadline": "2026-12-23",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1669579",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:23.469Z"
+      "crawled_at": "2026-12-07T03:03:27.388Z"
     },
     {
       "id": "seoul_115640",
@@ -2263,23 +2312,11 @@
       "school": "서울특별시남부교육지원청",
       "subject": "담당업무",
       "level": "유치",
-      "title": "서울특별시남부교육지원청 | 02-2165-2154 | 등록일 : 2026-12-01 조회수 : 389 2026년 12월 교원 결원 대체 시간강사 인력풀 모집 과목(담당업무) 교원 결원 대체 시간강사 채용인원 00 보수/임금 시급 모집정보 영등포구 접수기간 2026.12.01 00:00 ~ 2026.12.24 23:59 채용기간 2026.12.01 ~ 2026.12.24 직무분야 계약제교원 > 시간강사 > 유치원강사 계약제교원 > 시간강사 > 특수강사(유,초,중등) 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "서울특별시남부교육지원청 | 02-2165-2154 | 등록일 : 2026-12-01 조회수 : 395 2026년 12월 교원 결원 대체 시간강사 인력풀 모집 과목(담당업무) 교원 결원 대체 시간강사 채용인원 00 보수/임금 시급 모집정보 영등포구 접수기간 2026.12.01 00:00 ~ 2026.12.24 23:59 채용기간 2026.12.01 ~ 2026.12.24 직무분야 계약제교원 > 시간강사 > 유치원강사 계약제교원 > 시간강사 > 특수강사(유,초,중등) 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2026-12-24",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115640",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:36.601Z"
-    },
-    {
-      "id": "seoul_108813",
-      "sido": "서울",
-      "school": "성베드로학교",
-      "subject": "서울",
-      "level": "중등",
-      "title": "성베드로학교 | 02-2612-6413 | 등록일 : 2026-08-23 조회수 : 1865 성베드로학교(서울) 시간강사 구인 과목(담당업무) 고3수업(정보통신, 과학, 미술) 월 234교시, 화234교시, 수34교시 채용인원 1 보수/임금 시급 25,000 모집정보 구로구 접수기간 2026.08.23 18:19 ~ 2026.12.24 00:00 채용기간 2026.08.25 ~ 2027.02.12 직무분야 계약제교원 > 시간강사 > 특수강사(유,초,중등) 계약제교원 > 시간강사 > 특수강사(유,초,중등) 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
-      "deadline": "2026-12-24",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=108813",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:51.722Z"
+      "crawled_at": "2026-12-07T03:03:37.387Z"
     },
     {
       "id": "seoul_115712",
@@ -2287,11 +2324,11 @@
       "school": "서울특별시서부교육지원청",
       "subject": "담당업무",
       "level": "유치",
-      "title": "서울특별시서부교육지원청 | 02-390-2271 | 등록일 : 2026-12-01 조회수 : 632 [서부교육지원청] 2026년 12월 시간강사 인력풀 모집 공고 과목(담당업무) 교원 결원대체 시간강사 채용인원 00 보수/임금 모집정보 서대문구 접수기간 2026.12.01 14:00 ~ 2026.12.28 23:59 채용기간 2026.09.01 ~ 2027.01.28 직무분야 계약제교원 > 시간강사 > 유치원강사 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
+      "title": "서울특별시서부교육지원청 | 02-390-2271 | 등록일 : 2026-12-01 조회수 : 646 [서부교육지원청] 2026년 12월 시간강사 인력풀 모집 공고 과목(담당업무) 교원 결원대체 시간강사 채용인원 00 보수/임금 모집정보 서대문구 접수기간 2026.12.01 14:00 ~ 2026.12.28 23:59 채용기간 2026.09.01 ~ 2027.01.28 직무분야 계약제교원 > 시간강사 > 유치원강사 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
       "deadline": "2026-12-28",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115712",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:33.519Z"
+      "crawled_at": "2026-12-07T03:03:34.759Z"
     },
     {
       "id": "seoul_114523",
@@ -2299,11 +2336,11 @@
       "school": "서울삼일초등학교",
       "subject": "삼일초",
       "level": "초등",
-      "title": "서울삼일초등학교 | 02-3477-9473 | 등록일 : 2026-11-13 조회수 : 380 (삼일초) 특수 학급 시간강사를 모십니다. 과목(담당업무) 특수학급(1~4학년) 채용인원 1 보수/임금 시급 25000원 모집정보 동작구 접수기간 2026.11.13 15:37 ~ 2026.12.28 00:00 채용기간 2026.11.19 ~ 2026.12.04 직무분야 계약제교원 > 시간강사 > 초등강사",
+      "title": "서울삼일초등학교 | 02-3477-9473 | 등록일 : 2026-11-13 조회수 : 384 (삼일초) 특수 학급 시간강사를 모십니다. 과목(담당업무) 특수학급(1~4학년) 채용인원 1 보수/임금 시급 25000원 모집정보 동작구 접수기간 2026.11.13 15:37 ~ 2026.12.28 00:00 채용기간 2026.11.19 ~ 2026.12.04 직무분야 계약제교원 > 시간강사 > 초등강사",
       "deadline": "2026-12-28",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=114523",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:47.201Z"
+      "crawled_at": "2026-12-07T03:03:43.740Z"
     },
     {
       "id": "seoul_115387",
@@ -2311,11 +2348,11 @@
       "school": "숭의여자대학교부설유치원",
       "subject": "담당업무",
       "level": "유치",
-      "title": "숭의여자대학교부설유치원 | 02-3708-9078 | 등록일 : 2026-11-26 조회수 : 309 숭의여자대학교부설유치원 정교사 채용 과목(담당업무) 담임교사 채용인원 1 보수/임금 월급 유치원 규정에 따름 모집정보 중구 접수기간 2026.12.28 00:00 ~ 2026.12.30 16:00 채용기간 2026.11.26 ~ 2027.01.14 직무분야 정규교원 > 기타교과 > 유치원",
+      "title": "숭의여자대학교부설유치원 | 02-3708-9078 | 등록일 : 2026-11-26 조회수 : 313 숭의여자대학교부설유치원 정교사 채용 과목(담당업무) 담임교사 채용인원 1 보수/임금 월급 유치원 규정에 따름 모집정보 중구 접수기간 2026.12.28 00:00 ~ 2026.12.30 16:00 채용기간 2026.11.26 ~ 2027.01.14 직무분야 정규교원 > 기타교과 > 유치원",
       "deadline": "2026-12-30",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115387",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:41.853Z"
+      "crawled_at": "2026-12-07T03:03:39.872Z"
     },
     {
       "id": "seoul_115357",
@@ -2323,11 +2360,11 @@
       "school": "상명사대부속유치원",
       "subject": "담당업무",
       "level": "유치",
-      "title": "상명사대부속유치원 | 02-396-1602 | 등록일 : 2026-11-26 조회수 : 380 2027학년도 상명사대부속유치원 정규직 담임교사 채용 과목(담당업무) 유치원 정교사 채용인원 1 보수/임금 월급 사립학교법 제55조 1항 등 교원복무 관련 법령 등을 준용 모집정보 종로구 접수기간 2026.12.22 09:00 ~ 2026.12.30 00:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 유치원 정규교원 > 기타교과 > 유치원",
+      "title": "상명사대부속유치원 | 02-396-1602 | 등록일 : 2026-11-26 조회수 : 383 2027학년도 상명사대부속유치원 정규직 담임교사 채용 과목(담당업무) 유치원 정교사 채용인원 1 보수/임금 월급 사립학교법 제55조 1항 등 교원복무 관련 법령 등을 준용 모집정보 종로구 접수기간 2026.12.22 09:00 ~ 2026.12.30 00:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 유치원 정규교원 > 기타교과 > 유치원",
       "deadline": "2026-12-30",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115357",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:41.853Z"
+      "crawled_at": "2026-12-07T03:03:39.872Z"
     },
     {
       "id": "seoul_115193",
@@ -2335,11 +2372,11 @@
       "school": "숭의초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "숭의초등학교 | 02-3708-9401 | 등록일 : 2026-11-24 조회수 : 616 2027학년도 숭의초등학교 교사 채용 공고 과목(담당업무) 초등교사 채용인원 1 보수/임금 월급 공무원 보수규정 준용 모집정보 중구 접수기간 2026.12.28 09:00 ~ 2026.12.30 16:00 채용기간 2027.03.01 ~ 2099.12.31 직무분야 정규교원 > 기타교과 > 초등",
+      "title": "숭의초등학교 | 02-3708-9401 | 등록일 : 2026-11-24 조회수 : 629 2027학년도 숭의초등학교 교사 채용 공고 과목(담당업무) 초등교사 채용인원 1 보수/임금 월급 공무원 보수규정 준용 모집정보 중구 접수기간 2026.12.28 09:00 ~ 2026.12.30 16:00 채용기간 2027.03.01 ~ 2099.12.31 직무분야 정규교원 > 기타교과 > 초등",
       "deadline": "2026-12-30",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115193",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:43.839Z"
+      "crawled_at": "2026-12-07T03:03:41.168Z"
     },
     {
       "id": "gyeongnam_1815433",
@@ -2352,7 +2389,19 @@
       "region": "창원",
       "url": "https://www.gne.go.kr/works/user/recruitment/BD_recruitmentDetail.do?regSn=1815433",
       "source": "gne.go.kr",
-      "crawled_at": "2026-12-06T22:38:27.072Z"
+      "crawled_at": "2026-12-07T03:03:29.043Z"
+    },
+    {
+      "id": "seoul_110901",
+      "sido": "서울",
+      "school": "해성여자고등학교",
+      "subject": "특수",
+      "level": "고등",
+      "title": "해성여자고등학교 | 02-2244-5318 | 등록일 : 2026-09-23 조회수 : 884 2026학년도 해성여자고등학교 강사(특수) 채용 공고 과목(담당업무) 특수 채용인원 1 보수/임금 모집정보 동대문구 접수기간 2026.09.28 09:00 ~ 2026.12.31 16:00 채용기간 2026.10.06 ~ 2027.02.03 직무분야 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
+      "deadline": "2026-12-31",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110901",
+      "source": "work.sen.go.kr",
+      "crawled_at": "2026-12-07T03:03:23.260Z"
     },
     {
       "id": "seoul_115662",
@@ -2360,11 +2409,11 @@
       "school": "살레시오성미유치원",
       "subject": "담당업무",
       "level": "유치",
-      "title": "살레시오성미유치원 | 02-849-7306 | 등록일 : 2026-12-01 조회수 : 189 2027학년도 살레시오성미유치원 정교사 채용 공고 과목(담당업무) 정교사 채용인원 1 보수/임금 월급 모집정보 영등포구 접수기간 2026.12.01 13:00 ~ 2026.12.31 23:59 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 유치원 정규교원 > 기타교과 > 유치원",
+      "title": "살레시오성미유치원 | 02-849-7306 | 등록일 : 2026-12-01 조회수 : 198 2027학년도 살레시오성미유치원 정교사 채용 공고 과목(담당업무) 정교사 채용인원 1 보수/임금 월급 모집정보 영등포구 접수기간 2026.12.01 13:00 ~ 2026.12.31 23:59 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 유치원 정규교원 > 기타교과 > 유치원",
       "deadline": "2026-12-31",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115662",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:36.600Z"
+      "crawled_at": "2026-12-07T03:03:36.081Z"
     },
     {
       "id": "seoul_115295",
@@ -2372,11 +2421,11 @@
       "school": "세화유치원",
       "subject": "세화유치원",
       "level": "유치",
-      "title": "세화유치원 | 02-2642-0784 | 등록일 : 2026-11-25 조회수 : 395 (세화유치원) 방과후과정반 교사 채용 과목(담당업무) 방과후과정반교사 채용인원 1 보수/임금 월급 국가호봉,사학연금,건강보험,처우개선비 모집정보 양천구 접수기간 2026.11.25 12:48 ~ 2026.12.31 00:00 채용기간 2027.02.25 ~ 2027.02.28 직무분야 정규교원 > 기타교과 > 유치원 정규교원 > 기타교과 > 유치원",
+      "title": "세화유치원 | 02-2642-0784 | 등록일 : 2026-11-25 조회수 : 398 (세화유치원) 방과후과정반 교사 채용 과목(담당업무) 방과후과정반교사 채용인원 1 보수/임금 월급 국가호봉,사학연금,건강보험,처우개선비 모집정보 양천구 접수기간 2026.11.25 12:48 ~ 2026.12.31 00:00 채용기간 2027.02.25 ~ 2027.02.28 직무분야 정규교원 > 기타교과 > 유치원 정규교원 > 기타교과 > 유치원",
       "deadline": "2026-12-31",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115295",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:41.854Z"
+      "crawled_at": "2026-12-07T03:03:41.167Z"
     },
     {
       "id": "seoul_81567",
@@ -2384,11 +2433,11 @@
       "school": "미타유치원",
       "subject": "담당업무",
       "level": "유치",
-      "title": "미타유치원 | 010-2914-4454 | 등록일 : 2025-12-17 조회수 : 382 동계 1급 정교사 자격연수 대체교사 모집 과목(담당업무) 대체교사 채용인원 1 보수/임금 일급 모집정보 성동구 접수기간 2026.11.17 00:00 ~ 2026.12.31 23:59 채용기간 2027.01.15 ~ 2027.01.20 직무분야 계약제교원 > 시간강사 > 유치원강사",
+      "title": "미타유치원 | 010-2914-4454 | 등록일 : 2025-12-17 조회수 : 385 동계 1급 정교사 자격연수 대체교사 모집 과목(담당업무) 대체교사 채용인원 1 보수/임금 일급 모집정보 성동구 접수기간 2026.11.17 00:00 ~ 2026.12.31 23:59 채용기간 2027.01.15 ~ 2027.01.20 직무분야 계약제교원 > 시간강사 > 유치원강사",
       "deadline": "2026-12-31",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=81567",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:45.611Z"
+      "crawled_at": "2026-12-07T03:03:42.434Z"
     },
     {
       "id": "seoul_111411",
@@ -2396,47 +2445,11 @@
       "school": "서울특별시동부교육지원청",
       "subject": "담당업무",
       "level": "유치",
-      "title": "서울특별시동부교육지원청 | 02-2210-0428 | 등록일 : 2026-10-02 조회수 : 1995 [동부교육지원청]2026년 4분기 시간강사 인력풀 모집 공고 과목(담당업무) 시간강사 채용인원 00 보수/임금 시급 모집정보 동대문구 접수기간 2026.10.02 00:00 ~ 2026.12.31 23:59 채용기간 2026.10.02 ~ 2026.12.31 직무분야 계약제교원 > 시간강사 > 유치원강사 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
+      "title": "서울특별시동부교육지원청 | 02-2210-0428 | 등록일 : 2026-10-02 조회수 : 2004 [동부교육지원청]2026년 4분기 시간강사 인력풀 모집 공고 과목(담당업무) 시간강사 채용인원 00 보수/임금 시급 모집정보 동대문구 접수기간 2026.10.02 00:00 ~ 2026.12.31 23:59 채용기간 2026.10.02 ~ 2026.12.31 직무분야 계약제교원 > 시간강사 > 유치원강사 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 중등강사(중,고) 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
       "deadline": "2026-12-31",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=111411",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.282Z"
-    },
-    {
-      "id": "seoul_109433",
-      "sido": "서울",
-      "school": "대일학원",
-      "subject": "대일고등학교",
-      "level": "고등",
-      "title": "대일학원 | 02-940-7309 | 등록일 : 2026-08-31 조회수 : 876 2027학년도 대일학원(대일고등학교) 교원 공개채용시험 공고(수학1명) 과목(담당업무) 수학 채용인원 1 보수/임금 모집정보 강서구 접수기간 2026.12.29 09:00 ~ 2026.12.31 16:00 채용기간 2027.03.01 ~ 2099.12.31 직무분야 정규교원 > 보통교과 > 수학과",
-      "deadline": "2026-12-31",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=109433",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:51.722Z"
-    },
-    {
-      "id": "seoul_109246",
-      "sido": "서울",
-      "school": "서울대진초등학교",
-      "subject": "강남서초",
-      "level": "초등",
-      "title": "서울대진초등학교 | 02-6384-7531 | 등록일 : 2026-08-28 조회수 : 535 (강남서초)특수교사 기간제 및 시간강사 인력풀 조성(채용공고 아님) 과목(담당업무) 초등특수 기간제 및 시간강사 채용인원 0 보수/임금 모집정보 강남구 접수기간 2026.08.28 10:15 ~ 2026.12.31 00:00 채용기간 2026.09.01 ~ 2026.12.31 직무분야 정규교원 > 기타교과 > 초등특수 정규교원 > 기타교과 > 중등특수 정규교원 > 기타교과 > 유아특수",
-      "deadline": "2026-12-31",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=109246",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:51.722Z"
-    },
-    {
-      "id": "seoul_105865",
-      "sido": "서울",
-      "school": "신남중학교",
-      "subject": "신남중",
-      "level": "중등",
-      "title": "신남중학교 | 02-2602-7353 | 등록일 : 2026-07-20 조회수 : 536 (신남중)특수 시간강사 채용 재공고 과목(담당업무) 특수 채용인원 1 보수/임금 모집정보 양천구 접수기간 2026.07.20 08:40 ~ 2026.12.31 10:00 채용기간 2026.09.01 ~ 2026.12.31 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
-      "deadline": "2026-12-31",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=105865",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:51.722Z"
+      "crawled_at": "2026-12-07T03:03:46.336Z"
     },
     {
       "id": "seoul_115815",
@@ -2444,11 +2457,11 @@
       "school": "돈보스꼬유치원",
       "subject": "담당업무",
       "level": "유치",
-      "title": "돈보스꼬유치원 | 02-833-9041 | 등록일 : 2026-12-03 조회수 : 179 2027학년도 돈보스꼬유치원 정교사 채용 공고 과목(담당업무) 정교사 채용인원 0 보수/임금 월급 모집정보 영등포구 접수기간 2026.12.03 10:33 ~ 2027.01.01 00:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 유치원",
+      "title": "돈보스꼬유치원 | 02-833-9041 | 등록일 : 2026-12-03 조회수 : 184 2027학년도 돈보스꼬유치원 정교사 채용 공고 과목(담당업무) 정교사 채용인원 0 보수/임금 월급 모집정보 영등포구 접수기간 2026.12.03 10:33 ~ 2027.01.01 00:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 유치원",
       "deadline": "2027-01-01",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115815",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.800Z"
+      "crawled_at": "2026-12-07T03:03:31.862Z"
     },
     {
       "id": "seoul_112975",
@@ -2456,11 +2469,11 @@
       "school": "인권학원",
       "subject": "담당업무",
       "level": "중등",
-      "title": "인권학원 | 070-8228-3010 | 등록일 : 2026-10-27 조회수 : 1041 2027학년도 학교법인 인권학원(신정여중, 오류고, 서울신정고, 예림디자인고) 신규교사 공개채용 제2,3차시험 공고-수정 과목(담당업무) 국어1,기술1,생물1,지리1,정보컴퓨터1,미술1,사서2 채용인원 8 보수/임금 모집정보 강서구 접수기간 2026.12.29 09:00 ~ 2027.01.04 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 보통교과 > 국어과 정규교원 > 전문교과 > 정보컴퓨터 정규교원 > 기타교과 > 사서 정규교원 > 보통교과 > 체육과음악과미술과",
+      "title": "인권학원 | 070-8228-3010 | 등록일 : 2026-10-27 조회수 : 1050 2027학년도 학교법인 인권학원(신정여중, 오류고, 서울신정고, 예림디자인고) 신규교사 공개채용 제2,3차시험 공고-수정 과목(담당업무) 국어1,기술1,생물1,지리1,정보컴퓨터1,미술1,사서2 채용인원 8 보수/임금 모집정보 강서구 접수기간 2026.12.29 09:00 ~ 2027.01.04 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 보통교과 > 국어과 정규교원 > 전문교과 > 정보컴퓨터 정규교원 > 기타교과 > 사서 정규교원 > 보통교과 > 체육과음악과미술과",
       "deadline": "2027-01-04",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=112975",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:48.824Z"
+      "crawled_at": "2026-12-07T03:03:45.070Z"
     },
     {
       "id": "seoul_110372",
@@ -2468,47 +2481,11 @@
       "school": "풍문고등학교",
       "subject": "국어,영어,윤리,물리학",
       "level": "고등",
-      "title": "풍문고등학교 | 02-3451-8904 | 등록일 : 2026-09-14 조회수 : 1387 2027학년도 학교법인 풍문학원 풍문고등학교 신규교사 임용후보자 선정경쟁시험 시행계획 공고(국어,영어,윤리,물리학) 과목(담당업무) 국어, 영어, 윤리, 물리학 채용인원 4 보수/임금 모집정보 강남구 접수기간 2026.12.29 09:00 ~ 2027.01.04 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 보통교과 > 국어과 정규교원 > 보통교과 > 영어과제2외국어과한문과 정규교원 > 보통교과 > 철학 정규교원 > 보통교과 > 과학과",
+      "title": "풍문고등학교 | 02-3451-8904 | 등록일 : 2026-09-14 조회수 : 1397 2027학년도 학교법인 풍문학원 풍문고등학교 신규교사 임용후보자 선정경쟁시험 시행계획 공고(국어,영어,윤리,물리학) 과목(담당업무) 국어, 영어, 윤리, 물리학 채용인원 4 보수/임금 모집정보 강남구 접수기간 2026.12.29 09:00 ~ 2027.01.04 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 보통교과 > 국어과 정규교원 > 보통교과 > 영어과제2외국어과한문과 정규교원 > 보통교과 > 철학 정규교원 > 보통교과 > 과학과",
       "deadline": "2027-01-04",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110372",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.283Z"
-    },
-    {
-      "id": "seoul_110149",
-      "sido": "서울",
-      "school": "선덕중학교",
-      "subject": "담당업무",
-      "level": "중등",
-      "title": "선덕중학교 | 02-903-3607 | 등록일 : 2026-09-11 조회수 : 1129 2027학년도 학교법인 세그루학원 선덕중학교 신규교사 채용 공고 과목(담당업무) 역사(1명), 체육(1명) 채용인원 2 보수/임금 월급 모집정보 도봉구 접수기간 2026.12.30 09:00 ~ 2027.01.04 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 보통교과 > 도덕사회과 정규교원 > 보통교과 > 체육과음악과미술과",
-      "deadline": "2027-01-04",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110149",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.283Z"
-    },
-    {
-      "id": "seoul_109560",
-      "sido": "서울",
-      "school": "선일초등학교",
-      "subject": "담당업무",
-      "level": "초등",
-      "title": "선일초등학교 | 02-355-7655 | 등록일 : 2026-09-02 조회수 : 941 2027학년도 학교법인선일학원 선일초등학교 신규교사 채용 위탁선발 공고 과목(담당업무) 담임교사(정교사) 채용인원 1 보수/임금 모집정보 은평구 접수기간 2026.12.04 09:00 ~ 2027.01.04 15:00 채용기간 2027.03.01 ~ 2050.02.28 직무분야 정규교원 > 기타교과 > 초등",
-      "deadline": "2027-01-04",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=109560",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:51.721Z"
-    },
-    {
-      "id": "seoul_109520",
-      "sido": "서울",
-      "school": "대승학원",
-      "subject": "초등,중등_정보컴퓨터",
-      "level": "고등",
-      "title": "대승학원 | 02-3663-2582 | 등록일 : 2026-09-01 조회수 : 1179 학교법인대승학원 신규교사 위탁선발 채용공고(초등,중등_정보컴퓨터) 과목(담당업무) 초등, 정보컴퓨터 채용인원 3 보수/임금 모집정보 강서구 접수기간 2026.12.10 09:00 ~ 2027.01.05 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 전문교과 > 정보컴퓨터 정규교원 > 기타교과 > 초등 정규교원 > 기타교과 > 초등",
-      "deadline": "2027-01-05",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=109520",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:51.721Z"
+      "crawled_at": "2026-12-07T03:03:46.338Z"
     },
     {
       "id": "seoul_110176",
@@ -2516,11 +2493,11 @@
       "school": "신일고등학교",
       "subject": "신일중학교",
       "level": "고등",
-      "title": "신일고등학교 | 02-944-9816 | 등록일 : 2026-09-11 조회수 : 1685 학교법인신일학원(신일중학교)2027학년도 신규 교사 채용 공고 과목(담당업무) 영어 1명, 일반사회 1명, 체육 1명 채용인원 3 보수/임금 월급 모집정보 강북구 접수기간 2026.12.29 09:00 ~ 2027.01.06 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 보통교과 > 도덕사회과 정규교원 > 보통교과 > 체육과음악과미술과 정규교원 > 보통교과 > 영어과제2외국어과한문과",
+      "title": "신일고등학교 | 02-944-9816 | 등록일 : 2026-09-11 조회수 : 1699 학교법인신일학원(신일중학교)2027학년도 신규 교사 채용 공고 과목(담당업무) 영어 1명, 일반사회 1명, 체육 1명 채용인원 3 보수/임금 월급 모집정보 강북구 접수기간 2026.12.29 09:00 ~ 2027.01.06 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 보통교과 > 도덕사회과 정규교원 > 보통교과 > 체육과음악과미술과 정규교원 > 보통교과 > 영어과제2외국어과한문과",
       "deadline": "2027-01-06",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110176",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:48.824Z"
+      "crawled_at": "2026-12-07T03:03:45.070Z"
     },
     {
       "id": "seoul_111954",
@@ -2528,11 +2505,11 @@
       "school": "충암고등학교",
       "subject": "충암중, 충암고",
       "level": "고등",
-      "title": "충암고등학교 | 070-5008-5766 | 등록일 : 2026-10-12 조회수 : 795 2027학년도 충암학원(충암중, 충암고) 정규교원 임용 공고 과목(담당업무) 충암중 수학, 충암중 화학, 충암고 특수 각 1명 채용인원 3 보수/임금 모집정보 은평구 접수기간 2027.01.04 09:00 ~ 2027.01.06 11:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 보통교과 > 수학과 정규교원 > 보통교과 > 과학과 정규교원 > 기타교과 > 중등특수",
+      "title": "충암고등학교 | 070-5008-5766 | 등록일 : 2026-10-12 조회수 : 800 2027학년도 충암학원(충암중, 충암고) 정규교원 임용 공고 과목(담당업무) 충암중 수학, 충암중 화학, 충암고 특수 각 1명 채용인원 3 보수/임금 모집정보 은평구 접수기간 2027.01.04 09:00 ~ 2027.01.06 11:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 보통교과 > 수학과 정규교원 > 보통교과 > 과학과 정규교원 > 기타교과 > 중등특수",
       "deadline": "2027-01-06",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=111954",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.282Z"
+      "crawled_at": "2026-12-07T03:03:46.335Z"
     },
     {
       "id": "seoul_110520",
@@ -2540,47 +2517,35 @@
       "school": "등촌중학교",
       "subject": "보건",
       "level": "중등",
-      "title": "등촌중학교 | 02-6380-8342 | 등록일 : 2026-09-16 조회수 : 1252 2027학년도 신규교사(보건) 채용 과목(담당업무) 보건 채용인원 1 보수/임금 월급 모집정보 강서구 접수기간 2026.10.12 09:00 ~ 2027.01.06 11:59 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 보건",
+      "title": "등촌중학교 | 02-6380-8342 | 등록일 : 2026-09-16 조회수 : 1261 2027학년도 신규교사(보건) 채용 과목(담당업무) 보건 채용인원 1 보수/임금 월급 모집정보 강서구 접수기간 2026.10.12 09:00 ~ 2027.01.06 11:59 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 보건",
       "deadline": "2027-01-06",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110520",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.283Z"
+      "crawled_at": "2026-12-07T03:03:46.338Z"
     },
     {
-      "id": "seoul_110285",
+      "id": "seoul_115931",
       "sido": "서울",
-      "school": "신진과학기술고등학교",
-      "subject": "담당업무",
-      "level": "고등",
-      "title": "신진과학기술고등학교 | 02-355-9487 | 등록일 : 2026-09-14 조회수 : 422 2027학년도 학교법인 신진학원 신진과학기술고등학교 정규교원 공개경쟁 채용 공고 과목(담당업무) 물리 채용인원 1 보수/임금 모집정보 은평구 접수기간 2027.01.04 09:00 ~ 2027.01.06 16:00 채용기간 2027.03.01 ~ 9999.01.01 직무분야 정규교원 > 보통교과 > 과학과",
-      "deadline": "2027-01-06",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110285",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.283Z"
-    },
-    {
-      "id": "seoul_109449",
-      "sido": "서울",
-      "school": "한국구화학교",
+      "school": "동일중학교",
       "subject": "담당업무",
       "level": "중등",
-      "title": "한국구화학교 | 02-428-0873 | 등록일 : 2026-09-01 조회수 : 362 2027학년도 사회복지법인 우성재단 한국구화학교 신규교사 임용후보자 선정경쟁시험 시행 계획 공고 과목(담당업무) 특수교사(중등) 채용인원 2 보수/임금 월급 모집정보 강동구 접수기간 2026.12.30 09:00 ~ 2027.01.06 17:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 중등특수",
-      "deadline": "2027-01-06",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=109449",
+      "title": "동일중학교 | 02-892-6478 | 등록일 : 2026-12-07 조회수 : 37 2027학년도 동일유치원 방과후과정 교사 채용 공고 과목(담당업무) 방과후과정 교사(방과후 과정반 운영, 교육과정반 수업 보조 등) 채용인원 2 보수/임금 월급 모집정보 금천구 접수기간 2026.12.07 08:00 ~ 2027.01.07 10:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 기타기간제교원",
+      "deadline": "2027-01-07",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115931",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:51.721Z"
+      "crawled_at": "2026-12-07T03:03:23.261Z"
     },
     {
-      "id": "seoul_109596",
+      "id": "seoul_115848",
       "sido": "서울",
-      "school": "서울새롬학교",
-      "subject": "초등,중등",
-      "level": "초등",
-      "title": "서울새롬학교 | 02-840-3532 | 등록일 : 2026-09-02 조회수 : 425 2027학년도 사회복지법인SRC 서울새롬학교 특수(초등,중등)교사 임용후보자 선정경쟁시험 시행 계획 공고 과목(담당업무) 특수(초등,중등) 채용인원 2 보수/임금 월급 모집정보 관악구 접수기간 2027.01.04 09:00 ~ 2027.01.07 23:59 채용기간 2027.03.01 ~ 2099.12.31 직무분야 정규교원 > 기타교과 > 초등특수 정규교원 > 기타교과 > 중등특수",
+      "school": "동일유치원",
+      "subject": "담당업무",
+      "level": "유치",
+      "title": "동일유치원 | 02-892-6478 | 등록일 : 2026-12-04 조회수 : 4 2027학년도 동일유치원 기간제 방과후과정 교사 모집 공고 과목(담당업무) 방과후과정 교사 채용인원 5 보수/임금 월급 모집정보 금천구 접수기간 2026.12.28 09:00 ~ 2027.01.07 10:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 계약제교원 > 기간제교원 > 유치원교원",
       "deadline": "2027-01-07",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=109596",
+      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115848",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:51.721Z"
+      "crawled_at": "2026-12-07T03:03:28.767Z"
     },
     {
       "id": "seoul_110734",
@@ -2588,11 +2553,11 @@
       "school": "선일여자고등학교",
       "subject": "선일여자고등학교",
       "level": "고등",
-      "title": "선일여자고등학교 | 02-355-5649 | 등록일 : 2026-09-19 조회수 : 483 2027학년도 학교법인 선일학원(선일여자고등학교) 신규교사 공개채용 전형 계획 공고 과목(담당업무) 정보컴퓨터 채용인원 1 보수/임금 모집정보 은평구 접수기간 2026.10.12 09:00 ~ 2027.01.08 18:00 채용기간 2027.03.01 ~ 2099.12.31 직무분야 정규교원 > 전문교과 > 정보컴퓨터 정규교원 > 전문교과 > 정보컴퓨터",
+      "title": "선일여자고등학교 | 02-355-5649 | 등록일 : 2026-09-19 조회수 : 488 2027학년도 학교법인 선일학원(선일여자고등학교) 신규교사 공개채용 전형 계획 공고 과목(담당업무) 정보컴퓨터 채용인원 1 보수/임금 모집정보 은평구 접수기간 2026.10.12 09:00 ~ 2027.01.08 18:00 채용기간 2027.03.01 ~ 2099.12.31 직무분야 정규교원 > 전문교과 > 정보컴퓨터 정규교원 > 전문교과 > 정보컴퓨터",
       "deadline": "2027-01-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110734",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:45.611Z"
+      "crawled_at": "2026-12-07T03:03:42.434Z"
     },
     {
       "id": "seoul_113177",
@@ -2600,11 +2565,11 @@
       "school": "서울정인학교",
       "subject": "상시",
       "level": "유치",
-      "title": "서울정인학교 | 02-983-4321 | 등록일 : 2026-10-30 조회수 : 514 서울정인학교 시간강사 구합니다. (상시) 과목(담당업무) 특수 유치원 , 특수 초등, 특수 중등 교과 채용인원 0 보수/임금 시급 25000 모집정보 강북구 접수기간 2026.11.02 09:07 ~ 2027.01.08 00:00 채용기간 2026.10.30 ~ 2027.01.08 직무분야 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
+      "title": "서울정인학교 | 02-983-4321 | 등록일 : 2026-10-30 조회수 : 518 서울정인학교 시간강사 구합니다. (상시) 과목(담당업무) 특수 유치원 , 특수 초등, 특수 중등 교과 채용인원 0 보수/임금 시급 25000 모집정보 강북구 접수기간 2026.11.02 09:07 ~ 2027.01.08 00:00 채용기간 2026.10.30 ~ 2027.01.08 직무분야 계약제교원 > 시간강사 > 특수강사(유,초,중등)",
       "deadline": "2027-01-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=113177",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:48.824Z"
+      "crawled_at": "2026-12-07T03:03:45.064Z"
     },
     {
       "id": "seoul_110792",
@@ -2612,11 +2577,11 @@
       "school": "봉은중학교",
       "subject": "봉은중",
       "level": "중등",
-      "title": "봉은중학교 | 02-547-5628 | 등록일 : 2026-09-21 조회수 : 1435 (봉은중)2026학년도 2학기 보건 대체(시간)강사 채용 공고 과목(담당업무) 보건 채용인원 1 보수/임금 시급 모집정보 강남구 접수기간 2026.09.21 15:11 ~ 2027.01.08 00:00 채용기간 2026.09.21 ~ 2027.01.08 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
+      "title": "봉은중학교 | 02-547-5628 | 등록일 : 2026-09-21 조회수 : 1444 (봉은중)2026학년도 2학기 보건 대체(시간)강사 채용 공고 과목(담당업무) 보건 채용인원 1 보수/임금 시급 모집정보 강남구 접수기간 2026.09.21 15:11 ~ 2027.01.08 00:00 채용기간 2026.09.21 ~ 2027.01.08 직무분야 계약제교원 > 시간강사 > 중등강사(중,고)",
       "deadline": "2027-01-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110792",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.282Z"
+      "crawled_at": "2026-12-07T03:03:46.336Z"
     },
     {
       "id": "seoul_110740",
@@ -2624,11 +2589,11 @@
       "school": "혜원여자고등학교",
       "subject": "담당업무",
       "level": "고등",
-      "title": "혜원여자고등학교 | 02-434-6969 | 등록일 : 2026-09-21 조회수 : 560 2027학년도 학교법인 혜원학원 혜원여자고등학교 신규교사 채용 안내 과목(담당업무) 보건교사 채용인원 1 보수/임금 월급 모집정보 중랑구 접수기간 2027.01.05 09:00 ~ 2027.01.08 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 보건",
+      "title": "혜원여자고등학교 | 02-434-6969 | 등록일 : 2026-09-21 조회수 : 565 2027학년도 학교법인 혜원학원 혜원여자고등학교 신규교사 채용 안내 과목(담당업무) 보건교사 채용인원 1 보수/임금 월급 모집정보 중랑구 접수기간 2027.01.05 09:00 ~ 2027.01.08 16:00 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 보건",
       "deadline": "2027-01-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110740",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.282Z"
+      "crawled_at": "2026-12-07T03:03:46.337Z"
     },
     {
       "id": "seoul_110675",
@@ -2636,11 +2601,11 @@
       "school": "성신여자중학교",
       "subject": "수학, 과학(물리",
       "level": "중등",
-      "title": "성신여자중학교 | 02-3290-7880 | 등록일 : 2026-09-18 조회수 : 1351 2027학년도 성신학원 성신여자중학교 정규교원 공개채용 시험 시행 공고(수학, 과학(물리), 영어) 과목(담당업무) 수학, 물리, 영어 채용인원 3 보수/임금 월급 모집정보 성북구 접수기간 2027.01.04 12:48 ~ 2027.01.08 00:00 채용기간 2027.03.01 ~ 2099.02.28 직무분야 정규교원 > 보통교과 > 수학과 정규교원 > 보통교과 > 과학과 정규교원 > 보통교과 > 영어과제2외국어과한문과",
+      "title": "성신여자중학교 | 02-3290-7880 | 등록일 : 2026-09-18 조회수 : 1357 2027학년도 성신학원 성신여자중학교 정규교원 공개채용 시험 시행 공고(수학, 과학(물리), 영어) 과목(담당업무) 수학, 물리, 영어 채용인원 3 보수/임금 월급 모집정보 성북구 접수기간 2027.01.04 12:48 ~ 2027.01.08 00:00 채용기간 2027.03.01 ~ 2099.02.28 직무분야 정규교원 > 보통교과 > 수학과 정규교원 > 보통교과 > 과학과 정규교원 > 보통교과 > 영어과제2외국어과한문과",
       "deadline": "2027-01-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110675",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.282Z"
+      "crawled_at": "2026-12-07T03:03:46.337Z"
     },
     {
       "id": "seoul_110563",
@@ -2648,23 +2613,11 @@
       "school": "서울삼성학교",
       "subject": "중등",
       "level": "중등",
-      "title": "서울삼성학교 | 02-823-7430 | 등록일 : 2026-09-16 조회수 : 328 2027학년도 사회복지법인서울삼성원 서울삼성학교특수(중등)교사 임용후보자 선정경쟁시험 시행 계획 공고 과목(담당업무) - 채용인원 1 보수/임금 모집정보 동작구 접수기간 2027.01.05 00:00 ~ 2027.01.08 23:59 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 중등특수",
+      "title": "서울삼성학교 | 02-823-7430 | 등록일 : 2026-09-16 조회수 : 331 2027학년도 사회복지법인서울삼성원 서울삼성학교특수(중등)교사 임용후보자 선정경쟁시험 시행 계획 공고 과목(담당업무) - 채용인원 1 보수/임금 모집정보 동작구 접수기간 2027.01.05 00:00 ~ 2027.01.08 23:59 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 중등특수",
       "deadline": "2027-01-08",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=110563",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:50.282Z"
-    },
-    {
-      "id": "seoul_109980",
-      "sido": "서울",
-      "school": "용화여자고등학교",
-      "subject": "용화여자고등학교",
-      "level": "고등",
-      "title": "용화여자고등학교 | 02-950-3525 | 등록일 : 2026-09-09 조회수 : 455 2027학년도 학교법인 용화학원(용화여자고등학교) 정규교원 채용공고(생물1명) 과목(담당업무) 생물1명 채용인원 1 보수/임금 모집정보 노원구 접수기간 2027.01.04 00:00 ~ 2027.01.08 23:59 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 보통교과 > 과학과",
-      "deadline": "2027-01-08",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=109980",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:51.721Z"
+      "crawled_at": "2026-12-07T03:03:46.337Z"
     },
     {
       "id": "seoul_115254",
@@ -2672,11 +2625,11 @@
       "school": "상명대학교사범대학부속초등학교",
       "subject": "담당업무",
       "level": "초등",
-      "title": "상명대학교사범대학부속초등학교 | 02-379-8033 | 등록일 : 2026-11-25 조회수 : 279 상명대학교사범대학부속초등학교 정교사 채용 과목(담당업무) 초등정교사 채용인원 1 보수/임금 모집정보 종로구 접수기간 2026.11.30 09:00 ~ 2027.01.12 23:59 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등",
+      "title": "상명대학교사범대학부속초등학교 | 02-379-8033 | 등록일 : 2026-11-25 조회수 : 288 상명대학교사범대학부속초등학교 정교사 채용 과목(담당업무) 초등정교사 채용인원 1 보수/임금 모집정보 종로구 접수기간 2026.11.30 09:00 ~ 2027.01.12 23:59 채용기간 2027.03.01 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 초등",
       "deadline": "2027-01-12",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115254",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:41.854Z"
+      "crawled_at": "2026-12-07T03:03:41.167Z"
     },
     {
       "id": "seoul_115664",
@@ -2684,11 +2637,11 @@
       "school": "한양제일유치원",
       "subject": "담당업무",
       "level": "유치",
-      "title": "한양제일유치원 | 010-3441-0336 | 등록일 : 2026-12-01 조회수 : 204 2027학년도 한양제일유치원 교육과정반 정교사 채용 공고 과목(담당업무) 교육과정반 채용인원 00 보수/임금 월급 모집정보 서대문구 접수기간 2026.12.01 11:54 ~ 2027.01.22 00:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 정규교원 > 기타교과 > 유치원",
+      "title": "한양제일유치원 | 010-3441-0336 | 등록일 : 2026-12-01 조회수 : 211 2027학년도 한양제일유치원 교육과정반 정교사 채용 공고 과목(담당업무) 교육과정반 채용인원 00 보수/임금 월급 모집정보 서대문구 접수기간 2026.12.01 11:54 ~ 2027.01.22 00:00 채용기간 2027.03.01 ~ 2028.02.29 직무분야 정규교원 > 기타교과 > 유치원",
       "deadline": "2027-01-22",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115664",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:36.600Z"
+      "crawled_at": "2026-12-07T03:03:36.081Z"
     },
     {
       "id": "seoul_115528",
@@ -2696,11 +2649,11 @@
       "school": "성신유치원",
       "subject": "담당업무",
       "level": "유치",
-      "title": "성신유치원 | 02-920-7384 | 등록일 : 2026-11-30 조회수 : 304 2027학년도 성신유치원 기간제 교사 채용 공고 과목(담당업무) 기간제 교사 (방과후 과정 학급 담임 교사) 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.11.30 10:55 ~ 2027.01.22 14:00 채용기간 2026.11.30 ~ 2027.01.22 직무분야 계약제교원 > 기간제교원 > 유치원교원",
+      "title": "성신유치원 | 02-920-7384 | 등록일 : 2026-11-30 조회수 : 310 2027학년도 성신유치원 기간제 교사 채용 공고 과목(담당업무) 기간제 교사 (방과후 과정 학급 담임 교사) 채용인원 1 보수/임금 모집정보 성북구 접수기간 2026.11.30 10:55 ~ 2027.01.22 14:00 채용기간 2026.11.30 ~ 2027.01.22 직무분야 계약제교원 > 기간제교원 > 유치원교원",
       "deadline": "2027-01-22",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=115528",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:39.993Z"
+      "crawled_at": "2026-12-07T03:03:38.640Z"
     },
     {
       "id": "ice_go.kr_3390772",
@@ -2712,7 +2665,7 @@
       "deadline": "2027-02-22",
       "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390772",
       "source": "ice.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.564Z"
+      "crawled_at": "2026-12-07T03:03:24.352Z"
     },
     {
       "id": "seoul_113951",
@@ -2720,11 +2673,11 @@
       "school": "학력인정 일성여자고등학교(2년제)",
       "subject": "2년제",
       "level": "고등",
-      "title": "학력인정 일성여자고등학교(2년제) | 02-715-7081 | 등록일 : 2026-11-09 조회수 : 837 학력인정 일성여자중고등학교 역사 기간제교사 채용 공고 과목(담당업무) 역사 채용인원 1 보수/임금 월급 모집정보 마포구 접수기간 2026.11.09 16:00 ~ 2027.02.26 17:00 채용기간 2026.12.01 ~ 2027.04.26 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
+      "title": "학력인정 일성여자고등학교(2년제) | 02-715-7081 | 등록일 : 2026-11-09 조회수 : 839 학력인정 일성여자중고등학교 역사 기간제교사 채용 공고 과목(담당업무) 역사 채용인원 1 보수/임금 월급 모집정보 마포구 접수기간 2026.11.09 16:00 ~ 2027.02.26 17:00 채용기간 2026.12.01 ~ 2027.04.26 직무분야 계약제교원 > 기간제교원 > 중등교원(중,고)",
       "deadline": "2027-02-26",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=113951",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:47.203Z"
+      "crawled_at": "2026-12-07T03:03:43.742Z"
     },
     {
       "id": "seoul_114182",
@@ -2732,11 +2685,11 @@
       "school": "마포대진유치원",
       "subject": "마포대진유",
       "level": "유치",
-      "title": "마포대진유치원 | 02-334-0162 | 등록일 : 2026-11-11 조회수 : 584 | 즉시지원 0 (마포대진유) 출산휴가 및 육아휴직으로 인한 대체교사 모십니다. 과목(담당업무) - 채용인원 1 보수/임금 시급 모집정보 마포구 접수기간 2026.11.11 09:42 ~ 2027.02.28 00:00 채용기간 2027.02.15 ~ 2028.06.28 직무분야 계약제교원 > 기간제교원 > 유치원교원",
+      "title": "마포대진유치원 | 02-334-0162 | 등록일 : 2026-11-11 조회수 : 585 | 즉시지원 0 (마포대진유) 출산휴가 및 육아휴직으로 인한 대체교사 모십니다. 과목(담당업무) - 채용인원 1 보수/임금 시급 모집정보 마포구 접수기간 2026.11.11 09:42 ~ 2027.02.28 00:00 채용기간 2027.02.15 ~ 2028.06.28 직무분야 계약제교원 > 기간제교원 > 유치원교원",
       "deadline": "2027-02-28",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=114182",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:43.839Z"
+      "crawled_at": "2026-12-07T03:03:41.169Z"
     },
     {
       "id": "seoul_114016",
@@ -2744,47 +2697,35 @@
       "school": "서울신동초등학교",
       "subject": "신동초",
       "level": "초등",
-      "title": "서울신동초등학교 | 02-6960-4503 | 등록일 : 2026-11-09 조회수 : 510 (신동초)2027. 3. 1. 자 교사 초빙 공고 과목(담당업무) 교육과정 운영 채용인원 2 보수/임금 모집정보 서초구 접수기간 2026.11.09 16:01 ~ 2027.02.28 00:00 채용기간 2027.03.01 ~ 2032.03.29 직무분야 정규교원 > 기타교과 > 초등",
+      "title": "서울신동초등학교 | 02-6960-4503 | 등록일 : 2026-11-09 조회수 : 514 (신동초)2027. 3. 1. 자 교사 초빙 공고 과목(담당업무) 교육과정 운영 채용인원 2 보수/임금 모집정보 서초구 접수기간 2026.11.09 16:01 ~ 2027.02.28 00:00 채용기간 2027.03.01 ~ 2032.03.29 직무분야 정규교원 > 기타교과 > 초등",
       "deadline": "2027-02-28",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=114016",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:47.203Z"
+      "crawled_at": "2026-12-07T03:03:45.062Z"
     },
     {
-      "id": "seoul_94497",
-      "sido": "서울",
-      "school": "서울특별시중부교육지원청",
-      "subject": "담당업무",
-      "level": "유치",
-      "title": "서울특별시중부교육지원청 | 02-708-6637 | 등록일 : 2026-03-06 조회수 : 6279 [중부교육지원청]2026학년도 교원결원대체 시간강사 인력풀 모집 공고 과목(담당업무) 교원 결원대체 시간강사 채용인원 00 보수/임금 모집정보 종로구 접수기간 2026.03.06 14:45 ~ 2027.02.28 00:00 채용기간 2026.03.06 ~ 2027.02.28 직무분야 계약제교원 > 시간강사 > 유치원강사 계약제교원 > 시간강사 > 초등강사 계약제교원 > 시간강사 > 특수강사(유,초,중등) 계약제교원 > 시간강사 > 중등강사(중,고)",
-      "deadline": "2027-02-28",
-      "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=94497",
-      "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:51.722Z"
-    },
-    {
-      "id": "ice_go.kr_3390726",
+      "id": "ice_go.kr_3390870",
       "sido": "인천",
-      "school": "인천장수초등학교(공립)",
+      "school": "대기중",
       "subject": "",
-      "level": "초등",
-      "title": "2027학년도 초등돌봄교실 특기적성 프로그램 외부강사 모집",
+      "level": "중등",
+      "title": "2027년 동부 거점형 늘봄센터 단체활동 프로그램 개인위탁 외부강사 채용 공고",
       "deadline": "2027-03-01",
-      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390726",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390870",
       "source": "ice.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.565Z"
+      "crawled_at": "2026-12-07T03:03:22.614Z"
     },
     {
-      "id": "ice_go.kr_3390709",
+      "id": "ice_go.kr_3390841",
       "sido": "인천",
-      "school": "인천가석초등학교(공립)",
-      "subject": "실로폰 및 오카리나",
-      "level": "초등",
-      "title": "2027학년도 문화예술교육활동 지원 외부강사(실로폰 및 오카리나) 공고",
-      "deadline": "2027-03-02",
-      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390709",
+      "school": "인천운남고등학교(공립)",
+      "subject": "생물",
+      "level": "고등",
+      "title": "2027학년도 인천운남고등학교 기간제교원(국어,수학,역사,체육,상담,보건,생물) 채용 공고",
+      "deadline": "2027-03-01",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390841",
       "source": "ice.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.565Z"
+      "crawled_at": "2026-12-07T03:03:24.352Z"
     },
     {
       "id": "seoul_113986",
@@ -2792,23 +2733,59 @@
       "school": "마포대진유치원",
       "subject": "대진유",
       "level": "유치",
-      "title": "마포대진유치원 | 02-334-3533 | 등록일 : 2026-11-09 조회수 : 634 | 즉시지원 2 (대진유) 영양교사 모집합니다. 과목(담당업무) 영양 및 급식 관련 업무 채용인원 1 보수/임금 월급 모집정보 마포구 접수기간 2026.11.09 14:56 ~ 2027.03.28 00:00 채용기간 2027.02.05 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 영양",
+      "title": "마포대진유치원 | 02-334-3533 | 등록일 : 2026-11-09 조회수 : 643 | 즉시지원 2 (대진유) 영양교사 모집합니다. 과목(담당업무) 영양 및 급식 관련 업무 채용인원 1 보수/임금 월급 모집정보 마포구 접수기간 2026.11.09 14:56 ~ 2027.03.28 00:00 채용기간 2027.02.05 ~ 2999.12.31 직무분야 정규교원 > 기타교과 > 영양",
       "deadline": "2027-03-28",
       "url": "https://work.sen.go.kr/work/search/recInfo/BD_selectRecDetail.do?q_rcrtSn=113986",
       "source": "work.sen.go.kr",
-      "crawled_at": "2026-12-06T22:38:43.840Z"
+      "crawled_at": "2026-12-07T03:03:42.433Z"
     },
     {
-      "id": "ice_go.kr_3390724",
+      "id": "ice_go.kr_3390880",
       "sido": "인천",
-      "school": "인천용유초등학교(공립)",
+      "school": "인천소양초등학교(공립)",
+      "subject": "협력강사, 두드림학력강사",
+      "level": "초등",
+      "title": "2027학년도 기초학력강사(협력강사, 두드림학력강사) 채용 공고",
+      "deadline": "2027-12-31",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390880",
+      "source": "ice.go.kr",
+      "crawled_at": "2026-12-07T03:03:22.613Z"
+    },
+    {
+      "id": "ice_go.kr_3390883",
+      "sido": "인천",
+      "school": "인천부흥초등학교(공립)",
       "subject": "",
       "level": "초등",
-      "title": "2027학년도 초등 방과후·돌봄 개인위탁 외부강사 모집 공고",
-      "deadline": "2028-01-31",
-      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390724",
+      "title": "2027년 돌봄교실 특기적성 강사 모집",
+      "deadline": "2028-02-11",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390883",
       "source": "ice.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.565Z"
+      "crawled_at": "2026-12-07T03:03:22.613Z"
+    },
+    {
+      "id": "ice_go.kr_3390857",
+      "sido": "인천",
+      "school": "인천인동초등학교(공립)",
+      "subject": "",
+      "level": "초등",
+      "title": "2027학년도 인동초등학교 오후돌봄교실 특기적성프로그램 강사 모집 공고",
+      "deadline": "2028-02-25",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390857",
+      "source": "ice.go.kr",
+      "crawled_at": "2026-12-07T03:03:22.614Z"
+    },
+    {
+      "id": "ice_go.kr_3390906",
+      "sido": "인천",
+      "school": "대기중",
+      "subject": "",
+      "level": "초등",
+      "title": "2027학년도 인천연송초등학교 YES밴드 지도 강사 채용 공고",
+      "deadline": "2028-02-29",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390906",
+      "source": "ice.go.kr",
+      "crawled_at": "2026-12-07T03:03:22.612Z"
     },
     {
       "id": "ice_go.kr_3390741",
@@ -2820,7 +2797,19 @@
       "deadline": "2028-02-29",
       "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3390741",
       "source": "ice.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.564Z"
+      "crawled_at": "2026-12-07T03:03:24.352Z"
+    },
+    {
+      "id": "busan_1185632",
+      "sido": "부산",
+      "school": "이태형",
+      "subject": "",
+      "level": "초등",
+      "title": "2026년 남부민초등학교 시설관리실무사 [기간제근로자, 장애인] 채용 취소 공고 새글",
+      "deadline": null,
+      "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185632",
+      "source": "pen.go.kr",
+      "crawled_at": "2026-12-07T03:03:19.373Z"
     },
     {
       "id": "busan_1185579",
@@ -2832,7 +2821,7 @@
       "deadline": null,
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185579",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:16.531Z"
+      "crawled_at": "2026-12-07T03:03:20.116Z"
     },
     {
       "id": "busan_1185433",
@@ -2844,7 +2833,7 @@
       "deadline": null,
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185433",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.816Z"
+      "crawled_at": "2026-12-07T03:03:21.787Z"
     },
     {
       "id": "busan_1185430",
@@ -2856,7 +2845,7 @@
       "deadline": null,
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185430",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.817Z"
+      "crawled_at": "2026-12-07T03:03:21.787Z"
     },
     {
       "id": "busan_1185421",
@@ -2868,7 +2857,7 @@
       "deadline": null,
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1185421",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:17.817Z"
+      "crawled_at": "2026-12-07T03:03:21.788Z"
     },
     {
       "id": "busan_1184983",
@@ -2880,7 +2869,7 @@
       "deadline": null,
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1184983",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.029Z"
+      "crawled_at": "2026-12-07T03:03:26.145Z"
     },
     {
       "id": "busan_1184870",
@@ -2892,7 +2881,7 @@
       "deadline": null,
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1184870",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.175Z"
+      "crawled_at": "2026-12-07T03:03:28.462Z"
     },
     {
       "id": "busan_1184856",
@@ -2904,7 +2893,7 @@
       "deadline": null,
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1184856",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.703Z"
+      "crawled_at": "2026-12-07T03:03:28.947Z"
     },
     {
       "id": "busan_1184674",
@@ -2916,7 +2905,7 @@
       "deadline": null,
       "url": "https://www.pen.go.kr/main/na/ntt/selectNttInfo.do?mi=30367&bbsId=2364&nttSn=1184674",
       "source": "pen.go.kr",
-      "crawled_at": "2026-12-06T22:38:25.307Z"
+      "crawled_at": "2026-12-07T03:03:30.533Z"
     },
     {
       "id": "gangwon_4675",
@@ -2928,7 +2917,7 @@
       "deadline": null,
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:18.453Z"
+      "crawled_at": "2026-12-07T03:03:20.791Z"
     },
     {
       "id": "gangwon_4659",
@@ -2940,7 +2929,7 @@
       "deadline": null,
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.917Z"
+      "crawled_at": "2026-12-07T03:03:22.244Z"
     },
     {
       "id": "gangwon_4641",
@@ -2952,7 +2941,7 @@
       "deadline": null,
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.039Z"
+      "crawled_at": "2026-12-07T03:03:24.978Z"
     },
     {
       "id": "gangwon_4614",
@@ -2964,7 +2953,7 @@
       "deadline": null,
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:27.438Z"
+      "crawled_at": "2026-12-07T03:03:28.932Z"
     },
     {
       "id": "gangwon_4592",
@@ -2976,7 +2965,7 @@
       "deadline": null,
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:30.030Z"
+      "crawled_at": "2026-12-07T03:03:31.465Z"
     },
     {
       "id": "gangwon_4588",
@@ -2988,7 +2977,7 @@
       "deadline": null,
       "url": "https://www.gwe.go.kr/main/bbs/list.do?key=bTIzMDcyMTA1ODU2MzM%3D",
       "source": "gwe.go.kr",
-      "crawled_at": "2026-12-06T22:38:30.030Z"
+      "crawled_at": "2026-12-07T03:03:32.721Z"
     },
     {
       "id": "gbe_kr_1668911",
@@ -3000,7 +2989,19 @@
       "deadline": "",
       "url": "https://www.gbe.kr/main/na/ntt/selectNttInfo.do?mi=3626&bbsId=1887&nttSn=1668911",
       "source": "gbe.kr",
-      "crawled_at": "2026-12-06T22:38:27.120Z"
+      "crawled_at": "2026-12-07T03:03:31.086Z"
+    },
+    {
+      "id": "cbe_go.kr_1583852",
+      "sido": "충북",
+      "school": "이영숙",
+      "subject": "",
+      "level": "유치",
+      "title": "2027학년도 보슬유치원 담임교사 채용공고",
+      "deadline": "",
+      "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583852",
+      "source": "cbe.go.kr",
+      "crawled_at": "2026-12-07T03:03:22.643Z"
     },
     {
       "id": "cbe_go.kr_1583683",
@@ -3012,7 +3013,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583683",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.988Z"
+      "crawled_at": "2026-12-07T03:03:22.644Z"
     },
     {
       "id": "cbe_go.kr_1583649",
@@ -3024,7 +3025,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583649",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.989Z"
+      "crawled_at": "2026-12-07T03:03:22.644Z"
     },
     {
       "id": "cbe_go.kr_1583615",
@@ -3036,7 +3037,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583615",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.989Z"
+      "crawled_at": "2026-12-07T03:03:22.645Z"
     },
     {
       "id": "cbe_go.kr_1583613",
@@ -3048,7 +3049,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583613",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:19.989Z"
+      "crawled_at": "2026-12-07T03:03:22.645Z"
     },
     {
       "id": "cbe_go.kr_1583493",
@@ -3060,7 +3061,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583493",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.917Z"
+      "crawled_at": "2026-12-07T03:03:23.687Z"
     },
     {
       "id": "cbe_go.kr_1583446",
@@ -3072,7 +3073,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583446",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.917Z"
+      "crawled_at": "2026-12-07T03:03:23.687Z"
     },
     {
       "id": "cbe_go.kr_1583389",
@@ -3084,7 +3085,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583389",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.917Z"
+      "crawled_at": "2026-12-07T03:03:23.687Z"
     },
     {
       "id": "cbe_go.kr_1583370",
@@ -3096,7 +3097,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583370",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:20.917Z"
+      "crawled_at": "2026-12-07T03:03:24.734Z"
     },
     {
       "id": "cbe_go.kr_1583294",
@@ -3108,7 +3109,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583294",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.831Z"
+      "crawled_at": "2026-12-07T03:03:24.734Z"
     },
     {
       "id": "cbe_go.kr_1583293",
@@ -3120,7 +3121,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583293",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.831Z"
+      "crawled_at": "2026-12-07T03:03:24.735Z"
     },
     {
       "id": "cbe_go.kr_1583286",
@@ -3132,7 +3133,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583286",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.832Z"
+      "crawled_at": "2026-12-07T03:03:25.757Z"
     },
     {
       "id": "cbe_go.kr_1583283",
@@ -3144,7 +3145,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583283",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:21.832Z"
+      "crawled_at": "2026-12-07T03:03:25.757Z"
     },
     {
       "id": "cbe_go.kr_1583256",
@@ -3156,7 +3157,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583256",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.594Z"
+      "crawled_at": "2026-12-07T03:03:25.757Z"
     },
     {
       "id": "cbe_go.kr_1583277",
@@ -3168,7 +3169,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583277",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.594Z"
+      "crawled_at": "2026-12-07T03:03:25.758Z"
     },
     {
       "id": "cbe_go.kr_1583272",
@@ -3180,7 +3181,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583272",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.594Z"
+      "crawled_at": "2026-12-07T03:03:25.758Z"
     },
     {
       "id": "cbe_go.kr_1583271",
@@ -3192,7 +3193,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583271",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.595Z"
+      "crawled_at": "2026-12-07T03:03:25.758Z"
     },
     {
       "id": "cbe_go.kr_1583245",
@@ -3204,7 +3205,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583245",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:22.595Z"
+      "crawled_at": "2026-12-07T03:03:26.608Z"
     },
     {
       "id": "cbe_go.kr_1583161",
@@ -3216,7 +3217,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583161",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.506Z"
+      "crawled_at": "2026-12-07T03:03:26.609Z"
     },
     {
       "id": "cbe_go.kr_1583146",
@@ -3228,7 +3229,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583146",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.506Z"
+      "crawled_at": "2026-12-07T03:03:26.609Z"
     },
     {
       "id": "cbe_go.kr_1583158",
@@ -3240,7 +3241,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583158",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.506Z"
+      "crawled_at": "2026-12-07T03:03:26.609Z"
     },
     {
       "id": "cbe_go.kr_1583070",
@@ -3252,7 +3253,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583070",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.507Z"
+      "crawled_at": "2026-12-07T03:03:26.610Z"
     },
     {
       "id": "cbe_go.kr_1583044",
@@ -3264,7 +3265,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583044",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:23.507Z"
+      "crawled_at": "2026-12-07T03:03:26.610Z"
     },
     {
       "id": "cbe_go.kr_1583010",
@@ -3276,7 +3277,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1583010",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:24.263Z"
+      "crawled_at": "2026-12-07T03:03:27.632Z"
     },
     {
       "id": "cbe_go.kr_1582999",
@@ -3288,7 +3289,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582999",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:24.263Z"
+      "crawled_at": "2026-12-07T03:03:27.632Z"
     },
     {
       "id": "cbe_go.kr_1582962",
@@ -3300,7 +3301,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582962",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:24.263Z"
+      "crawled_at": "2026-12-07T03:03:27.632Z"
     },
     {
       "id": "cbe_go.kr_1582944",
@@ -3312,7 +3313,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582944",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:24.263Z"
+      "crawled_at": "2026-12-07T03:03:27.632Z"
     },
     {
       "id": "cbe_go.kr_1582912",
@@ -3324,7 +3325,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582912",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:24.263Z"
+      "crawled_at": "2026-12-07T03:03:27.632Z"
     },
     {
       "id": "cbe_go.kr_1582941",
@@ -3336,7 +3337,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582941",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:24.263Z"
+      "crawled_at": "2026-12-07T03:03:28.660Z"
     },
     {
       "id": "cbe_go.kr_1582907",
@@ -3348,7 +3349,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582907",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:25.207Z"
+      "crawled_at": "2026-12-07T03:03:28.660Z"
     },
     {
       "id": "cbe_go.kr_1582929",
@@ -3360,7 +3361,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582929",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:25.207Z"
+      "crawled_at": "2026-12-07T03:03:28.660Z"
     },
     {
       "id": "cbe_go.kr_1582893",
@@ -3372,7 +3373,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582893",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:25.207Z"
+      "crawled_at": "2026-12-07T03:03:28.660Z"
     },
     {
       "id": "cbe_go.kr_1582844",
@@ -3384,7 +3385,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582844",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.115Z"
+      "crawled_at": "2026-12-07T03:03:29.494Z"
     },
     {
       "id": "cbe_go.kr_1582843",
@@ -3396,7 +3397,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582843",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.115Z"
+      "crawled_at": "2026-12-07T03:03:29.494Z"
     },
     {
       "id": "cbe_go.kr_1582837",
@@ -3408,7 +3409,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582837",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.115Z"
+      "crawled_at": "2026-12-07T03:03:29.495Z"
     },
     {
       "id": "cbe_go.kr_1582821",
@@ -3420,7 +3421,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582821",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.115Z"
+      "crawled_at": "2026-12-07T03:03:30.367Z"
     },
     {
       "id": "cbe_go.kr_1582815",
@@ -3432,7 +3433,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582815",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:26.115Z"
+      "crawled_at": "2026-12-07T03:03:30.368Z"
     },
     {
       "id": "cbe_go.kr_1582814",
@@ -3444,7 +3445,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582814",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:27.015Z"
+      "crawled_at": "2026-12-07T03:03:30.368Z"
     },
     {
       "id": "cbe_go.kr_1582786",
@@ -3456,7 +3457,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582786",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:27.016Z"
+      "crawled_at": "2026-12-07T03:03:30.368Z"
     },
     {
       "id": "cbe_go.kr_1582798",
@@ -3468,7 +3469,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582798",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:27.016Z"
+      "crawled_at": "2026-12-07T03:03:30.368Z"
     },
     {
       "id": "cbe_go.kr_1582785",
@@ -3480,7 +3481,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582785",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:27.016Z"
+      "crawled_at": "2026-12-07T03:03:30.368Z"
     },
     {
       "id": "cbe_go.kr_1582748",
@@ -3492,7 +3493,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582748",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:27.016Z"
+      "crawled_at": "2026-12-07T03:03:31.214Z"
     },
     {
       "id": "cbe_go.kr_1582687",
@@ -3504,7 +3505,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582687",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:27.941Z"
+      "crawled_at": "2026-12-07T03:03:31.214Z"
     },
     {
       "id": "cbe_go.kr_1582655",
@@ -3516,7 +3517,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582655",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:27.941Z"
+      "crawled_at": "2026-12-07T03:03:31.215Z"
     },
     {
       "id": "cbe_go.kr_1582637",
@@ -3528,7 +3529,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582637",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:27.942Z"
+      "crawled_at": "2026-12-07T03:03:31.215Z"
     },
     {
       "id": "cbe_go.kr_1582638",
@@ -3540,7 +3541,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582638",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:27.942Z"
+      "crawled_at": "2026-12-07T03:03:32.057Z"
     },
     {
       "id": "cbe_go.kr_1582586",
@@ -3552,7 +3553,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582586",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:28.723Z"
+      "crawled_at": "2026-12-07T03:03:32.057Z"
     },
     {
       "id": "cbe_go.kr_1582580",
@@ -3564,7 +3565,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582580",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:28.723Z"
+      "crawled_at": "2026-12-07T03:03:32.058Z"
     },
     {
       "id": "cbe_go.kr_1582527",
@@ -3576,7 +3577,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582527",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:28.723Z"
+      "crawled_at": "2026-12-07T03:03:32.058Z"
     },
     {
       "id": "cbe_go.kr_1582511",
@@ -3588,7 +3589,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582511",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:28.723Z"
+      "crawled_at": "2026-12-07T03:03:32.879Z"
     },
     {
       "id": "cbe_go.kr_1582455",
@@ -3600,7 +3601,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582455",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:29.475Z"
+      "crawled_at": "2026-12-07T03:03:32.879Z"
     },
     {
       "id": "cbe_go.kr_1582427",
@@ -3612,7 +3613,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582427",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:29.475Z"
+      "crawled_at": "2026-12-07T03:03:32.879Z"
     },
     {
       "id": "cbe_go.kr_1582442",
@@ -3624,7 +3625,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582442",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:29.475Z"
+      "crawled_at": "2026-12-07T03:03:32.879Z"
     },
     {
       "id": "cbe_go.kr_1582412",
@@ -3636,7 +3637,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582412",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:29.475Z"
+      "crawled_at": "2026-12-07T03:03:32.880Z"
     },
     {
       "id": "cbe_go.kr_1582400",
@@ -3648,7 +3649,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582400",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:30.246Z"
+      "crawled_at": "2026-12-07T03:03:33.697Z"
     },
     {
       "id": "cbe_go.kr_1582390",
@@ -3660,7 +3661,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582390",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:30.246Z"
+      "crawled_at": "2026-12-07T03:03:33.697Z"
     },
     {
       "id": "cbe_go.kr_1582336",
@@ -3672,19 +3673,7 @@
       "deadline": "",
       "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582336",
       "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:30.246Z"
-    },
-    {
-      "id": "cbe_go.kr_1582322",
-      "sido": "충북",
-      "school": "증평초등학교",
-      "subject": "",
-      "level": "초등",
-      "title": "2026. 증평초등학교 계약제교원 채용 2차 공고",
-      "deadline": "",
-      "url": "https://www.cbe.go.kr/mpool/na/ntt/selectNttInfo.do?mi=12127&bbsId=1091&nttSn=1582322",
-      "source": "cbe.go.kr",
-      "crawled_at": "2026-12-06T22:38:31.168Z"
+      "crawled_at": "2026-12-07T03:03:33.697Z"
     }
   ]
 }
