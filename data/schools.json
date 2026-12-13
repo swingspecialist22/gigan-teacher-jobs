@@ -2279,21 +2279,6 @@
     "statsEstimated": true,
     "updated": "2026-12-13"
   },
-  "충남::천안동성중학교": {
-    "neisCode": "8151236",
-    "atptCode": "N10",
-    "schoolType": "중학교",
-    "address": "충청남도 천안시 서북구 성환읍 성환1로 138",
-    "lat": 36.9053167237706,
-    "lng": 127.130200261386,
-    "classCount": 12,
-    "facilityScore": 53,
-    "transitScore": 0,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-13"
-  },
   "충남::금산여자고등학교": {
     "neisCode": "8140039",
     "atptCode": "N10",
