@@ -12,7 +12,7 @@
     "classStudentRatio": 20,
     "teacherStudentRatio": 15,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::중앙대학교사범대학부속초등학교": {
     "neisCode": "7132122",
@@ -27,7 +27,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 16,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울삼일초등학교": {
     "neisCode": "7132101",
@@ -42,7 +42,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::우촌초등학교": {
     "neisCode": "7121340",
@@ -57,7 +57,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 16,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::선일여자고등학교": {
     "neisCode": "7010190",
@@ -72,7 +72,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::영훈초등학교": {
     "neisCode": "7121339",
@@ -87,7 +87,7 @@
     "classStudentRatio": 20,
     "teacherStudentRatio": 16,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::학력인정 일성여자고등학교(2년제)": {
     "neisCode": "7011140",
@@ -102,7 +102,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울신동초등학교": {
     "neisCode": "7091399",
@@ -117,7 +117,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 16,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울예술고등학교": {
     "neisCode": "7010187",
@@ -132,7 +132,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울정인학교": {
     "neisCode": "7010521",
@@ -147,7 +147,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::신일고등학교": {
     "neisCode": "7010206",
@@ -162,7 +162,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::진관고등학교": {
     "neisCode": "7010883",
@@ -177,7 +177,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::숭의초등학교": {
     "neisCode": "7061091",
@@ -192,22 +192,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 13,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "경남::화개초": {
-    "neisCode": "9181021",
-    "atptCode": "S10",
-    "schoolType": "초등학교",
-    "address": "경상남도 하동군 화개면 화개로 139",
-    "lat": 35.1991974351332,
-    "lng": 127.62836391238,
-    "classCount": 5,
-    "facilityScore": 42,
-    "transitScore": 0,
-    "classStudentRatio": 20,
-    "teacherStudentRatio": 12,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "강원::홍천초등학교": {
     "neisCode": "7882050",
@@ -222,7 +207,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 13,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "강원::민족사관고등학교": {
     "neisCode": "7801132",
@@ -237,7 +222,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::상명대학교사범대학부속초등학교": {
     "neisCode": "7061056",
@@ -252,7 +237,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 15,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::대광초등학교": {
     "neisCode": "7121336",
@@ -267,22 +252,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 16,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "강원::석정여자고등학교": {
-    "neisCode": "7801147",
-    "atptCode": "K10",
-    "schoolType": "고등학교",
-    "address": "강원특별자치도 영월군 영월읍 영월로 1914-11",
-    "lat": 37.1801634422031,
-    "lng": 128.459918250818,
-    "classCount": 10,
-    "facilityScore": 80,
-    "transitScore": 0,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::진명여자고등학교": {
     "neisCode": "7010244",
@@ -297,7 +267,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::목운중학교": {
     "neisCode": "7081492",
@@ -312,7 +282,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::상명초등학교": {
     "neisCode": "7051110",
@@ -327,7 +297,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::대동세무고등학교": {
     "neisCode": "7010833",
@@ -342,7 +312,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울효정학교": {
     "neisCode": "7011462",
@@ -357,7 +327,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::충암고등학교": {
     "neisCode": "7010248",
@@ -372,7 +342,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::금성초등학교": {
     "neisCode": "7021080",
@@ -387,22 +357,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 15,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::금천고등학교": {
-    "neisCode": "7010072",
-    "atptCode": "B10",
-    "schoolType": "고등학교",
-    "address": "서울특별시 금천구 시흥대로38길 26",
-    "lat": 37.4448950223082,
-    "lng": 126.904901769267,
-    "classCount": 22,
-    "facilityScore": 77,
-    "transitScore": 0,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::강현중학교": {
     "neisCode": "7132124",
@@ -417,7 +372,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::해성여자고등학교": {
     "neisCode": "7010818",
@@ -432,7 +387,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::동일중학교": {
     "neisCode": "7041176",
@@ -447,22 +402,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::성베드로학교": {
-    "neisCode": "7010469",
-    "atptCode": "B10",
-    "schoolType": "특수학교",
-    "address": "서울특별시 구로구 연동로 320",
-    "lat": 37.4875235978289,
-    "lng": 126.826163535057,
-    "classCount": 28,
-    "facilityScore": 77,
-    "transitScore": 67,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::경복비즈니스고등학교": {
     "neisCode": "7010835",
@@ -477,7 +417,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::성신여자중학교": {
     "neisCode": "7121363",
@@ -492,7 +432,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "강원::봉의고등학교": {
     "neisCode": "7801133",
@@ -507,7 +447,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::유석초등학교": {
     "neisCode": "7081483",
@@ -522,7 +462,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 13,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::성신초등학교": {
     "neisCode": "7121338",
@@ -537,7 +477,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 15,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::봉은중학교": {
     "neisCode": "7091431",
@@ -552,7 +492,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::혜원여자고등학교": {
     "neisCode": "7010262",
@@ -567,7 +507,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "강원::성림초등학교": {
     "neisCode": "7812070",
@@ -582,7 +522,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 13,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경북::포항송곡초등학교": {
     "neisCode": "8761229",
@@ -597,7 +537,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경북::다산초등학교": {
     "neisCode": "8921019",
@@ -612,37 +552,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 12,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "부산::ou=부산온라인학교": {
-    "neisCode": "       ",
-    "atptCode": "C10",
-    "schoolType": "고등학교",
-    "address": "부산광역시 부산진구 화지로 12",
-    "lat": 35.1760478412741,
-    "lng": 129.06394017984,
-    "classCount": 0,
-    "facilityScore": 77,
-    "transitScore": 67,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "경북::포항제철중학교": {
-    "neisCode": "8761206",
-    "atptCode": "R10",
-    "schoolType": "중학교",
-    "address": "경상북도 포항시 남구 지곡로 150",
-    "lat": 36.0221095596339,
-    "lng": 129.326902113739,
-    "classCount": 60,
-    "facilityScore": 50,
-    "transitScore": 0,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경북::경일고등학교": {
     "neisCode": "8750146",
@@ -657,7 +567,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경북::경북온라인학교": {
     "neisCode": "8750818",
@@ -672,7 +582,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울삼성학교": {
     "neisCode": "7010464",
@@ -687,7 +597,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울도시과학기술고등학교": {
     "neisCode": "7011180",
@@ -702,7 +612,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::홍익대학교사범대학부속초등학교": {
     "neisCode": "7031177",
@@ -717,7 +627,7 @@
     "classStudentRatio": 20,
     "teacherStudentRatio": 12,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::미성중학교": {
     "neisCode": "7132138",
@@ -732,7 +642,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::고려대학교사범대학부속고등학교": {
     "neisCode": "7010797",
@@ -747,22 +657,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::유한공업고등학교": {
-    "neisCode": "7010365",
-    "atptCode": "B10",
-    "schoolType": "고등학교",
-    "address": "서울특별시 구로구 경인로 8",
-    "lat": 37.4879765968891,
-    "lng": 126.823290699072,
-    "classCount": 24,
-    "facilityScore": 78,
-    "transitScore": 67,
-    "classStudentRatio": 21,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경남::물금동아중": {
     "neisCode": "9151049",
@@ -777,7 +672,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::태강삼육초등학교": {
     "neisCode": "7051171",
@@ -792,52 +687,7 @@
     "classStudentRatio": 20,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::은평대영학교": {
-    "neisCode": "7010583",
-    "atptCode": "B10",
-    "schoolType": "특수학교",
-    "address": "서울특별시 은평구 갈현로11길 30",
-    "lat": 37.60561275596,
-    "lng": 126.906342824539,
-    "classCount": 37,
-    "facilityScore": 77,
-    "transitScore": 0,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "경남::밀양고": {
-    "neisCode": "9010051",
-    "atptCode": "S10",
-    "schoolType": "고등학교",
-    "address": "경상남도 밀양시 약산로 15",
-    "lat": 35.4937858569008,
-    "lng": 128.746783406621,
-    "classCount": 19,
-    "facilityScore": 80,
-    "transitScore": 0,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::신반포중학교": {
-    "neisCode": "7091438",
-    "atptCode": "B10",
-    "schoolType": "중학교",
-    "address": "서울특별시 서초구 신반포로19길 26",
-    "lat": 37.5062653180781,
-    "lng": 126.996124207907,
-    "classCount": 30,
-    "facilityScore": 82,
-    "transitScore": 100,
-    "classStudentRatio": 27,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경북::문경초등학교": {
     "neisCode": "8841039",
@@ -852,22 +702,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 15,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::한양초등학교": {
-    "neisCode": "7134118",
-    "atptCode": "B10",
-    "schoolType": "초등학교",
-    "address": "서울특별시 성동구 살곶이길 208",
-    "lat": 37.5576210338606,
-    "lng": 127.050263444631,
-    "classCount": 24,
-    "facilityScore": 75,
-    "transitScore": 67,
-    "classStudentRatio": 18,
-    "teacherStudentRatio": 15,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::용산고등학교": {
     "neisCode": "7010103",
@@ -882,7 +717,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울문래초등학교": {
     "neisCode": "7041128",
@@ -897,7 +732,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 12,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::염광메디텍고등학교": {
     "neisCode": "7011568",
@@ -912,7 +747,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::구로고등학교": {
     "neisCode": "7010068",
@@ -927,7 +762,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::리라아트고등학교": {
     "neisCode": "7010908",
@@ -942,7 +777,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::상일중학교": {
     "neisCode": "7130275",
@@ -957,7 +792,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::한가람고등학교": {
     "neisCode": "7010250",
@@ -972,7 +807,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울삼육초등학교": {
     "neisCode": "7021168",
@@ -987,7 +822,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 16,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울정문학교": {
     "neisCode": "7010457",
@@ -1002,7 +837,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울대학교사범대학부설중학교": {
     "neisCode": "7121371",
@@ -1017,7 +852,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울한서초등학교": {
     "neisCode": "7031166",
@@ -1032,7 +867,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 15,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::풍문고등학교": {
     "neisCode": "7011457",
@@ -1047,7 +882,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::선덕중학교": {
     "neisCode": "7051190",
@@ -1062,7 +897,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::등촌중학교": {
     "neisCode": "7081517",
@@ -1077,7 +912,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::신진과학기술고등학교": {
     "neisCode": "7011316",
@@ -1092,7 +927,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::예일디자인고등학교": {
     "neisCode": "7010810",
@@ -1107,22 +942,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "대전::대전삼육초등학교": {
-    "neisCode": "7451091",
-    "atptCode": "G10",
-    "schoolType": "초등학교",
-    "address": "대전광역시 서구 도림1길 15",
-    "lat": 36.31184344165,
-    "lng": 127.372419057597,
-    "classCount": 18,
-    "facilityScore": 77,
-    "transitScore": 0,
-    "classStudentRatio": 22,
-    "teacherStudentRatio": 13,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경남::금성초": {
     "neisCode": "9051012",
@@ -1137,7 +957,7 @@
     "classStudentRatio": 20,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경남::경화초": {
     "neisCode": "9022014",
@@ -1152,7 +972,7 @@
     "classStudentRatio": 20,
     "teacherStudentRatio": 16,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::봉림중학교": {
     "neisCode": "7132139",
@@ -1167,7 +987,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경남::신현초": {
     "neisCode": "9111023",
@@ -1182,7 +1002,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::공릉중학교": {
     "neisCode": "7051174",
@@ -1197,7 +1017,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울공연예술고등학교": {
     "neisCode": "7010906",
@@ -1212,7 +1032,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서서울생활과학고등학교": {
     "neisCode": "7010721",
@@ -1227,7 +1047,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::한영외국어고등학교": {
     "neisCode": "7010259",
@@ -1242,7 +1062,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::계성고등학교": {
     "neisCode": "7011312",
@@ -1257,22 +1077,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::선일초등학교": {
-    "neisCode": "7031170",
-    "atptCode": "B10",
-    "schoolType": "초등학교",
-    "address": "서울특별시 은평구 갈현로29길 27",
-    "lat": 37.6203042094228,
-    "lng": 126.911993073275,
-    "classCount": 18,
-    "facilityScore": 80,
-    "transitScore": 100,
-    "classStudentRatio": 22,
-    "teacherStudentRatio": 14,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울새롬학교": {
     "neisCode": "7011468",
@@ -1287,7 +1092,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::용화여자고등학교": {
     "neisCode": "7010222",
@@ -1302,37 +1107,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::고덕중학교": {
-    "neisCode": "7130171",
-    "atptCode": "B10",
-    "schoolType": "중학교",
-    "address": "서울특별시 강동구 동남로82길 94",
-    "lat": 37.5603584289834,
-    "lng": 127.161761886139,
-    "classCount": 48,
-    "facilityScore": 83,
-    "transitScore": 67,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "경북::포항이동중학교": {
-    "neisCode": "8761246",
-    "atptCode": "R10",
-    "schoolType": "중학교",
-    "address": "경상북도 포항시 남구 대이로 170",
-    "lat": 36.0303415218891,
-    "lng": 129.339874772406,
-    "classCount": 26,
-    "facilityScore": 77,
-    "transitScore": 0,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::광문고등학교": {
     "neisCode": "7010131",
@@ -1347,7 +1122,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울묵동초등학교": {
     "neisCode": "7021093",
@@ -1362,7 +1137,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::인왕중학교": {
     "neisCode": "7031212",
@@ -1377,7 +1152,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경북::포항명도학교": {
     "neisCode": "8750361",
@@ -1392,7 +1167,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울영상고등학교": {
     "neisCode": "7010795",
@@ -1407,7 +1182,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::강동고등학교": {
     "neisCode": "7010117",
@@ -1422,7 +1197,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경북::원호초등학교": {
     "neisCode": "8801121",
@@ -1437,7 +1212,7 @@
     "classStudentRatio": 20,
     "teacherStudentRatio": 16,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경남::지세포중": {
     "neisCode": "9111054",
@@ -1452,52 +1227,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::한국구화학교": {
-    "neisCode": "7010473",
-    "atptCode": "B10",
-    "schoolType": "특수학교",
-    "address": "서울특별시 강동구 고덕로 295-59",
-    "lat": 37.5582578210937,
-    "lng": 127.158994795492,
-    "classCount": 28,
-    "facilityScore": 82,
-    "transitScore": 67,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "대전::대전상대초등학교": {
-    "neisCode": "7451093",
-    "atptCode": "G10",
-    "schoolType": "초등학교",
-    "address": "대전광역시 유성구 월드컵대로 322",
-    "lat": 36.3476970968686,
-    "lng": 127.336698268752,
-    "classCount": 31,
-    "facilityScore": 80,
-    "transitScore": 33,
-    "classStudentRatio": 22,
-    "teacherStudentRatio": 16,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "대전::대전삼성초등학교": {
-    "neisCode": "7441077",
-    "atptCode": "G10",
-    "schoolType": "초등학교",
-    "address": "대전광역시 동구 대전로867번길 12",
-    "lat": 36.3369096037207,
-    "lng": 127.429687387516,
-    "classCount": 10,
-    "facilityScore": 77,
-    "transitScore": 67,
-    "classStudentRatio": 22,
-    "teacherStudentRatio": 14,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::휘문고등학교": {
     "neisCode": "7010268",
@@ -1512,7 +1242,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경북::한국미래산업고등학교": {
     "neisCode": "8750807",
@@ -1527,37 +1257,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::서울대진초등학교": {
-    "neisCode": "7091378",
-    "atptCode": "B10",
-    "schoolType": "초등학교",
-    "address": "서울특별시 강남구 개포로109길 74",
-    "lat": 37.4970275687873,
-    "lng": 127.077861373551,
-    "classCount": 11,
-    "facilityScore": 82,
-    "transitScore": 100,
-    "classStudentRatio": 20,
-    "teacherStudentRatio": 16,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::신남중학교": {
-    "neisCode": "7081501",
-    "atptCode": "B10",
-    "schoolType": "중학교",
-    "address": "서울특별시 양천구 중앙로29길 109",
-    "lat": 37.520773887801,
-    "lng": 126.847826214409,
-    "classCount": 22,
-    "facilityScore": 82,
-    "transitScore": 67,
-    "classStudentRatio": 27,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::화랑초등학교": {
     "neisCode": "7051173",
@@ -1572,7 +1272,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 12,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "강원::북평고등학교": {
     "neisCode": "7801136",
@@ -1587,7 +1287,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "강원::춘천삼육초등학교": {
     "neisCode": "7811057",
@@ -1602,7 +1302,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "강원::강원애니고등학교": {
     "neisCode": "7801104",
@@ -1617,7 +1317,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::강서고등학교": {
     "neisCode": "7010118",
@@ -1632,7 +1332,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::청주공업고등학교": {
     "neisCode": "8000280",
@@ -1647,7 +1347,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::청안초등학교": {
     "neisCode": "8092034",
@@ -1662,7 +1362,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 16,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::청안중학교": {
     "neisCode": "8092017",
@@ -1677,7 +1377,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::청주고등학교": {
     "neisCode": "8000066",
@@ -1692,7 +1392,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::충북온라인학교": {
     "neisCode": "8000549",
@@ -1707,7 +1407,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::동성고등학교": {
     "neisCode": "8000530",
@@ -1722,7 +1422,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::한국바이오마이스터고등학교": {
     "neisCode": "8000287",
@@ -1737,7 +1437,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::충북반도체고등학교": {
     "neisCode": "8000237",
@@ -1752,7 +1452,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::청주하이텍고등학교": {
     "neisCode": "8000430",
@@ -1767,7 +1467,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::이은학교": {
     "neisCode": "8000533",
@@ -1782,7 +1482,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::청암학교": {
     "neisCode": "8000385",
@@ -1797,7 +1497,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::청주IT과학고등학교": {
     "neisCode": "8000507",
@@ -1812,7 +1512,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::중앙탑중학교": {
     "neisCode": "8021137",
@@ -1827,7 +1527,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::진천중학교": {
     "neisCode": "8081009",
@@ -1837,12 +1537,12 @@
     "lat": 36.8673259189231,
     "lng": 127.446532617361,
     "classCount": 19,
-    "facilityScore": 62,
+    "facilityScore": 63,
     "transitScore": 0,
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::옥천중학교": {
     "neisCode": "8061007",
@@ -1857,7 +1557,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::샛별초등학교": {
     "neisCode": "8011185",
@@ -1872,7 +1572,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 12,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::용아초등학교": {
     "neisCode": "8011371",
@@ -1887,7 +1587,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 13,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::광혜원중학교": {
     "neisCode": "8081004",
@@ -1897,12 +1597,12 @@
     "lat": 36.9921283114539,
     "lng": 127.440165579919,
     "classCount": 16,
-    "facilityScore": 80,
+    "facilityScore": 78,
     "transitScore": 0,
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::단재초등학교": {
     "neisCode": "8011348",
@@ -1917,7 +1617,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::청주중앙여자고등학교": {
     "neisCode": "8000072",
@@ -1932,7 +1632,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::증안초등학교": {
     "neisCode": "8011202",
@@ -1947,7 +1647,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 13,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::서경중학교": {
     "neisCode": "8011016",
@@ -1962,7 +1662,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::충북공업고등학교": {
     "neisCode": "8000127",
@@ -1977,7 +1677,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::제천동중학교": {
     "neisCode": "8031013",
@@ -1992,82 +1692,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "충북::대금고등학교": {
-    "neisCode": "8000431",
-    "atptCode": "M10",
-    "schoolType": "고등학교",
-    "address": "충청북도 음성군 금왕읍 신내로 507",
-    "lat": 36.9818496332201,
-    "lng": 127.527925230581,
-    "classCount": 18,
-    "facilityScore": 33,
-    "transitScore": 0,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "충북::증평초등학교": {
-    "neisCode": "8092033",
-    "atptCode": "M10",
-    "schoolType": "초등학교",
-    "address": "충청북도 증평군 증평읍 광장로 152",
-    "lat": 36.7833838639321,
-    "lng": 127.587342714972,
-    "classCount": 46,
-    "facilityScore": 78,
-    "transitScore": 0,
-    "classStudentRatio": 20,
-    "teacherStudentRatio": 12,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "충북::제천여자중학교": {
-    "neisCode": "8031014",
-    "atptCode": "M10",
-    "schoolType": "중학교",
-    "address": "충청북도 제천시 용두천로 312",
-    "lat": 37.1532106283284,
-    "lng": 128.219136815514,
-    "classCount": 21,
-    "facilityScore": 80,
-    "transitScore": 0,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "충북::내수중학교": {
-    "neisCode": "8011323",
-    "atptCode": "M10",
-    "schoolType": "중학교",
-    "address": "충청북도 청주시 청원구 내수읍 마산3길 38",
-    "lat": 36.7239988384092,
-    "lng": 127.537703096015,
-    "classCount": 20,
-    "facilityScore": 70,
-    "transitScore": 0,
-    "classStudentRatio": 27,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "충남::논산대건고등학교": {
-    "neisCode": "8140085",
-    "atptCode": "N10",
-    "schoolType": "고등학교",
-    "address": "충청남도 논산시 논산대로 119",
-    "lat": 36.1848039405417,
-    "lng": 127.078438303545,
-    "classCount": 24,
-    "facilityScore": 35,
-    "transitScore": 0,
-    "classStudentRatio": 21,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충남::충남삼성고등학교": {
     "neisCode": "8140366",
@@ -2082,22 +1707,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::장평중학교": {
-    "neisCode": "7021139",
-    "atptCode": "B10",
-    "schoolType": "중학교",
-    "address": "서울특별시 동대문구 답십리로72길 158",
-    "lat": 37.5668596067187,
-    "lng": 127.070477570556,
-    "classCount": 28,
-    "facilityScore": 83,
-    "transitScore": 33,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경북::링컨중고등학교": {
     "neisCode": "8750761",
@@ -2112,37 +1722,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::서울이수초등학교": {
-    "neisCode": "7091413",
-    "atptCode": "B10",
-    "schoolType": "초등학교",
-    "address": "서울특별시 서초구 방배천로4길 23",
-    "lat": 37.4781887381851,
-    "lng": 126.984058772938,
-    "classCount": 26,
-    "facilityScore": 82,
-    "transitScore": 100,
-    "classStudentRatio": 20,
-    "teacherStudentRatio": 14,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::서울신학초등학교": {
-    "neisCode": "7051141",
-    "atptCode": "B10",
-    "schoolType": "초등학교",
-    "address": "서울특별시 도봉구 방학로 247-21",
-    "lat": 37.6612204531084,
-    "lng": 127.025721318601,
-    "classCount": 16,
-    "facilityScore": 80,
-    "transitScore": 0,
-    "classStudentRatio": 18,
-    "teacherStudentRatio": 15,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::신목중학교": {
     "neisCode": "7081502",
@@ -2157,7 +1737,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경남::진해고": {
     "neisCode": "9010066",
@@ -2172,7 +1752,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::예일초등학교": {
     "neisCode": "7031172",
@@ -2187,7 +1767,7 @@
     "classStudentRatio": 20,
     "teacherStudentRatio": 16,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::경기초등학교": {
     "neisCode": "7031110",
@@ -2202,7 +1782,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 13,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울숭미초등학교": {
     "neisCode": "7051136",
@@ -2217,7 +1797,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::장승중학교": {
     "neisCode": "7132153",
@@ -2232,7 +1812,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충남::아산배방중학교": {
     "neisCode": "8181104",
@@ -2247,7 +1827,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "강원::팔렬고등학교": {
     "neisCode": "7801193",
@@ -2262,7 +1842,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "강원::김화여자중학교": {
     "neisCode": "7932030",
@@ -2277,7 +1857,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::봉원중학교": {
     "neisCode": "7132140",
@@ -2292,22 +1872,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "서울::서울삼광초등학교": {
-    "neisCode": "7061068",
-    "atptCode": "B10",
-    "schoolType": "초등학교",
-    "address": "서울특별시 용산구 두텁바위로1나길 19",
-    "lat": 37.5477523117279,
-    "lng": 126.976594308147,
-    "classCount": 17,
-    "facilityScore": 77,
-    "transitScore": 100,
-    "classStudentRatio": 22,
-    "teacherStudentRatio": 12,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::한양대학교사범대학부속고등학교": {
     "neisCode": "7010793",
@@ -2322,7 +1887,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울언주초등학교": {
     "neisCode": "7091406",
@@ -2337,7 +1902,7 @@
     "classStudentRatio": 20,
     "teacherStudentRatio": 12,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울서강초등학교": {
     "neisCode": "7031133",
@@ -2352,7 +1917,7 @@
     "classStudentRatio": 20,
     "teacherStudentRatio": 13,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경북::모전초": {
     "neisCode": "8841038",
@@ -2367,7 +1932,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경남::경남전자고": {
     "neisCode": "9010194",
@@ -2382,7 +1947,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경남::샛별초": {
     "neisCode": "9211020",
@@ -2397,7 +1962,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "강원::원주삼육초등학교": {
     "neisCode": "7822127",
@@ -2412,7 +1977,7 @@
     "classStudentRatio": 18,
     "teacherStudentRatio": 13,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::장안중학교": {
     "neisCode": "7021138",
@@ -2427,7 +1992,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충남::대산고등학교": {
     "neisCode": "8140254",
@@ -2442,7 +2007,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충남::천안동성중학교": {
     "neisCode": "8151236",
@@ -2457,7 +2022,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::한양과학기술고등학교": {
     "neisCode": "7011650",
@@ -2472,7 +2037,7 @@
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울마포초등학교": {
     "neisCode": "7031123",
@@ -2487,7 +2052,7 @@
     "classStudentRatio": 22,
     "teacherStudentRatio": 14,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::동북고등학교": {
     "neisCode": "7010154",
@@ -2502,7 +2067,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울여자상업고등학교": {
     "neisCode": "7010340",
@@ -2517,7 +2082,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울신영초등학교": {
     "neisCode": "7041140",
@@ -2532,7 +2097,7 @@
     "classStudentRatio": 20,
     "teacherStudentRatio": 16,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::서울정애학교": {
     "neisCode": "7010520",
@@ -2547,22 +2112,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "대전::유성초등학교": {
-    "neisCode": "7451122",
-    "atptCode": "G10",
-    "schoolType": "초등학교",
-    "address": "대전광역시 유성구 장대로71번길 12",
-    "lat": 36.3625912926454,
-    "lng": 127.332735437257,
-    "classCount": 9,
-    "facilityScore": 80,
-    "transitScore": 33,
-    "classStudentRatio": 22,
-    "teacherStudentRatio": 14,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::동성고등학교": {
     "neisCode": "7010155",
@@ -2577,22 +2127,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
-  },
-  "대전::동방고등학교": {
-    "neisCode": "7430244",
-    "atptCode": "G10",
-    "schoolType": "고등학교",
-    "address": "대전광역시 서구 계백로 1106",
-    "lat": 36.3004080709881,
-    "lng": 127.345869441647,
-    "classCount": 30,
-    "facilityScore": 82,
-    "transitScore": 0,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "경북::김천고등학교": {
     "neisCode": "8750155",
@@ -2607,7 +2142,7 @@
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "서울::염광중학교": {
     "neisCode": "7051196",
@@ -2622,7 +2157,7 @@
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::글로벌선진학교": {
     "neisCode": "8000279",
@@ -2637,7 +2172,7 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::석교초등학교": {
     "neisCode": "8011188",
@@ -2652,7 +2187,7 @@
     "classStudentRatio": 20,
     "teacherStudentRatio": 15,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
   },
   "충북::충북대학교사범대학부설고": {
     "neisCode": "7003892",
@@ -2667,6 +2202,351 @@
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
-    "updated": "2026-12-14"
+    "updated": "2026-12-15"
+  },
+  "서울::서울구일초등학교": {
+    "neisCode": "7041109",
+    "atptCode": "B10",
+    "schoolType": "초등학교",
+    "address": "서울특별시 구로구 구일로 68",
+    "lat": 37.4931918730561,
+    "lng": 126.873472709056,
+    "classCount": 43,
+    "facilityScore": 78,
+    "transitScore": 33,
+    "classStudentRatio": 20,
+    "teacherStudentRatio": 15,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "경남::양곡중": {
+    "neisCode": "9022152",
+    "atptCode": "S10",
+    "schoolType": "중학교",
+    "address": "경상남도 창원시 성산구 신촌로134번길 12",
+    "lat": 35.1976113156707,
+    "lng": 128.626722299402,
+    "classCount": 8,
+    "facilityScore": 47,
+    "transitScore": 0,
+    "classStudentRatio": 25,
+    "teacherStudentRatio": 11,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::신천중학교": {
+    "neisCode": "7130194",
+    "atptCode": "B10",
+    "schoolType": "중학교",
+    "address": "서울특별시 송파구 백제고분로 11",
+    "lat": 37.5162500127349,
+    "lng": 127.079283389854,
+    "classCount": 36,
+    "facilityScore": 80,
+    "transitScore": 100,
+    "classStudentRatio": 25,
+    "teacherStudentRatio": 11,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "경남::고성동중": {
+    "neisCode": "9161024",
+    "atptCode": "S10",
+    "schoolType": "중학교",
+    "address": "경상남도 고성군 거류면 당동1길 59-14",
+    "lat": 34.9877141461502,
+    "lng": 128.401296767302,
+    "classCount": 3,
+    "facilityScore": 45,
+    "transitScore": 0,
+    "classStudentRatio": 27,
+    "teacherStudentRatio": 11,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::서울장평초등학교": {
+    "neisCode": "7021106",
+    "atptCode": "B10",
+    "schoolType": "초등학교",
+    "address": "서울특별시 동대문구 답십리로 ",
+    "lat": 37.5728706947252,
+    "lng": 127.058958260045,
+    "classCount": 44,
+    "facilityScore": 83,
+    "transitScore": 33,
+    "classStudentRatio": 22,
+    "teacherStudentRatio": 14,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::서울영일초등학교": {
+    "neisCode": "7041152",
+    "atptCode": "B10",
+    "schoolType": "초등학교",
+    "address": "서울특별시 구로구 남부순환로105길 218",
+    "lat": 37.4856100736284,
+    "lng": 126.883911257917,
+    "classCount": 15,
+    "facilityScore": 82,
+    "transitScore": 100,
+    "classStudentRatio": 22,
+    "teacherStudentRatio": 16,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::수유중학교": {
+    "neisCode": "7121350",
+    "atptCode": "B10",
+    "schoolType": "중학교",
+    "address": "서울특별시 강북구 인수봉로37길 40",
+    "lat": 37.6312894231046,
+    "lng": 127.010319655123,
+    "classCount": 17,
+    "facilityScore": 78,
+    "transitScore": 67,
+    "classStudentRatio": 25,
+    "teacherStudentRatio": 11,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "충남::용강중학교": {
+    "neisCode": "8231016",
+    "atptCode": "N10",
+    "schoolType": "중학교",
+    "address": "충청남도 부여군 구룡면 성충로 1429",
+    "lat": 36.2516245906555,
+    "lng": 126.808332311131,
+    "classCount": 3,
+    "facilityScore": 22,
+    "transitScore": 0,
+    "classStudentRatio": 27,
+    "teacherStudentRatio": 11,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::서울이문초등학교": {
+    "neisCode": "7021105",
+    "atptCode": "B10",
+    "schoolType": "초등학교",
+    "address": "서울특별시 동대문구 신이문로 16",
+    "lat": 37.6018964867149,
+    "lng": 127.064885003959,
+    "classCount": 41,
+    "facilityScore": 82,
+    "transitScore": 67,
+    "classStudentRatio": 18,
+    "teacherStudentRatio": 15,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::수도전기공업고등학교": {
+    "neisCode": "7010346",
+    "atptCode": "B10",
+    "schoolType": "고등학교",
+    "address": "서울특별시 강남구 개포로 410",
+    "lat": 37.4849375350333,
+    "lng": 127.064478665219,
+    "classCount": 30,
+    "facilityScore": 80,
+    "transitScore": 67,
+    "classStudentRatio": 21,
+    "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "경남::경남예술고": {
+    "neisCode": "9010082",
+    "atptCode": "S10",
+    "schoolType": "고등학교",
+    "address": "경상남도 진주시 진산로322번길 11-7",
+    "lat": 35.2165460672919,
+    "lng": 128.103277543617,
+    "classCount": 12,
+    "facilityScore": 70,
+    "transitScore": 0,
+    "classStudentRatio": 23,
+    "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::숙명여자고등학교": {
+    "neisCode": "7010201",
+    "atptCode": "B10",
+    "schoolType": "고등학교",
+    "address": "서울특별시 강남구 남부순환로 2807",
+    "lat": 37.4914753613052,
+    "lng": 127.052612582715,
+    "classCount": 42,
+    "facilityScore": 87,
+    "transitScore": 100,
+    "classStudentRatio": 21,
+    "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::서울어울초등학교": {
+    "neisCode": "7031285",
+    "atptCode": "B10",
+    "schoolType": "초등학교",
+    "address": "서울특별시 은평구 통일로 650",
+    "lat": 37.6065633137733,
+    "lng": 126.935058620612,
+    "classCount": 22,
+    "facilityScore": 78,
+    "transitScore": 100,
+    "classStudentRatio": 20,
+    "teacherStudentRatio": 16,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::숭실고등학교": {
+    "neisCode": "7010203",
+    "atptCode": "B10",
+    "schoolType": "고등학교",
+    "address": "서울특별시 은평구 은평터널로7길 6",
+    "lat": 37.5932748232178,
+    "lng": 126.902403937432,
+    "classCount": 37,
+    "facilityScore": 80,
+    "transitScore": 0,
+    "classStudentRatio": 25,
+    "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::상암고등학교": {
+    "neisCode": "7010806",
+    "atptCode": "B10",
+    "schoolType": "고등학교",
+    "address": "서울특별시 마포구 월드컵북로 445",
+    "lat": 37.5813414106022,
+    "lng": 126.883394497343,
+    "classCount": 28,
+    "facilityScore": 82,
+    "transitScore": 0,
+    "classStudentRatio": 23,
+    "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::신구중학교": {
+    "neisCode": "7091436",
+    "atptCode": "B10",
+    "schoolType": "중학교",
+    "address": "서울특별시 강남구 압구정로36길 17",
+    "lat": 37.527450575618,
+    "lng": 127.031673073093,
+    "classCount": 12,
+    "facilityScore": 80,
+    "transitScore": 67,
+    "classStudentRatio": 25,
+    "teacherStudentRatio": 11,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::서울대학교사범대학부설초등학교": {
+    "neisCode": "7061128",
+    "atptCode": "B10",
+    "schoolType": "초등학교",
+    "address": "서울특별시 종로구 대학로 64",
+    "lat": 37.577618353105,
+    "lng": 127.004315334067,
+    "classCount": 30,
+    "facilityScore": 78,
+    "transitScore": 100,
+    "classStudentRatio": 20,
+    "teacherStudentRatio": 16,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "울산::삼남초등학교": {
+    "neisCode": "7501247",
+    "atptCode": "H10",
+    "schoolType": "초등학교",
+    "address": "울산광역시 울주군 삼남읍 울산역2길 43",
+    "lat": 35.5558904281705,
+    "lng": 129.126550989839,
+    "classCount": 22,
+    "facilityScore": 73,
+    "transitScore": 0,
+    "classStudentRatio": 22,
+    "teacherStudentRatio": 15,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "경북::양학초등학교": {
+    "neisCode": "8761135",
+    "atptCode": "R10",
+    "schoolType": "초등학교",
+    "address": "경상북도 포항시 북구 양학로 110",
+    "lat": 36.0325224889936,
+    "lng": 129.343917679053,
+    "classCount": 30,
+    "facilityScore": 77,
+    "transitScore": 0,
+    "classStudentRatio": 20,
+    "teacherStudentRatio": 15,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::현대고등학교": {
+    "neisCode": "7010260",
+    "atptCode": "B10",
+    "schoolType": "고등학교",
+    "address": "서울특별시 강남구 압구정로 127",
+    "lat": 37.5254777967157,
+    "lng": 127.022375261396,
+    "classCount": 36,
+    "facilityScore": 80,
+    "transitScore": 33,
+    "classStudentRatio": 21,
+    "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "충남::온양고등학교": {
+    "neisCode": "8140061",
+    "atptCode": "N10",
+    "schoolType": "고등학교",
+    "address": "충청남도 아산시 온천대로 1411",
+    "lat": 36.7837015262243,
+    "lng": 126.995175389687,
+    "classCount": 34,
+    "facilityScore": 78,
+    "transitScore": 33,
+    "classStudentRatio": 21,
+    "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "충남::송악중학교": {
+    "neisCode": "8291014",
+    "atptCode": "N10",
+    "schoolType": "중학교",
+    "address": "충청남도 당진시 송악읍 송악로 165",
+    "lat": 36.9165782083812,
+    "lng": 126.704764158706,
+    "classCount": 36,
+    "facilityScore": 7,
+    "transitScore": 0,
+    "classStudentRatio": 25,
+    "teacherStudentRatio": 11,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
+  },
+  "서울::화원중학교": {
+    "neisCode": "7081514",
+    "atptCode": "B10",
+    "schoolType": "중학교",
+    "address": "서울특별시 강서구 강서로17나길 86",
+    "lat": 37.5362143598148,
+    "lng": 126.84241336783,
+    "classCount": 21,
+    "facilityScore": 78,
+    "transitScore": 100,
+    "classStudentRatio": 25,
+    "teacherStudentRatio": 11,
+    "statsEstimated": true,
+    "updated": "2026-12-15"
   }
 }
