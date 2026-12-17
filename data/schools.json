@@ -2848,5 +2848,20 @@
     "teacherStudentRatio": 9,
     "statsEstimated": true,
     "updated": "2026-12-17"
+  },
+  "서울::서울중평초등학교": {
+    "neisCode": "7051157",
+    "atptCode": "B10",
+    "schoolType": "초등학교",
+    "address": "서울특별시 노원구 섬밭로 241",
+    "lat": 37.6372508810163,
+    "lng": 127.063731552615,
+    "classCount": 51,
+    "facilityScore": 80,
+    "transitScore": 100,
+    "classStudentRatio": 20,
+    "teacherStudentRatio": 13,
+    "statsEstimated": true,
+    "updated": "2026-12-17"
   }
 }
