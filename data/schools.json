@@ -2399,21 +2399,6 @@
     "statsEstimated": true,
     "updated": "2026-12-19"
   },
-  "서울::서울대진초등학교": {
-    "neisCode": "7091378",
-    "atptCode": "B10",
-    "schoolType": "초등학교",
-    "address": "서울특별시 강남구 개포로109길 74",
-    "lat": 37.4970275687873,
-    "lng": 127.077861373551,
-    "classCount": 11,
-    "facilityScore": 82,
-    "transitScore": 100,
-    "classStudentRatio": 20,
-    "teacherStudentRatio": 16,
-    "statsEstimated": true,
-    "updated": "2026-12-19"
-  },
   "서울::풍문고등학교": {
     "neisCode": "7011457",
     "atptCode": "B10",
@@ -2816,6 +2801,21 @@
     "transitScore": 0,
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-19"
+  },
+  "서울::한성여자중학교": {
+    "neisCode": "7121367",
+    "atptCode": "B10",
+    "schoolType": "중학교",
+    "address": "서울특별시 성북구 삼선교로16길 118",
+    "lat": 37.5819996035219,
+    "lng": 127.011312749775,
+    "classCount": 15,
+    "facilityScore": 83,
+    "transitScore": 100,
+    "classStudentRatio": 23,
+    "teacherStudentRatio": 11,
     "statsEstimated": true,
     "updated": "2026-12-19"
   }
