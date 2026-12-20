@@ -2638,5 +2638,35 @@
     "teacherStudentRatio": 9,
     "statsEstimated": true,
     "updated": "2026-12-20"
+  },
+  "인천::인천산업정보학교": {
+    "neisCode": "7310245",
+    "atptCode": "E10",
+    "schoolType": "각종학교(고)",
+    "address": "인천광역시 제물포구 금창로 31",
+    "lat": 37.4718352859821,
+    "lng": 126.64123681491,
+    "classCount": 13,
+    "facilityScore": 75,
+    "transitScore": 67,
+    "classStudentRatio": 21,
+    "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-20"
+  },
+  "충북::서경중학교": {
+    "neisCode": "8011016",
+    "atptCode": "M10",
+    "schoolType": "중학교",
+    "address": "충청북도 청주시 흥덕구 가경로 41",
+    "lat": 36.6190359852559,
+    "lng": 127.440962912836,
+    "classCount": 31,
+    "facilityScore": 82,
+    "transitScore": 0,
+    "classStudentRatio": 27,
+    "teacherStudentRatio": 11,
+    "statsEstimated": true,
+    "updated": "2026-12-20"
   }
 }
