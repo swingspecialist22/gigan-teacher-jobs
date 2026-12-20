@@ -734,21 +734,6 @@
     "statsEstimated": true,
     "updated": "2026-12-20"
   },
-  "서울::원묵중학교": {
-    "neisCode": "7021137",
-    "atptCode": "B10",
-    "schoolType": "중학교",
-    "address": "서울특별시 중랑구 신내로23길 57",
-    "lat": null,
-    "lng": null,
-    "classCount": 28,
-    "facilityScore": null,
-    "transitScore": null,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-20"
-  },
   "서울::정신여자고등학교": {
     "neisCode": "7010236",
     "atptCode": "B10",
@@ -851,21 +836,6 @@
     "transitScore": null,
     "classStudentRatio": 25,
     "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-20"
-  },
-  "서울::서울디지텍고등학교": {
-    "neisCode": "7010572",
-    "atptCode": "B10",
-    "schoolType": "고등학교",
-    "address": "서울특별시 용산구 회나무로12길 27",
-    "lat": null,
-    "lng": null,
-    "classCount": 12,
-    "facilityScore": null,
-    "transitScore": null,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 9,
     "statsEstimated": true,
     "updated": "2026-12-20"
   },
@@ -2624,21 +2594,6 @@
     "statsEstimated": true,
     "updated": "2026-12-20"
   },
-  "인천::인천산업정보학교": {
-    "neisCode": "7310245",
-    "atptCode": "E10",
-    "schoolType": "각종학교(고)",
-    "address": "인천광역시 제물포구 금창로 31",
-    "lat": null,
-    "lng": null,
-    "classCount": 13,
-    "facilityScore": null,
-    "transitScore": null,
-    "classStudentRatio": 21,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-20"
-  },
   "충남::봉황중학교": {
     "neisCode": "8161008",
     "atptCode": "N10",
@@ -2754,6 +2709,21 @@
     "classCount": 35,
     "facilityScore": 88,
     "transitScore": 67,
+    "classStudentRatio": 23,
+    "teacherStudentRatio": 11,
+    "statsEstimated": true,
+    "updated": "2026-12-20"
+  },
+  "서울::상현중학교": {
+    "neisCode": "7132144",
+    "atptCode": "B10",
+    "schoolType": "중학교",
+    "address": "서울특별시 동작구 사당로2길 2-19",
+    "lat": 37.4941557795456,
+    "lng": 126.960607735677,
+    "classCount": 18,
+    "facilityScore": 78,
+    "transitScore": 33,
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
     "statsEstimated": true,
