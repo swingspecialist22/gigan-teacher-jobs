@@ -734,21 +734,6 @@
     "statsEstimated": true,
     "updated": "2026-12-25"
   },
-  "서울::중앙여자중학교": {
-    "neisCode": "7031216",
-    "atptCode": "B10",
-    "schoolType": "중학교",
-    "address": "서울특별시 서대문구 북아현로11가길 7",
-    "lat": 37.5631767195176,
-    "lng": 126.954059321222,
-    "classCount": 15,
-    "facilityScore": 77,
-    "transitScore": 100,
-    "classStudentRatio": 27,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-25"
-  },
   "서울::잠실여자고등학교": {
     "neisCode": "7010232",
     "atptCode": "B10",
@@ -2996,6 +2981,21 @@
     "transitScore": 0,
     "classStudentRatio": 23,
     "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-25"
+  },
+  "서울::서울서진학교": {
+    "neisCode": "7011485",
+    "atptCode": "B10",
+    "schoolType": "특수학교",
+    "address": "서울특별시 강서구 양천로55길 22",
+    "lat": 37.5652115611378,
+    "lng": 126.850194763355,
+    "classCount": 34,
+    "facilityScore": 87,
+    "transitScore": 67,
+    "classStudentRatio": 25,
+    "teacherStudentRatio": 11,
     "statsEstimated": true,
     "updated": "2026-12-25"
   }
