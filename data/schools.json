@@ -554,21 +554,6 @@
     "statsEstimated": true,
     "updated": "2026-12-26"
   },
-  "서울::서울방송고등학교": {
-    "neisCode": "7010836",
-    "atptCode": "B10",
-    "schoolType": "고등학교",
-    "address": "서울특별시 성동구 동호로5길 131",
-    "lat": 37.5477744781642,
-    "lng": 127.011037345163,
-    "classCount": 21,
-    "facilityScore": 82,
-    "transitScore": 100,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-26"
-  },
   "서울::서울노원초등학교": {
     "neisCode": "7051115",
     "atptCode": "B10",
@@ -1391,21 +1376,6 @@
     "transitScore": 0,
     "classStudentRatio": 27,
     "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-26"
-  },
-  "서울::중앙여자고등학교": {
-    "neisCode": "7010243",
-    "atptCode": "B10",
-    "schoolType": "고등학교",
-    "address": "서울특별시 서대문구 북아현로11가길 7",
-    "lat": 37.5631767195176,
-    "lng": 126.954059321222,
-    "classCount": 18,
-    "facilityScore": 77,
-    "transitScore": 100,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 9,
     "statsEstimated": true,
     "updated": "2026-12-26"
   },
@@ -2872,7 +2842,7 @@
     "lat": 36.5693514884642,
     "lng": 128.185153101406,
     "classCount": 3,
-    "facilityScore": 50,
+    "facilityScore": 48,
     "transitScore": 0,
     "classStudentRatio": 23,
     "teacherStudentRatio": 11,
@@ -2981,6 +2951,21 @@
     "transitScore": 0,
     "classStudentRatio": 25,
     "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-26"
+  },
+  "서울::서울금나래초등학교": {
+    "neisCode": "7041260",
+    "atptCode": "B10",
+    "schoolType": "초등학교",
+    "address": "서울특별시 금천구 시흥대로79길 37",
+    "lat": 37.4582299981347,
+    "lng": 126.896205569649,
+    "classCount": 40,
+    "facilityScore": 78,
+    "transitScore": 33,
+    "classStudentRatio": 18,
+    "teacherStudentRatio": 15,
     "statsEstimated": true,
     "updated": "2026-12-26"
   }
