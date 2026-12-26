@@ -734,21 +734,6 @@
     "statsEstimated": true,
     "updated": "2026-12-26"
   },
-  "서울::잠실여자고등학교": {
-    "neisCode": "7010232",
-    "atptCode": "B10",
-    "schoolType": "고등학교",
-    "address": "서울특별시 송파구 송파대로38길 8",
-    "lat": 37.5017941334924,
-    "lng": 127.114241325581,
-    "classCount": 39,
-    "facilityScore": 87,
-    "transitScore": 100,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-26"
-  },
   "서울::성덕고등학교": {
     "neisCode": "7011179",
     "atptCode": "B10",
