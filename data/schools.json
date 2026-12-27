@@ -659,21 +659,6 @@
     "statsEstimated": true,
     "updated": "2026-12-27"
   },
-  "서울::경인고등학교": {
-    "neisCode": "7010563",
-    "atptCode": "B10",
-    "schoolType": "고등학교",
-    "address": "서울특별시 구로구 경인로46길 31",
-    "lat": 37.4959926823743,
-    "lng": 126.86542887783,
-    "classCount": 37,
-    "facilityScore": 83,
-    "transitScore": 67,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-27"
-  },
   "서울::천호중학교": {
     "neisCode": "7130205",
     "atptCode": "B10",
@@ -776,21 +761,6 @@
     "transitScore": 33,
     "classStudentRatio": 20,
     "teacherStudentRatio": 15,
-    "statsEstimated": true,
-    "updated": "2026-12-27"
-  },
-  "서울::잠신중학교": {
-    "neisCode": "7130201",
-    "atptCode": "B10",
-    "schoolType": "중학교",
-    "address": "서울특별시 송파구 잠실로 12",
-    "lat": 37.5160817484345,
-    "lng": 127.088243186371,
-    "classCount": 36,
-    "facilityScore": 83,
-    "transitScore": 33,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 11,
     "statsEstimated": true,
     "updated": "2026-12-27"
   },
@@ -2699,21 +2669,6 @@
     "statsEstimated": true,
     "updated": "2026-12-27"
   },
-  "충남::당진정보고등학교": {
-    "neisCode": "8140118",
-    "atptCode": "N10",
-    "schoolType": "고등학교",
-    "address": "충청남도 당진시 운학길 5",
-    "lat": 36.8920727472543,
-    "lng": 126.624686246003,
-    "classCount": 27,
-    "facilityScore": 80,
-    "transitScore": 0,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-27"
-  },
   "경남::밀양여자중": {
     "neisCode": "9101029",
     "atptCode": "S10",
@@ -2924,21 +2879,6 @@
     "statsEstimated": true,
     "updated": "2026-12-27"
   },
-  "서울::충암고등학교": {
-    "neisCode": "7010248",
-    "atptCode": "B10",
-    "schoolType": "고등학교",
-    "address": "서울특별시 은평구 가좌로5길 5",
-    "lat": 37.5846401981471,
-    "lng": 126.921809482981,
-    "classCount": 37,
-    "facilityScore": 80,
-    "transitScore": 0,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-27"
-  },
   "서울::대광중학교": {
     "neisCode": "7021124",
     "atptCode": "B10",
@@ -2969,21 +2909,6 @@
     "statsEstimated": true,
     "updated": "2026-12-27"
   },
-  "서울::봉은중학교": {
-    "neisCode": "7091431",
-    "atptCode": "B10",
-    "schoolType": "중학교",
-    "address": "서울특별시 강남구 영동대로128길 59",
-    "lat": 37.5189766694152,
-    "lng": 127.062389351922,
-    "classCount": 13,
-    "facilityScore": 77,
-    "transitScore": 67,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 11,
-    "statsEstimated": true,
-    "updated": "2026-12-27"
-  },
   "서울::서울신동초등학교": {
     "neisCode": "7091399",
     "atptCode": "B10",
@@ -2996,6 +2921,51 @@
     "transitScore": 100,
     "classStudentRatio": 22,
     "teacherStudentRatio": 16,
+    "statsEstimated": true,
+    "updated": "2026-12-27"
+  },
+  "서울::잠신고등학교": {
+    "neisCode": "7010106",
+    "atptCode": "B10",
+    "schoolType": "고등학교",
+    "address": "서울특별시 송파구 잠실로 24",
+    "lat": 37.5147012912615,
+    "lng": 127.08828295987,
+    "classCount": 27,
+    "facilityScore": 83,
+    "transitScore": 33,
+    "classStudentRatio": 21,
+    "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-27"
+  },
+  "경북::포항제철고등학교": {
+    "neisCode": "8750210",
+    "atptCode": "R10",
+    "schoolType": "고등학교",
+    "address": "경상북도 포항시 남구 지곡로212번길 40",
+    "lat": 36.028454431213,
+    "lng": 129.328148306298,
+    "classCount": 30,
+    "facilityScore": 63,
+    "transitScore": 0,
+    "classStudentRatio": 25,
+    "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-27"
+  },
+  "충남::백제중학교": {
+    "neisCode": "8231014",
+    "atptCode": "N10",
+    "schoolType": "중학교",
+    "address": "충청남도 부여군 규암면 흥수로 759",
+    "lat": 36.2725132509403,
+    "lng": 126.865262941422,
+    "classCount": 10,
+    "facilityScore": 25,
+    "transitScore": 0,
+    "classStudentRatio": 25,
+    "teacherStudentRatio": 11,
     "statsEstimated": true,
     "updated": "2026-12-27"
   }
