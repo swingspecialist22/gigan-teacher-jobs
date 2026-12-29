@@ -3689,36 +3689,6 @@
     "statsEstimated": true,
     "updated": "2026-12-29"
   },
-  "서울::학력인정 일성여자고등학교(2년제)": {
-    "neisCode": "7011140",
-    "atptCode": "B10",
-    "schoolType": "평생학교(고)-2년6학기",
-    "address": "서울특별시 마포구 마포대로11다길 11-6",
-    "lat": 37.5501838418884,
-    "lng": 126.948491864665,
-    "classCount": 18,
-    "facilityScore": 85,
-    "transitScore": 100,
-    "classStudentRatio": 21,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-29"
-  },
-  "서울::서울신동초등학교": {
-    "neisCode": "7091399",
-    "atptCode": "B10",
-    "schoolType": "초등학교",
-    "address": "서울특별시 서초구 나루터로 15",
-    "lat": 37.5171300437436,
-    "lng": 127.011390388152,
-    "classCount": 49,
-    "facilityScore": 83,
-    "transitScore": 100,
-    "classStudentRatio": 22,
-    "teacherStudentRatio": 16,
-    "statsEstimated": true,
-    "updated": "2026-12-29"
-  },
   "강원::소양초등학교": {
     "neisCode": "7812072",
     "atptCode": "K10",
@@ -3895,6 +3865,21 @@
     "facilityScore": 10,
     "transitScore": 0,
     "classStudentRatio": 25,
+    "teacherStudentRatio": 9,
+    "statsEstimated": true,
+    "updated": "2026-12-29"
+  },
+  "서울::하나고등학교": {
+    "neisCode": "7010918",
+    "atptCode": "B10",
+    "schoolType": "고등학교",
+    "address": "서울특별시 은평구 연서로 535",
+    "lat": 37.6416375903135,
+    "lng": 126.936930247565,
+    "classCount": 24,
+    "facilityScore": 67,
+    "transitScore": 0,
+    "classStudentRatio": 23,
     "teacherStudentRatio": 9,
     "statsEstimated": true,
     "updated": "2026-12-29"
