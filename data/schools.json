@@ -269,21 +269,6 @@
     "statsEstimated": true,
     "updated": "2026-12-31"
   },
-  "충북::청주공업고등학교": {
-    "neisCode": "8000280",
-    "atptCode": "M10",
-    "schoolType": "고등학교",
-    "address": "충청북도 청주시 상당구 교서로 17",
-    "lat": 36.6376457047777,
-    "lng": 127.485679488416,
-    "classCount": 42,
-    "facilityScore": 77,
-    "transitScore": 0,
-    "classStudentRatio": 25,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-31"
-  },
   "충북::청안중학교": {
     "neisCode": "8092017",
     "atptCode": "M10",
@@ -3836,21 +3821,6 @@
     "transitScore": 100,
     "classStudentRatio": 21,
     "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-31"
-  },
-  "경북::대구가톨릭대학교사범대학부속무학중학교": {
-    "neisCode": "8851097",
-    "atptCode": "R10",
-    "schoolType": "중학교",
-    "address": "경상북도 경산시 하양읍 금송로 71-11",
-    "lat": 35.92002777889,
-    "lng": 128.815991883882,
-    "classCount": 24,
-    "facilityScore": 72,
-    "transitScore": 0,
-    "classStudentRatio": 27,
-    "teacherStudentRatio": 11,
     "statsEstimated": true,
     "updated": "2026-12-31"
   },
