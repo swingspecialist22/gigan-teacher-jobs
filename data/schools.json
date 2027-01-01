@@ -4889,21 +4889,6 @@
     "statsEstimated": true,
     "updated": "2026-12-31"
   },
-  "경북::링컨중고등학교": {
-    "neisCode": "8750761",
-    "atptCode": "R10",
-    "schoolType": "각종학교(고)",
-    "address": "경상북도 김천시 대덕면 관기3길 129-505",
-    "lat": 35.9368968628916,
-    "lng": 127.949183242388,
-    "classCount": 9,
-    "facilityScore": 0,
-    "transitScore": 0,
-    "classStudentRatio": 23,
-    "teacherStudentRatio": 9,
-    "statsEstimated": true,
-    "updated": "2026-12-31"
-  },
   "경북::오천중학교": {
     "neisCode": "8761208",
     "atptCode": "R10",
